@@ -69,3 +69,6 @@ I’m still working out the right route for this season. If the league changes a
 Want to try the game? [Play RollerCoin](https://rollercoin.com/?r=lr91xa72).
 
 *The numbers and prices above come from my saved account and calculator screenshots. They describe my captured scenarios, not guaranteed in-game results or current market prices.*
+
+
+▶️ **Watch the full video on YouTube:** [The League Reset Changed My Freon Plan](https://youtu.be/P5H9ZLyt0uQ).
