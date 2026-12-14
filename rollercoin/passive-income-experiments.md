@@ -1,6 +1,6 @@
 ---
 layout: default
-title: RollerCoin, Writing & Video Making: My Passive Income Experiments
+title: "RollerCoin, Writing & Video Making: My Passive Income Experiments"
 description: A look at my RollerCoin Freon setup, MiningBlocks experiments, writing, and the video-making process behind it all.
 image: /rollercoin/images/featured-thumbnail.png
 labels:
