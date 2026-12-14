@@ -1,14 +1,12 @@
 ---
 layout: default
-title: "RollerCoin, Writing & Video Making: My Passive Income Experiments"
-description: "A look at my RollerCoin Freon setup, MiningBlocks experiments, writing, and the video-making process behind it all."
+title: RollerCoin, Writing & Video Making: My Passive Income Experiments
+description: A look at my RollerCoin Freon setup, MiningBlocks experiments, writing, and the video-making process behind it all.
 image: /rollercoin/images/featured-thumbnail.png
 labels:
   - Passive Income
   - MiningBlocks
 ---
-
-![RollerCoin Freon setup and passive income experiments](images/featured-thumbnail.png)
 
 **Watch the video:** [RollerCoin, Writing & Video Making: My Passive Income Experiments](https://youtu.be/Ual_SejwxjI)
 
@@ -18,6 +16,8 @@ I also show some early MiningBlocks experiments and the creative work that sits 
 
 ## My RollerCoin Freon setup
 
+![RollerCoin Freon setup screen showing my account bonus and Freon instructions](/rollercoin/images/freon-season.png)
+
 The bonus on my account is around 3,000% with the setup shown in the video. That figure is tied to my account and current setup; it isn’t a typical result or a promise of what another player will see. I’m still building power after recent game changes, so I want to see what the event actually brings before committing to a plan.
 
 I’m also considering what to do with some miners and hamsters ahead of the event. Selling before an event might make sense for one account and not another. Prices can move, and I don’t know in advance how the market will respond, so I’m treating this as a decision to observe—not a guaranteed strategy.
@@ -26,11 +26,15 @@ For more detail, read my [RollerCoin Freon season breakdown](https://www.publish
 
 ## What I’m testing in MiningBlocks
 
+![MiningBlocks marketplace listing with item filters, crypto selection, and per-unit prices](/rollercoin/images/miningblocks-marketplace.png)
+
 MiningBlocks has a familiar mining-game feel, but its marketplace gives me another set of mechanics to explore. In the video, I look at miner listings with crypto prices, other marketplace activity, and the promotion tools I’ve been testing.
 
 I’m curious whether affordable traffic can help people discover a project, but views alone don’t make something profitable. I’m still learning what these features can do and what the numbers mean in practice.
 
 ## The work around the games
+
+![Project files and folders used in my video-making workflow](/rollercoin/images/creative-workflow.png)
 
 Writing is another part of this process. A useful article or video can keep helping people find an idea after the day it was made, but it still takes planning, writing, updating, and sharing. I’ve collected more thoughts in my post about [passive income platforms I use](https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog?a=openOWr4a7).
 
