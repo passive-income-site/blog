@@ -6,6 +6,9 @@ image: /rollercoin/images/featured-thumbnail.png
 labels:
   - Passive Income
   - MiningBlocks
+date: 2026-12-14
+youtube_id: "Ual_SejwxjI"
+platforms: [rollercoin, miningblocks, publish0x]
 ---
 
 <figure class="article-video-embed">
