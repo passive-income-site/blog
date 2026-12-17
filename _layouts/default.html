@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f5ed">
+<title>{{ page.title | default: "AllPassive" | escape }} | AllPassive</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="stylesheet" href="{{ '/allpassive-hub.css' | relative_url }}">
+<style>
+.archive-picks{padding:0 0 2.3rem}.archive-picks h2{margin-bottom:1rem}.archive-picks .recent-copy{min-height:11rem}.archive-more{padding-bottom:2rem}.archive-more .card{min-height:8rem}.reading{display:grid;grid-template-columns:minmax(0,2fr) minmax(16rem,1fr);gap:clamp(1.25rem,5vw,4rem);align-items:start}.reading .rail{margin:0 0 1.5rem}.reading .rail h2{font-size:2rem}.legacy-body{min-width:0}.legacy-body .post-header,.legacy-body h1{display:none}.legacy-body img{border:1px solid var(--line)}.legacy-body a{overflow-wrap:anywhere}.article-heading{max-width:900px}.article-heading h1{font-size:clamp(2.35rem,5vw,4.75rem)}.crumb{display:inline-block;margin-top:1.1rem;font-size:.9rem;font-weight:bold}.legacy-body blockquote{border-left:3px solid var(--pine);background:var(--panel);padding:.85rem 1.15rem;margin:1.4rem 0}.legacy-body table{display:block;overflow:auto;border-collapse:collapse}.legacy-body th,.legacy-body td{padding:.4em;border:1px solid var(--line)}@media(max-width:760px){.reading{grid-template-columns:1fr}.article-heading{padding-bottom:1.35rem}}
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap mast-inner">
+<a class="logo" href="{{ '/' | relative_url }}"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a>
+<nav class="nav" aria-label="Main navigation"><a href="{{ '/passive-loops.html' | relative_url }}">Loops</a><a href="{{ '/earning-guides.html' | relative_url }}">Earning guides</a><a href="{{ '/platforms.html' | relative_url }}">Platforms</a><a class="journal-nav" href="{{ '/growth-blog.html' | relative_url }}">Growth blog</a></nav>
+</div></header>
+{% assign roller = 'rollercoin/' %}
+{% assign earning = 'earning/' %}
+{% assign prefix = 'src="' | append: site.baseurl | append: '/rollercoin/' %}
+{% assign paths = 'rollercoin/rollercoin-burning-event-freon.md|rollercoin/passive-income-experiments.md|rollercoin/league-reset-freon-plan.md' | split: '|' %}
+{% assign covers = '/rollercoin/assets/rollercoin-burning-event-freon/rollercoin-event-cover.webp|/rollercoin/images/featured-thumbnail.png|/rollercoin/images/league-reset/youtube-thumbnail.png' | split: '|' %}
+{% assign tags = 'RollerCoin event notes|Across platforms|RollerCoin strategy' | split: '|' %}
+{% assign videos = '|https://youtu.be/Ual_SejwxjI|https://youtu.be/P5H9ZLyt0uQ' | split: '|' %}
+{% assign archive = false %}
+{% if page.path == 'rollercoin/index.md' or page.path == 'earning/index.md' or page.path == 'posts/index.md' or page.path == 'library.md' %}{% assign archive = true %}{% endif %}
+<main id="main" class="wrap">
+{% if archive %}
+<header class="pagehead"><p class="label">The AllPassive library</p><h1>{{ page.title | escape }}</h1>
+{% if page.path == 'rollercoin/index.md' %}<p>Race notes, miner prices, season changes, and the screenshots behind my decisions.</p>
+{% elsif page.path == 'earning/index.md' %}<p>My earning experiments, from the cost of one test to what showed up in the wallet.</p>
+{% else %}<p>Browse the articles, platform notes, practical guides, and the separate growth blog.</p>{% endif %}</header>
+<section class="section archive-picks" aria-labelledby="archive-title"><h2 id="archive-title">{% if page.path == 'rollercoin/index.md' %}RollerCoin articles{% else %}Featured earning articles{% endif %}</h2>
+<div class="grid recent-grid">
+{% for path in paths %}{% assign entry = site.pages | where: 'path', path | first %}
+{% if entry %}{% assign cover = covers[forloop.index0] %}{% assign tag = tags[forloop.index0] %}{% assign watch = videos[forloop.index0] %}
+<article class="recent-tile"><a href="{{ entry.url | relative_url }}"><img src="{{ cover | relative_url }}" alt="" width="1280" height="720"><div class="recent-copy"><p class="small-label">{{ tag }}</p><h3>{{ entry.title | escape }}</h3><p>{{ entry.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a>
+{% if watch and watch != '' %}<p style="padding:0 1rem 1rem"><a href="{{ watch }}">Watch the video ↗</a></p>{% endif %}</article>
+{% endif %}{% endfor %}
+</div>
+{% capture other_articles %}{% for entry in site.pages %}{% assign folder = entry.path | split: '/' | first %}{% assign kind = entry.path | split: '/' | last %}{% if entry.title and kind != 'index.md' and kind != 'README.md' %}{% unless paths contains entry.path %}{% if folder == 'rollercoin' or folder == 'earning' %}{% unless page.path == 'rollercoin/index.md' and folder != 'rollercoin' %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>{% if entry.description %}<small>{{ entry.description | escape }}</small>{% endif %}</li>{% endunless %}{% endif %}{% endunless %}{% endif %}{% endfor %}{% endcapture %}
+{% assign extra = other_articles | strip %}{% if extra != '' %}<h2 style="margin-top:2rem">More articles</h2><ul class="rows">{{ extra }}</ul>{% endif %}</section>
+<section class="section archive-more"><div class="section-head"><h2>Go deeper</h2></div><div class="grid"><article class="card"><h3>Platforms</h3><p>Find RollerCoin, MiningBlocks, FaucetPay, and Publish0x notes in one place.</p><a href="{{ '/platforms.html' | relative_url }}">Compare the platforms →</a></article><article class="card"><h3>Loops and guides</h3><p>See how I document a test, a video, or a payout.</p><a href="{{ '/passive-loops.html' | relative_url }}">See the loops →</a><br><a href="{{ '/earning-guides.html' | relative_url }}">Read the earning guides →</a></article><article class="card"><h3>Growth blog</h3><p>The work around the experiments: writing, editing, and learning new tools.</p><a href="{{ '/growth-blog.html' | relative_url }}">Read the growth blog →</a></article></div></section>
+{% else %}
+<header class="pagehead article-heading"><p class="label">{% if page.path contains roller %}RollerCoin / Field notes{% elsif page.path contains earning %}Earning / Field notes{% else %}AllPassive / Field notes{% endif %}</p><h1>{{ page.title | escape }}</h1>{% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}<a class="crumb" href="{{ '/rollercoin/' | relative_url }}">← RollerCoin articles</a></header>
+<div class="reading">
+<article class="content legacy-body">{{ content | replace: 'src="/rollercoin/', prefix }}</article>
+<aside class="rail" aria-labelledby="related-title"><p class="label">Keep reading</p><h2 id="related-title">Related articles</h2><ul class="rows">
+{% for path in paths %}{% unless page.path == path %}{% assign entry = site.pages | where: 'path', path | first %}{% if entry %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>{% endif %}{% endunless %}{% endfor %}
+</ul><p><a href="{{ '/platform-rollercoin.html' | relative_url }}">RollerCoin platform notes →</a></p>
+{% if page.path contains 'freon-plan' %}<p><a href="https://youtu.be/P5H9ZLyt0uQ">Watch the league reset video ↗</a></p>{% elsif page.path contains 'passive-income-experiments' %}<p><a href="https://youtu.be/Ual_SejwxjI">Watch the experiments video ↗</a></p>{% else %}<p><a href="{{ '/platform-miningblocks.html' | relative_url }}">MiningBlocks notes →</a><br><a href="{{ '/platform-faucetpay.html' | relative_url }}">FaucetPay notes →</a></p>{% endif %}</aside>
+</div>
+{% endif %}
+</main><footer class="foot"><div class="wrap"><p>AllPassive collects my own experiments and what I learn from them. Results shown are snapshots, not promised earnings.</p><a href="{{ '/posts/' | relative_url }}">All articles</a></div></footer></body></html>
