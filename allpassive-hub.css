@@ -22,3 +22,17 @@
 .article-video-frame{display:block;aspect-ratio:16/9;overflow:hidden;background:#152720;border:1px solid var(--line)}
 .article-video-frame iframe{display:block;width:100%;height:100%;border:0}
 .article-video-embed figcaption{padding-top:.4rem;color:var(--sub);font-size:.86rem}
+
+.platform-shelf-grid{align-items:stretch}
+.platform-card{display:flex;flex-direction:column}
+.platform-card .small-label{margin:0 0 .4rem}
+.platform-card h3{margin:.15rem 0 .5rem}
+.platform-card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem;font-size:.81rem;margin-bottom:.75rem}
+.platform-card-actions a.button{color:#fffdf7}
+.platform-card-actions a.button:hover{color:white}
+.platform-refs{margin-top:auto;border-top:1px solid var(--line)}
+.platform-refs h4{margin:.6rem 0 .12rem;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--sub)}
+.platform-refs .rows{margin:.25rem 0 0}
+.platform-refs .rows li{font-size:.89rem;padding:.35rem 0}
+.platform-refs .rows li:first-child{border-top:0}
+.platform-disclosure{margin-top:.9rem;font-size:.81rem;color:var(--sub)}
