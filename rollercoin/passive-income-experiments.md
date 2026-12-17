@@ -8,11 +8,16 @@ labels:
   - MiningBlocks
 ---
 
-**Watch the video:** [RollerCoin, Writing & Video Making: My Passive Income Experiments](https://youtu.be/Ual_SejwxjI)
+<figure class="article-video-embed">
+<div class="article-video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/Ual_SejwxjI" title="More than games? RollerCoin, blogging and making side incomes" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+<figcaption><a href="https://youtu.be/Ual_SejwxjI">Open on YouTube</a> · <a href="https://www.youtube.com/@passiveallincome">AllPassive channel</a></figcaption>
+</figure>
 
-With a new RollerCoin season approaching, I’ve been looking at my setup and asking a simple question: what should I test next? In this video, I walk through the event details I’m watching, the bonus shown on my account, and the market decisions I’m still weighing.
+With a new <a href="https://rollercoin.com/?r=lr91xa72" rel="sponsored nofollow">RollerCoin</a> season approaching, I’ve been looking at my setup and asking a simple question: what should I test next? In this video, I walk through the event details I’m watching, the bonus shown on my account, and the market decisions I’m still weighing.
 
-I also show some early MiningBlocks experiments and the creative work that sits around these games. It’s a look at the whole process—what I’m trying, what I’m learning, and what still needs figuring out.
+I also show some early <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> experiments and the creative work that sits around these games. It’s a look at the whole process—what I’m trying, what I’m learning, and what still needs figuring out.
 
 ## My RollerCoin Freon setup
 
@@ -22,7 +27,7 @@ The bonus on my account is around 3,000% with the setup shown in the video. That
 
 I’m also considering what to do with some miners and hamsters ahead of the event. Selling before an event might make sense for one account and not another. Prices can move, and I don’t know in advance how the market will respond, so I’m treating this as a decision to observe—not a guaranteed strategy.
 
-For more detail, read my [RollerCoin Freon season breakdown](https://www.publish0x.com/why-opportunities-are-leaving-pakistan/strategic-breakdown-for-the-upcoming-rollercoin-freon-season-xmgekng?a=openOWr4a7).
+For more detail, read my <a href="https://www.publish0x.com/why-opportunities-are-leaving-pakistan/strategic-breakdown-for-the-upcoming-rollercoin-freon-season-xmgekng?a=openOWr4a7" rel="sponsored nofollow">RollerCoin Freon season breakdown</a>.
 
 ## What I’m testing in MiningBlocks
 
@@ -36,17 +41,11 @@ I’m curious whether affordable traffic can help people discover a project, but
 
 ![Project files and folders used in my video-making workflow](/rollercoin/images/creative-workflow.png)
 
-Writing is another part of this process. A useful article or video can keep helping people find an idea after the day it was made, but it still takes planning, writing, updating, and sharing. I’ve collected more thoughts in my post about [passive income platforms I use](https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog?a=openOWr4a7).
+Writing is another part of this process. A useful article or video can keep helping people find an idea after the day it was made, but it still takes planning, writing, updating, and sharing. I’ve collected more thoughts in my post about <a href="https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog?a=openOWr4a7" rel="sponsored nofollow">passive income platforms I use</a>.
 
 I also share how I make videos on a roughly $100 laptop. My workflow is simple: gather screenshots and clips, sort them into folders, decide what story the material can support, then build the edit and sound around it. I’m still improving the process, and making these videos helps me follow through on what I’m learning.
 
 When I say passive income, I don’t mean income without work. I mean making something—a video, article, visual tool, or system—that may keep being useful after the first session.
 
-## Useful links
-
-- **Join RollerCoin:** https://rollercoin.com/?r=lr91xa72
-- **RollerCoin Freon season breakdown:** https://www.publish0x.com/why-opportunities-are-leaving-pakistan/strategic-breakdown-for-the-upcoming-rollercoin-freon-season-xmgekng?a=openOWr4a7
-- **Passive income platforms I use:** https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog?a=openOWr4a7
-- **Join MiningBlocks:** https://miningblocks.club/?Referral=112280
 
 Some links are referral links. Please review each platform’s terms before joining. Figures and experiences described here are personal, may change, and are not guarantees of income.

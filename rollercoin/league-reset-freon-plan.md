@@ -4,11 +4,18 @@ title: "The League Reset Changed My Freon Plan. Here’s How I’m Rethinking It
 description: "My RollerCoin league moved, my power screen has several numbers that are easy to mix up, and Freon is no longer an automatic buy for me. Here’s the account math and the choices I’m weighing."
 ---
 
+<figure class="article-video-embed">
+<div class="article-video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/P5H9ZLyt0uQ" title="Freon vs miners? Thinking through the RollerCoin league reset" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+</div>
+<figcaption><a href="https://youtu.be/P5H9ZLyt0uQ">Open on YouTube</a> · <a href="https://www.youtube.com/@passiveallincome">AllPassive channel</a></figcaption>
+</figure>
+
 [![Watch the RollerCoin league reset video](images/league-reset/youtube-thumbnail.png)](https://youtu.be/P5H9ZLyt0uQ)
 
 # The League Reset Changed My Freon Plan. Here’s How I’m Rethinking It
 
-I had a plan for this season: save RLT, build around Freon, and use the extra power to improve my share while it lasts. Then the league ranges changed, and I had to stop and look at my account again.
+I had a plan for this <a href="https://rollercoin.com/?r=lr91xa72" rel="sponsored nofollow">RollerCoin</a> season: save RLT, build around Freon, and use the extra power to improve my share while it lasts. Then the league ranges changed, and I had to stop and look at my account again.
 
 I was frustrated. I had spent time putting the setup together, and suddenly the gap looked much bigger. After taking a breath, I went back to the screenshots and calculator instead of spending everything just to catch up. Here’s what I found, and how I’m thinking about it now.
 
@@ -66,9 +73,6 @@ For now, I’m going to keep grinding, open crates, watch miner prices, and comp
 
 I’m still working out the right route for this season. If the league changes affected your plan too, what are you considering—Freon, more miner power, or keeping your RLT flexible?
 
-Want to try the game? [Play RollerCoin](https://rollercoin.com/?r=lr91xa72).
+For a longer look at the season, see my <a href="https://www.publish0x.com/why-opportunities-are-leaving-pakistan/strategic-breakdown-for-the-upcoming-rollercoin-freon-season-xmgekng?a=openOWr4a7" rel="sponsored nofollow">RollerCoin Freon season breakdown on Publish0x</a>.
 
 *The numbers and prices above come from my saved account and calculator screenshots. They describe my captured scenarios, not guaranteed in-game results or current market prices.*
-
-
-▶️ **Watch the full video on YouTube:** [The League Reset Changed My Freon Plan](https://youtu.be/P5H9ZLyt0uQ).
