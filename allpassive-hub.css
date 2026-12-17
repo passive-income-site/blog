@@ -68,3 +68,78 @@ h1,h2,h3,.logo{font-family:Newsreader,Georgia,serif;letter-spacing:-.027em}
 @media(max-width:690px){.guide-reading{grid-template-columns:1fr}.guide-step h2{font-size:1.75rem}.section-lede{margin-top:.2rem}}
 
 .front-intro.start-panel h1{font-size:clamp(2.4rem,4.25vw,3.75rem)}
+
+/* Night edition. Inks, links and surfaces are separate from action colors. */
+:root{
+  color-scheme:dark;
+  --paper:#0e1513;
+  --cream:#17221e;
+  --panel:#1c2a24;
+  --ink:#f5efe2;
+  --sub:#bbc9c0;
+  --pine:#9ce0be;
+  --rust:#f5c37e;
+  --line:#35483f;
+  --action:#a5e5c4;
+  --action-ink:#142b21;
+  --chrome:#101a16;
+  --recess:#121b17;
+  --radius:.9rem;
+}
+html,body{background:var(--paper)}
+body{min-height:100vh;display:flex;flex-direction:column}
+body>main{flex:1 0 auto}
+::selection{background:var(--rust);color:var(--action-ink)}
+a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--rust);outline-offset:4px}
+.mast{background:var(--chrome);border-top:0;border-bottom:1px solid var(--line)}
+.mast-inner{min-height:64px}
+.mast .logo{font-size:1.83rem;color:var(--ink)}
+.mast .logo-icon{background:var(--action);color:var(--action-ink);border-radius:.3em}
+.mast .nav a{color:var(--sub)}
+.mast .nav a:hover,.mast .nav a[aria-current=page]{color:var(--pine)}
+.label,.small-label,.section-head .label{color:var(--rust)}
+.button,.platform-card-actions a.button{color:var(--action-ink);background:var(--action);border-color:transparent;border-radius:.45rem}
+.button:hover,.platform-card-actions a.button:hover{color:var(--action-ink);background:#caf3de}
+.diagram{background:var(--panel);color:var(--ink);border-radius:var(--radius);border-top:3px solid var(--rust)}
+.foot{background:var(--chrome)}
+.front-intro.start-panel{
+  position:relative;isolation:isolate;overflow:hidden;align-items:end;
+  margin:clamp(1rem,3.4vw,2.2rem) auto clamp(1.25rem,3vw,2rem);
+  padding:clamp(1.15rem,4.8vw,3.4rem);
+  background:radial-gradient(ellipse at 96% 0,#294b3c 0,transparent 62%),linear-gradient(113deg,#14241d,#182f25);
+  border:1px solid #456354;border-radius:clamp(.8rem,1.7vw,1.35rem);
+}
+.start-panel::before{content:"";position:absolute;z-index:-1;inset:0;background:repeating-linear-gradient(90deg,transparent 0 39px,#9ce0be11 39px 40px),repeating-linear-gradient(0deg,transparent 0 39px,#9ce0be11 39px 40px);mask-image:linear-gradient(100deg,transparent 42%,black)}
+.front-intro.start-panel h1{font-size:clamp(2.55rem,6vw,5.45rem);line-height:.93;max-width:12ch;margin:.16em 0 .18em;text-wrap:balance}
+.start-deck{max-width:43ch;color:#cbd9d0}
+.start-links{justify-content:flex-start;align-content:flex-end;max-width:18rem;justify-self:end}
+.start-links .button{padding:.6rem .9rem;white-space:nowrap}
+.section{padding:clamp(1.55rem,3.8vw,2.75rem) 0}
+.section-head{margin-bottom:clamp(.85rem,1.7vw,1.35rem)}
+.section-head h2,.pagehead h1,.atlas-section-head h2{text-wrap:balance}
+.section-head .label{margin-bottom:.28rem;max-width:none}
+.card,.rail,.resource-card,.recent-tile,.growth-home-feature,.article-referrals,.guide-example{border-radius:var(--radius)}
+.card,.recent-tile{border:1px solid var(--line);overflow:hidden}
+.recent-tile:first-child{border-top:2px solid var(--rust)}
+.card:not(.platform-card):not(.resource-card){padding:1.15rem}
+.recent-copy{padding:.9rem .95rem .55rem}
+.recent-copy h3{font-size:clamp(1.33rem,2.15vw,1.8rem)}
+.recent-copy>p:not(.small-label){margin-bottom:.6rem}
+.recent-tile .tile-video{border-top-color:var(--line);margin-inline:.95rem}
+.recent-tile:hover,.card:hover:has(a){border-color:#638676}
+.recent-tile:first-child:hover{border-top-color:var(--rust)}
+.pagehead{padding-block:clamp(1.9rem,4.5vw,3.6rem) clamp(.85rem,2.7vw,1.45rem)}
+.content{font-size:clamp(.98rem,1.1vw,1.06rem);line-height:1.74}
+.content figure{margin-inline:0}
+.content figure figcaption{font-size:.86rem;color:var(--sub)}
+.content img,.article-video-frame{border:1px solid var(--line);border-radius:.7rem}
+.article-video-frame{background:var(--recess)}
+.video-start{border-radius:.55rem;background:var(--panel);border-left-color:var(--rust)}
+.rail,.guide-example{border-top-color:var(--rust)}
+@media(max-width:690px){
+  .mast-inner{min-height:0}
+  .front-intro.start-panel{padding:1.15rem;margin-top:1rem;gap:.85rem}
+  .front-intro.start-panel h1{font-size:clamp(2.6rem,10vw,4rem)}
+  .start-links{justify-self:start;max-width:none}
+  .start-panel::before{mask-image:linear-gradient(135deg,transparent 32%,black)}
+}
