@@ -1,0 +1,13 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign paths = '/|/rollercoin/|/posts/|/passive-loops.html|/earning-guides.html|/platforms.html|/growth-blog.html|/platform-rollercoin.html|/platform-miningblocks.html|/platform-faucetpay.html|/platform-publish0x.html|/platform-leadsleap.html|/platform-mein-ppc.html|/guide-rollercoin-rlt.html|/guide-measure-traffic-test.html|/guide-check-a-withdrawal.html|/growth-video-into-a-blog.html|/growth-voice-before-music.html|/growth-learn-one-tool.html' | split: '|' %}
+{% for path in paths %}<url><loc>{{ path | absolute_url | xml_escape }}</loc></url>
+{% endfor %}
+{% assign articles = site.pages | concat: site.posts %}
+{% for entry in articles %}{% if entry.youtube_id or entry.sitemap == true or entry.collection == 'posts' %}{% unless entry.sitemap == false or paths contains entry.url %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc></url>
+{% endunless %}{% endif %}{% endfor %}
+</urlset>

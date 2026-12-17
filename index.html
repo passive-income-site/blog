@@ -7,19 +7,41 @@ permalink: /
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Earning and learning | AllPassive</title>
 <meta name="description" content="Working notes and practical guides on passive loops, online earning platforms, and learning to make better work."><meta name="theme-color" content="#f8f5ed">
-<link rel="stylesheet" href="allpassive-hub.css"><script defer src="youtube-cards.js"></script></head>
+<link rel="stylesheet" href="allpassive-hub.css"><script defer src="youtube-cards.js"></script><link rel="canonical" href="https://passive-income-site.github.io/blog/"><script defer src="passive-loops.js"></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap mast-inner"><a class="logo" href="./"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a><nav class="nav" aria-label="Main navigation"><a href="passive-loops.html">Loops</a><a href="earning-guides.html">Earning guides</a><a href="platforms.html">Platforms</a><a href="growth-blog.html" class="journal-nav">Growth blog</a></nav></div></header>
 <main class="wrap" id="main"><section class="front-intro start-panel" aria-labelledby="home-title">
 <div><p class="label">AllPassive / Earning notes</p><h1 id="home-title">Online earning, tested.</h1><p class="start-deck">Compare platforms, see what a test cost, and read what actually happened.</p></div>
-<div class="start-links"><a href="#recent" class="button">Latest experiments ↓</a><a href="#platforms">Compare platforms →</a><a href="https://www.youtube.com/@passiveallincome">YouTube channel ↗</a></div>
+<div class="start-links"><a href="#recent" class="button">Start learning ↓</a><a href="#platforms">Compare platforms →</a><a href="https://www.youtube.com/@passiveallincome">YouTube channel ↗</a></div>
 </section>
-<section class="section recent-section" id="recent" aria-labelledby="recent-title">
-<div class="section-head"><div><p class="label">Recent earning articles</p><h2 id="recent-title">Latest experiments</h2></div><a class="story-link" href="posts/#archive-title">Browse all video posts →</a></div>
-<div class="grid recent-grid"><article class="recent-tile"><a href="rollercoin/rollercoin-burning-event-freon.html" aria-labelledby="recent-post-1"><img src="https://i.ytimg.com/vi/0o8WiyuvrE4/maxresdefault.jpg" data-youtube-thumb="0o8WiyuvrE4" alt="" width="1280" height="720" fetchpriority="high"><div class="recent-copy"><p class="small-label">RollerCoin event notes</p><h3 id="recent-post-1" data-youtube-title="0o8WiyuvrE4">Open Crates Now? ~ RollerCoin Strategy &amp; MiningBlocks Test</h3><p>What I bought, what I listed, and why I waited before opening crates.</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a><a class="tile-video" href="https://youtu.be/0o8WiyuvrE4">Watch video ↗</a></article><article class="recent-tile"><a href="rollercoin/passive-income-experiments.html" aria-labelledby="recent-post-2"><img src="https://i.ytimg.com/vi/Ual_SejwxjI/maxresdefault.jpg" data-youtube-thumb="Ual_SejwxjI" alt="" width="1672" height="941"><div class="recent-copy"><p class="small-label">Across platforms</p><h3 id="recent-post-2" data-youtube-title="Ual_SejwxjI">More than games? ~ RollerCoin, blogging &amp; making side incomes</h3><p>A Freon setup, MiningBlocks, and the work around each experiment.</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a><a class="tile-video" href="https://youtu.be/Ual_SejwxjI">Watch video ↗</a></article><article class="recent-tile"><a href="rollercoin/league-reset-freon-plan.html" aria-labelledby="recent-post-3"><img src="https://i.ytimg.com/vi/P5H9ZLyt0uQ/maxresdefault.jpg" data-youtube-thumb="P5H9ZLyt0uQ" alt="" width="1280" height="720"><div class="recent-copy"><p class="small-label">RollerCoin strategy</p><h3 id="recent-post-3" data-youtube-title="P5H9ZLyt0uQ">Freon vs miners? ~ Thinking through the RollerCoin league reset</h3><p>How I compared miner power, temporary boosts, and the RLT I had left.</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a><a class="tile-video" href="https://youtu.be/P5H9ZLyt0uQ">Watch video ↗</a></article></div></section><section class="section" id="loops"><div class="section-head"><div><p class="label">Repeatable cycles</p><h2>Passive loops</h2></div></div><div class="grid"><article class="card"><p class="small-label">01 / Platform loop</p><h3>Watch, compare, decide</h3><p>Watch one market or event. Record what changed, make a small decision, then check what actually happened.</p><a href="passive-loops.html#platform-loop">See the example →</a></article><article class="card"><p class="small-label">02 / Content loop</p><h3>Record, write, reuse</h3><p>Make one video around a question. Turn the screenshots and details into a post people can return to.</p><a href="passive-loops.html#content-loop">See the example →</a></article><article class="card"><p class="small-label">03 / Payment loop</p><h3>Test, track, verify</h3><p>Keep a record of the time or credit you spent and check what actually arrived separately.</p><a href="passive-loops.html#payment-loop">See the example →</a></article></div></section>
-<section class="section platform-shelf" id="platforms" aria-labelledby="platform-shelf-title">
+<section class="section recent-section" id="recent" aria-labelledby="recent-title"><div class="section-head"><div><p class="label">Articles and videos</p><h2 id="recent-title">Learn and earn at the same time</h2></div><a class="story-link" href="posts/#archive-title">Browse all video posts →</a></div>
+{% assign video_entries = site.pages | concat: site.posts | where_exp: 'entry', 'entry.youtube_id' %}
+{% assign shown = '' %}
+<div class="grid recent-grid">
+{% for card in (1..6) %}
+{% assign best = nil %}{% assign best_date = -1 %}
+{% for entry in video_entries %}
+{% if entry.title and entry.url %}
+{% assign key = '|' | append: entry.url | append: '|' %}
+{% unless shown contains key %}
+{% assign rank = 0 %}{% if entry.date %}{% assign rank = entry.date | date: '%Y%m%d%H%M%S' | plus: 0 %}{% endif %}
+{% if rank > best_date %}{% assign best = entry %}{% assign best_date = rank %}{% endif %}
+{% endunless %}
+{% endif %}
+{% endfor %}
+{% if best == nil %}{% break %}{% endif %}
+<article class="recent-tile"><a href="{{ best.url | relative_url }}" aria-labelledby="recent-post-{{ card }}"><img src="https://i.ytimg.com/vi/{{ best.youtube_id }}/maxresdefault.jpg" data-youtube-thumb="{{ best.youtube_id }}" alt="" width="1280" height="720"{% if card > 3 %} loading="lazy"{% endif %}><div class="recent-copy"><p class="small-label">{{ best.date | date: '%b %d, %Y' }}</p><h3 id="recent-post-{{ card }}" data-youtube-title="{{ best.youtube_id }}">{{ best.title | escape }}</h3><p>{{ best.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a><a class="tile-video" href="https://youtu.be/{{ best.youtube_id }}">Watch video ↗</a></article>
+{% assign shown = shown | append: '|' | append: best.url | append: '|' %}
+{% endfor %}
+</div></section><section class="section" id="loops"><div class="section-head"><div><p class="label">Hands-on workflows</p><h2>Passive loops</h2></div><a class="story-link" href="passive-loops.html">Open the full loop guide →</a></div><p class="section-lede">Open a card for steps, video timestamps, related posts, and labeled platform links.</p><div class="grid loop-grid"><details class="loop-card" id="home-platform-loop" data-loop-key="platform-loop">
+<summary><img class="" src="loop-market.webp" alt="RollerCoin marketplace and calculator footage" width="800" height="400" loading="lazy"><div class="loop-summary-copy"><p class="small-label">01 / Game decisions</p><h3>Watch, compare, decide</h3><span class="loop-toggle" aria-hidden="true">View steps</span></div></summary>
+<div class="loop-body"><ol class="loop-checklist"><li><label><input type="checkbox" data-step="1"><span>Record your normal power</span></label><p>Separate base power from boosts. <a href="https://youtu.be/EdJBgOZufFw?t=91">Calculator at 1:31 ↗</a></p></li><li><label><input type="checkbox" data-step="2"><span>Compare the boost with waiting</span></label><p>Note the cost and expiry. <a href="rollercoin/league-reset-freon-plan.html">Read the league reset breakdown</a> · <a href="https://youtu.be/0o8WiyuvrE4?t=99">Freon decision at 1:39 ↗</a></p></li><li><label><input type="checkbox" data-step="3"><span>Check what really happened</span></label><p>Record a completed trade or race result, not an asking price. <a href="rollercoin/rollercoin-burning-event-freon.html">Read the burning event notes</a></p></li></ol><p class="loop-status" data-loop-status aria-live="polite">0 of 3 steps checked</p><button type="button" data-loop-reset>Reset checklist</button><p><a href="guide-rollercoin-rlt.html">Open the guide →</a></p><p class="loop-fine"><b>Platform links:</b> <a href="https://rollercoin.com/?r=lr91xa72" rel="sponsored nofollow">RollerCoin (referral) ↗</a>. I may benefit if you join.</p></div></details><details class="loop-card" id="home-content-loop" data-loop-key="content-loop">
+<summary><img class="" src="loop-content.webp" alt="Folder of clips and source screenshots from the editing workflow" width="800" height="400" loading="lazy"><div class="loop-summary-copy"><p class="small-label">02 / Publishing</p><h3>Record, write, reuse</h3><span class="loop-toggle" aria-hidden="true">View steps</span></div></summary>
+<div class="loop-body"><ol class="loop-checklist"><li><label><input type="checkbox" data-step="1"><span>Pick one question to record</span></label><p>Keep the video focused on something you actually tried. <a href="https://youtu.be/0o8WiyuvrE4?t=121">Writing and video at 2:01 ↗</a></p></li><li><label><input type="checkbox" data-step="2"><span>Save the frame that proves the detail</span></label><p>Pair a screenshot with what it shows and what it doesn’t. <a href="growth-video-into-a-blog.html">Read the video-to-blog notes</a></p></li><li><label><input type="checkbox" data-step="3"><span>Link the two formats</span></label><p>Let the article hold details readers might look up later. <a href="rollercoin/passive-income-experiments.html">See the companion article</a> · <a href="https://youtu.be/0o8WiyuvrE4?t=149">Publishing at 2:29 ↗</a></p></li></ol><p class="loop-status" data-loop-status aria-live="polite">0 of 3 steps checked</p><button type="button" data-loop-reset>Reset checklist</button><p><a href="growth-video-into-a-blog.html">Open the guide →</a></p><p class="loop-fine"><b>Platform links:</b> <a href="https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog?a=openOWr4a7" rel="sponsored nofollow">Publish0x (referral) ↗</a>. I may benefit if you join.</p></div></details><details class="loop-card" id="home-payment-loop" data-loop-key="payment-loop">
+<summary><img class="" src="loop-payment.webp" alt="MiningBlocks Sell Material screen from the traffic-loop video" width="800" height="400" loading="lazy"><div class="loop-summary-copy"><p class="small-label">03 / Traffic and payments</p><h3>Test, track, verify</h3><span class="loop-toggle" aria-hidden="true">View steps</span></div></summary>
+<div class="loop-body"><ol class="loop-checklist"><li><label><input type="checkbox" data-step="1"><span>Log the starting point</span></label><p>Separate your time, credit spent, and starting balance. <a href="https://youtu.be/hpemT8IXvII?t=145">MiningBlocks screen at 2:25 ↗</a></p></li><li><label><input type="checkbox" data-step="2"><span>Change one thing</span></label><p>Try one placement or listing and record what it did. <a href="earning/free-crypto-traffic-loop.html">Read the free traffic loop</a> · <a href="https://youtu.be/0o8WiyuvrE4?t=176">Ad test at 2:56 ↗</a></p></li><li><label><input type="checkbox" data-step="3"><span>Check the receiving record</span></label><p>Only count what you can match to a receipt. <a href="https://youtu.be/0o8WiyuvrE4?t=392">Withdrawal records at 6:32 ↗</a> · <a href="guide-check-a-withdrawal.html">Use the withdrawal guide</a></p></li></ol><p class="loop-status" data-loop-status aria-live="polite">0 of 3 steps checked</p><button type="button" data-loop-reset>Reset checklist</button><p><a href="guide-measure-traffic-test.html">Open the guide →</a></p><p class="loop-fine"><b>Platform links:</b> <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks (referral) ↗</a> · <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay (referral) ↗</a> · <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap (referral) ↗</a> · <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">mein.ppc (referral) ↗</a>. I may benefit if you join.</p></div></details></div></section><section class="section platform-shelf" id="platforms" aria-labelledby="platform-shelf-title">
 <div class="section-head"><div><p class="label">Platform directory</p><h2 id="platform-shelf-title">Platforms and what I’ve tested</h2></div><a class="story-link" href="{{ '/platforms.html' | relative_url }}">Compare the platforms →</a></div>
-{% assign keys = 'rollercoin,miningblocks,faucetpay,publish0x,mein-ppc' | split: ',' %}
+{% assign keys = 'rollercoin,miningblocks,faucetpay,publish0x,mein-ppc,leadsleap' | split: ',' %}
 {% assign candidates = site.pages | concat: site.posts %}
 <div class="grid platform-shelf-grid">
 {% for key in keys %}
@@ -57,11 +79,18 @@ permalink: /
 {% assign group = 'Paid-to-promote site' %}
 {% assign description = 'Where I checked the displayed earnings after the ad test.' %}
 {% assign visit = 'https://mein-ppc.com/register?ref=acorpsek' %}
-{% assign notes = '/rollercoin/rollercoin-burning-event-freon.html#my-miningblocks-ad-test-and-faucetpay' %}
+{% assign notes = '/platform-mein-ppc.html' %}
 {% assign old = 'ad,test' | split: ',' %}
+{% when 'leadsleap' %}
+{% assign name = 'LeadsLeap' %}
+{% assign group = 'Ad credits' %}
+{% assign description = 'Where I used credits to put a link in front of readers.' %}
+{% assign visit = 'https://leadsleap.com/?r=karoshi11' %}
+{% assign notes = '/platform-leadsleap.html' %}
+{% assign old = 'traffic,test' | split: ',' %}
 {% endcase %}
 {% assign matches = candidates | where_exp: 'entry', 'entry.platforms contains key' %}
-<article class="card platform-card">
+<article class="card platform-card"><img class="platform-art" src="platform-art-{{ key }}.webp" alt="" width="800" height="400" loading="lazy"><div class="platform-card-copy">
 <p class="small-label">{{ group }}</p><h3>{{ name }}</h3><p>{{ description }}</p>
 <div class="platform-card-actions"><a class="button" href="{{ visit | escape }}" rel="sponsored nofollow" aria-label="Open {{ name }} (referral link)">Open platform ↗</a><a href="{{ notes | relative_url }}">Platform notes</a></div>
 <div class="platform-refs"><h4>Related reading</h4><ul class="rows">
@@ -91,6 +120,7 @@ permalink: /
 {% when 'marketplace' %}{% assign link = '/rollercoin/passive-income-experiments.html' %}{% assign title = 'My first MiningBlocks marketplace notes' %}{% assign anchor = '#what-im-testing-in-miningblocks' %}
 {% when 'payout' %}{% assign link = '/earning-guides.html' %}{% assign title = 'How to read a payout record' %}{% assign anchor = '#payout' %}
 {% when 'writing' %}{% assign link = '/growth-video-into-a-blog.html' %}{% assign title = 'Turn a video into a useful article' %}{% assign anchor = '' %}
+{% when 'traffic' %}{% assign link = '/earning/free-crypto-traffic-loop.html' %}{% assign title = 'The MiningBlocks, FaucetPay and LeadsLeap loop' %}{% assign anchor = '' %}
 {% when 'test' %}{% assign link = '/earning-guides.html' %}{% assign title = 'Check what a small test cost' %}{% assign anchor = '#test' %}
 {% endcase %}
 {% unless used contains link %}
@@ -98,11 +128,11 @@ permalink: /
 {% assign count = count | plus: 1 %}
 {% endunless %}
 {% endfor %}
-</ul></div></article>
+</ul></div></div></article>
 {% endfor %}
 </div>
 <p class="platform-disclosure">The “Open platform” links are referrals and may benefit me if you join. The articles describe my own tests, not promised earnings.</p>
-</section><div class="split section"><section aria-labelledby="quick-guides"><p class="label">Earning guides</p><h2 id="quick-guides">Before I spend or start</h2><ul class="rows"><li><a href="earning-guides.html#test">Check what one small test really cost</a><small>Record the time, fees, and credit used.</small></li><li><a href="earning-guides.html#payout">Read a payout without mixing up totals</a><small>Track what was shown, requested, and received.</small></li><li><a href="earning-guides.html#boost">Compare a temporary boost with keeping RLT</a><small>Read the RollerCoin league reset case study.</small></li></ul><a href="earning-guides.html" class="story-link">All earning guides →</a></section><aside class="rail home-growth" aria-labelledby="growth" id="growth-blog">
+</section><div class="split section"><section aria-labelledby="quick-guides"><p class="label">Earning guides</p><h2 id="quick-guides">Before I spend or start</h2><ul class="rows"><li><a href="guide-measure-traffic-test.html">Check what one small test really cost</a><small>Record the time, fees, and credit used.</small></li><li><a href="guide-check-a-withdrawal.html">Read a payout without mixing up totals</a><small>Track what was shown, requested, and received.</small></li><li><a href="guide-rollercoin-rlt.html">Compare a temporary boost with keeping RLT</a><small>Read the RollerCoin league reset case study.</small></li></ul><a href="earning-guides.html" class="story-link">All earning guides →</a></section><aside class="rail home-growth" aria-labelledby="growth" id="growth-blog">
 <p class="label">The Growth Blog</p><h2 id="growth">Away from the numbers</h2><p>Notes on making videos, writing, and learning with the laptop I have.</p>
 <article class="growth-home-feature"><a href="growth-video-into-a-blog.html"><img src="rollercoin/images/creative-workflow.png" alt="" loading="lazy"><div><p class="small-label">Writing</p><h3>A video can become more than one post</h3><p>What I keep from a recording and turn into an article people can use.</p></div></a></article>
 <ul class="rows">
@@ -112,4 +142,4 @@ permalink: /
 <a href="growth-blog.html" class="story-link">Browse the Growth Blog →</a>
 </aside></div>
 </main>
-<footer class="foot"><div class="wrap"><p>AllPassive collects my own experiments and what I learn from them. The results shown are snapshots, not promised earnings.</p><a href="posts/">Older article archive</a></div></footer></body></html>
+<footer class="foot"><div class="wrap"><p>AllPassive collects my own experiments and what I learn from them. The results shown are snapshots, not promised earnings.</p><a href="posts/">Video article archive</a><a href="sitemap.xml">Sitemap</a></div></footer></body></html>
