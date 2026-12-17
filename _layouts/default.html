@@ -22,7 +22,9 @@
 {% assign paths = 'rollercoin/rollercoin-burning-event-freon.md|rollercoin/passive-income-experiments.md|rollercoin/league-reset-freon-plan.md' | split: '|' %}
 {% assign covers = '/rollercoin/assets/rollercoin-burning-event-freon/rollercoin-event-cover.webp|/rollercoin/images/featured-thumbnail.png|/rollercoin/images/league-reset/youtube-thumbnail.png' | split: '|' %}
 {% assign tags = 'RollerCoin event notes|Across platforms|RollerCoin strategy' | split: '|' %}
-{% assign videos = '|https://youtu.be/Ual_SejwxjI|https://youtu.be/P5H9ZLyt0uQ' | split: '|' %}
+{% assign videos = 'https://youtu.be/0o8WiyuvrE4|https://youtu.be/Ual_SejwxjI|https://youtu.be/P5H9ZLyt0uQ' | split: '|' %}
+{% assign article_index = -1 %}
+{% for path in paths %}{% if page.path == path %}{% assign article_index = forloop.index0 %}{% endif %}{% endfor %}
 {% assign archive = false %}
 {% if page.path == 'rollercoin/index.md' or page.path == 'earning/index.md' or page.path == 'posts/index.md' or page.path == 'library.md' %}{% assign archive = true %}{% endif %}
 <main id="main" class="wrap">
@@ -44,12 +46,30 @@
 <section class="section archive-more"><div class="section-head"><h2>Go deeper</h2></div><div class="grid"><article class="card"><h3>Platforms</h3><p>Find RollerCoin, MiningBlocks, FaucetPay, and Publish0x notes in one place.</p><a href="{{ '/platforms.html' | relative_url }}">Compare the platforms →</a></article><article class="card"><h3>Loops and guides</h3><p>See how I document a test, a video, or a payout.</p><a href="{{ '/passive-loops.html' | relative_url }}">See the loops →</a><br><a href="{{ '/earning-guides.html' | relative_url }}">Read the earning guides →</a></article><article class="card"><h3>Growth blog</h3><p>The work around the experiments: writing, editing, and learning new tools.</p><a href="{{ '/growth-blog.html' | relative_url }}">Read the growth blog →</a></article></div></section>
 {% else %}
 <header class="pagehead article-heading"><p class="label">{% if page.path contains roller %}RollerCoin / Field notes{% elsif page.path contains earning %}Earning / Field notes{% else %}AllPassive / Field notes{% endif %}</p><h1>{{ page.title | escape }}</h1>{% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}<a class="crumb" href="{{ '/rollercoin/' | relative_url }}">← RollerCoin articles</a></header>
+{% if article_index >= 0 %}
+<div class="video-start" aria-label="Article video and platform links">
+<a class="button" href="{{ videos[article_index] }}">▶ Watch the video on YouTube</a>
+<a class="story-link" href="#platform-links">Platform and referral links ↓</a>
+</div>
+{% endif %}
 <div class="reading">
-<article class="content legacy-body">{{ content | replace: 'src="/rollercoin/', prefix }}</article>
+<article class="content legacy-body">{{ content | replace: 'src="/rollercoin/', prefix }}
+{% if article_index >= 0 %}
+<section class="article-referrals" id="platform-links" aria-labelledby="platform-links-title">
+<p class="small-label">Links from my videos</p><h2 id="platform-links-title">Platforms in this post</h2>
+<p>These are referral links and may benefit me if you join. My examples aren’t an earnings guarantee.</p>
+<ul class="rows">
+<li><a rel="sponsored nofollow" href="https://rollercoin.com/?r=lr91xa72">RollerCoin referral ↗</a><small>Mining game, events and the miner marketplace.</small></li>
+{% if article_index != 2 %}<li><a rel="sponsored nofollow" href="https://miningblocks.club/?Referral=112280">MiningBlocks referral ↗</a><small>Marketplace and the ad tool I tested.</small></li>{% endif %}
+{% if article_index == 0 %}<li><a rel="sponsored nofollow" href="https://faucetpay.io/r/7521825">FaucetPay referral ↗</a><small>Where I check withdrawal records.</small></li>
+<li><a rel="sponsored nofollow" href="https://mein-ppc.com/register?ref=acorpsek">mein.ppc referral ↗</a><small>The site I promoted in the one block ad test.</small></li>{% endif %}
+</ul></section>
+{% endif %}
+</article>
 <aside class="rail" aria-labelledby="related-title"><p class="label">Keep reading</p><h2 id="related-title">Related articles</h2><ul class="rows">
 {% for path in paths %}{% unless page.path == path %}{% assign entry = site.pages | where: 'path', path | first %}{% if entry %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>{% endif %}{% endunless %}{% endfor %}
 </ul><p><a href="{{ '/platform-rollercoin.html' | relative_url }}">RollerCoin platform notes →</a></p>
-{% if page.path contains 'freon-plan' %}<p><a href="https://youtu.be/P5H9ZLyt0uQ">Watch the league reset video ↗</a></p>{% elsif page.path contains 'passive-income-experiments' %}<p><a href="https://youtu.be/Ual_SejwxjI">Watch the experiments video ↗</a></p>{% else %}<p><a href="{{ '/platform-miningblocks.html' | relative_url }}">MiningBlocks notes →</a><br><a href="{{ '/platform-faucetpay.html' | relative_url }}">FaucetPay notes →</a></p>{% endif %}</aside>
+{% if article_index == 0 %}<p><a href="{{ '/platform-miningblocks.html' | relative_url }}">MiningBlocks notes →</a><br><a href="{{ '/platform-faucetpay.html' | relative_url }}">FaucetPay notes →</a></p>{% endif %}</aside>
 </div>
 {% endif %}
 </main><footer class="foot"><div class="wrap"><p>AllPassive collects my own experiments and what I learn from them. Results shown are snapshots, not promised earnings.</p><a href="{{ '/posts/' | relative_url }}">All articles</a></div></footer></body></html>
