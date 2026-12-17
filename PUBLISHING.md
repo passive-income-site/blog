@@ -20,3 +20,22 @@ Video article cards ask YouTube for the current title when readers open the site
 ## Sitemap
 
 The public sitemap is `/blog/sitemap.xml`. Videos with a `youtube_id` and standard Jekyll posts are included automatically. For another content page, use `sitemap: true` in its front matter or add its canonical URL path to the static sitemap list. Use `sitemap: false` to exclude an article. The sitemap omits duplicate archive routes and non-content files.
+
+## Add a post or lesson to the Passive Loops field guide
+
+Add one or more workflow keys to the article's front matter. The newest five matching, dated articles appear under “Read and watch next” when the site rebuilds. A post can appear in more than one workflow. This works for articles with or without a video.
+
+```yaml
+---
+layout: default
+title: "What my second traffic test showed"
+date: 2026-12-18
+description: "What I measured in a second test."
+loops: [payment-loop]
+loop_notes:
+  payment-loop: "I could match the withdrawal to a receipt, but not to a specific ad."
+sitemap: true
+---
+```
+
+Available keys: `platform-loop` (game decisions), `content-loop` (publishing), and `payment-loop` (traffic and payments). Keep each optional `loop_notes` entry to one source-backed takeaway. The card shows that note instead of the article description. The diagrams and featured case studies are edited by hand; new tags and takeaways update the reference lists, not the editorial advice. Set `sitemap: true` for a new standalone non-video Markdown page when it should also be in the public sitemap.

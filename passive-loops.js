@@ -26,7 +26,17 @@
     if (!id) return;
     const item = document.getElementById(id);
     if (item?.matches('details[data-loop-key]')) item.open = true;
+    if (item?.closest('details[data-loop-key]')) item.closest('details[data-loop-key]').open = true;
   }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('[data-atlas-step]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const step = document.getElementById(link.hash.slice(1));
+    const detail = step?.closest('details[data-loop-key]');
+    if (!detail) return;
+    detail.open = true;
+    step.querySelector('input')?.focus({preventScroll: true});
+  });
   openLinkedLoop();
   window.addEventListener('hashchange', openLinkedLoop);
 })();
