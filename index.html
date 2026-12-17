@@ -7,12 +7,12 @@ permalink: /
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Earning and learning | AllPassive</title>
 <meta name="description" content="Working notes and practical guides on passive loops, online earning platforms, and learning to make better work."><meta name="theme-color" content="#0c1020">
-<link rel="stylesheet" href="allpassive-hub.css?v=ink"><script defer src="youtube-cards.js"></script><link rel="canonical" href="https://passive-income-site.github.io/blog/"><link rel="stylesheet" href="passive-atlas.css?v=ink"></head>
+<link rel="stylesheet" href="allpassive-hub.css?v=ink"><script defer src="youtube-cards.js"></script><link rel="canonical" href="https://passive-income-site.github.io/blog/"><link rel="stylesheet" href="passive-atlas.css?v=ink"><link rel="stylesheet" href="allpassive-front.css"></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap mast-inner"><a class="logo" href="./"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a><nav class="nav" aria-label="Main navigation"><a href="passive-loops.html">Loops</a><a href="earning-guides.html">Earning guides</a><a href="platforms.html">Platforms</a><a href="growth-blog.html" class="journal-nav">Growth blog</a></nav></div></header>
-<main class="wrap" id="main"><section class="front-intro start-panel" aria-labelledby="home-title">
-<div><p class="label">AllPassive / Earning notes</p><h1 id="home-title">Online earning, tested.</h1><p class="start-deck">Compare platforms, see what a test cost, and read what actually happened.</p></div>
-<div class="start-links"><a href="#recent" class="button">Start learning ↓</a><a href="#platforms">Compare platforms →</a><a href="https://www.youtube.com/@passiveallincome">YouTube channel ↗</a></div>
+<main class="wrap" id="main"><section class="front-intro start-panel start-panel-v2" aria-labelledby="home-title">
+<div><p class="label">AllPassive / Earning notes</p><h1 id="home-title">Online earning, tested.</h1><p class="start-deck">I test earning platforms, track what they cost, and show what actually happened.</p></div>
+<div class="start-links"><a href="#recent" class="button">Read the latest posts ↓</a><a href="#platforms">Compare platforms →</a><a href="https://www.youtube.com/@passiveallincome">YouTube channel ↗</a></div>
 </section>
 <section class="section recent-section" id="recent" aria-labelledby="recent-title"><div class="section-head"><div><p class="label">Articles and videos</p><h2 id="recent-title">Learn and earn at the same time</h2></div><a class="story-link" href="posts/#archive-title">Browse all video posts →</a></div>
 {% assign video_entries = site.pages | concat: site.posts | where_exp: 'entry', 'entry.youtube_id' %}
@@ -40,7 +40,7 @@ permalink: /
 <article id="home-platform-loop" class="home-flow atlas-amber"><p class="home-flow-label"><span>01</span> Game decisions</p><h3>Spend, hold, or wait?</h3><ol class="home-flow-steps"><li><span aria-hidden="true">1</span> Base power</li><li><span aria-hidden="true">2</span> Price the boost</li><li><span aria-hidden="true">3</span> Check the result</li></ol><p class="home-flow-note">Is that number a listing price or a completed sale?</p><div class="home-flow-links"><a href="passive-loops.html#platform-loop">Open the workflow →</a><a href="rollercoin/rollercoin-burning-event-freon.html">See the RollerCoin example →</a></div></article>
 <article id="home-content-loop" class="home-flow atlas-mint"><p class="home-flow-label"><span>02</span> Publishing</p><h3>One test, two formats</h3><ol class="home-flow-steps"><li><span aria-hidden="true">1</span> Record it</li><li><span aria-hidden="true">2</span> Save proof</li><li><span aria-hidden="true">3</span> Link the two</li></ol><p class="home-flow-note">A good post explains the screen the video moved past.</p><div class="home-flow-links"><a href="passive-loops.html#content-loop">Open the workflow →</a><a href="growth-video-into-a-blog.html">See the writing example →</a></div></article>
 <article id="home-payment-loop" class="home-flow atlas-blue"><p class="home-flow-label"><span>03</span> Traffic and payments</p><h3>Follow the money</h3><ol class="home-flow-steps"><li><span aria-hidden="true">1</span> Log cost</li><li><span aria-hidden="true">2</span> Test one ad</li><li><span aria-hidden="true">3</span> Match the receipt</li></ol><p class="home-flow-note">A dashboard total is not a payout or the return on one ad.</p><div class="home-flow-links"><a href="passive-loops.html#payment-loop">Open the workflow →</a><a href="earning/free-crypto-traffic-loop.html">See the traffic example →</a></div></article>
-</div></section><section class="section platform-shelf home-platforms" id="platforms" aria-labelledby="platform-shelf-title">
+</div></section><section class="section platform-shelf home-platforms" id="platforms" data-platform-field aria-labelledby="platform-shelf-title">
 <div class="section-head"><div><p class="label">Platform directory</p><h2 id="platform-shelf-title">Platforms and what I’ve tested</h2></div><a class="story-link" href="{{ '/platforms.html' | relative_url }}">Compare the platforms →</a></div>
 {% assign keys = 'rollercoin,miningblocks,faucetpay,publish0x,mein-ppc,leadsleap' | split: ',' %}
 {% assign candidates = site.pages | concat: site.posts %}
@@ -48,6 +48,7 @@ permalink: /
 {% for key in keys %}
 {% case key %}
 {% when 'rollercoin' %}
+{% assign capture_caption = 'Marketplace listing, not a sale' %}
 {% assign name = 'RollerCoin' %}
 {% assign group = 'Mining game' %}
 {% assign description = 'Miner prices, races, and what to do with RLT.' %}
@@ -55,6 +56,7 @@ permalink: /
 {% assign notes = '/platform-rollercoin.html' %}
 {% assign old = 'burn,league,experiments' | split: ',' %}
 {% when 'miningblocks' %}
+{% assign capture_caption = 'Material listings in the marketplace' %}
 {% assign name = 'MiningBlocks' %}
 {% assign group = 'Marketplace and ads' %}
 {% assign description = 'Marketplace notes and the results of a small ad test.' %}
@@ -62,6 +64,7 @@ permalink: /
 {% assign notes = '/platform-miningblocks.html' %}
 {% assign old = 'ad,marketplace' | split: ',' %}
 {% when 'faucetpay' %}
+{% assign capture_caption = 'FaucetPay’s earn menu' %}
 {% assign name = 'FaucetPay' %}
 {% assign group = 'Payment wallet' %}
 {% assign description = 'How I check what a site reported against what arrived.' %}
@@ -69,6 +72,7 @@ permalink: /
 {% assign notes = '/platform-faucetpay.html' %}
 {% assign old = 'ad,payout' | split: ',' %}
 {% when 'publish0x' %}
+{% assign capture_caption = 'The companion write-up on Publish0x' %}
 {% assign name = 'Publish0x' %}
 {% assign group = 'Publishing' %}
 {% assign description = 'The written notes that go alongside my videos.' %}
@@ -76,6 +80,7 @@ permalink: /
 {% assign notes = '/platform-publish0x.html' %}
 {% assign old = 'experiments,writing' | split: ',' %}
 {% when 'mein-ppc' %}
+{% assign capture_caption = 'MiningBlocks ad views for the mein.ppc test' %}
 {% assign name = 'mein.ppc' %}
 {% assign group = 'Traffic testing' %}
 {% assign description = 'Where I checked the displayed earnings after the ad test.' %}
@@ -83,6 +88,7 @@ permalink: /
 {% assign notes = '/platform-mein-ppc.html' %}
 {% assign old = 'ad,test' | split: ',' %}
 {% when 'leadsleap' %}
+{% assign capture_caption = 'The My Credit Ads dashboard' %}
 {% assign name = 'LeadsLeap' %}
 {% assign group = 'Ad credits' %}
 {% assign description = 'Where I used credits to put a link in front of readers.' %}
@@ -91,8 +97,10 @@ permalink: /
 {% assign old = 'traffic,test' | split: ',' %}
 {% endcase %}
 {% assign matches = candidates | where_exp: 'entry', 'entry.platforms contains key' %}
-<article class="card platform-card"><img class="platform-art" src="platform-art-{{ key }}.webp" alt="" width="800" height="400" loading="lazy"><div class="platform-card-copy">
-<p class="platform-role">{{ group }}</p><h3>{{ name }}</h3><p class="platform-blurb">{{ description }}</p>
+<article class="card platform-card platform-field">
+<div class="platform-field-heading"><p class="platform-role">{{ group }}</p><h3>{{ name }}</h3></div>
+<figure class="platform-shot"><img src="platform-field-{{ key }}.webp" alt="" width="800" height="342" loading="lazy"><figcaption>{{ capture_caption | escape }}</figcaption></figure>
+<div class="platform-card-copy"><p class="platform-blurb">{{ description }}</p>
 <div class="platform-card-actions"><a class="button" href="{{ visit | escape }}" rel="sponsored nofollow" aria-label="Open {{ name }} (referral link)">{% if key == 'publish0x' %}Read on Publish0x{% else %}Visit site{% endif %} ↗</a><a href="{{ notes | relative_url }}">Platform notes</a></div>
 <div class="platform-refs"><h4>Start reading</h4><ul class="rows">
 {% assign used = '' %}{% assign count = 0 %}

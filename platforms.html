@@ -4,16 +4,17 @@ permalink: /platforms.html
 ---
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c1020">
-<title>Compare the platforms | AllPassive</title><meta name="description" content="What each platform did in my videos, where to open it, and which articles explain the results."><link rel="canonical" href="https://passive-income-site.github.io/blog/platforms.html"><link rel="stylesheet" href="allpassive-hub.css?v=ink"></head>
+<title>Compare the platforms | AllPassive</title><meta name="description" content="What each platform did in my videos, where to open it, and which articles explain the results."><link rel="canonical" href="https://passive-income-site.github.io/blog/platforms.html"><link rel="stylesheet" href="allpassive-hub.css?v=ink"><link rel="stylesheet" href="allpassive-front.css"></head>
 <body><a class="skip" href="#main">Skip to content</a><header class="mast"><div class="wrap mast-inner"><a class="logo" href="./"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a><nav class="nav" aria-label="Main navigation"><a href="passive-loops.html">Loops</a><a href="earning-guides.html">Earning guides</a><a href="platforms.html">Platforms</a><a class="journal-nav" href="growth-blog.html">Growth Blog</a></nav></div></header>
 <main class="wrap" id="main"><header class="pagehead"><p class="label">Platform directory</p><h1>Compare the platforms</h1><p>What each platform did in my videos, where to open it, and which articles explain the results.</p></header><section class="section platform-shelf" id="platforms" aria-labelledby="platform-shelf-title">
 <div class="section-head"><div><p class="label">Platform directory</p><h2 id="platform-shelf-title">Platforms and what I’ve tested</h2></div></div>
 {% assign keys = 'rollercoin,miningblocks,faucetpay,publish0x,mein-ppc,leadsleap' | split: ',' %}
 {% assign candidates = site.pages | concat: site.posts %}
-<div class="grid platform-shelf-grid">
+<div class="grid platform-shelf-grid" data-platform-field>
 {% for key in keys %}
 {% case key %}
 {% when 'rollercoin' %}
+{% assign capture_caption = 'Marketplace listing, not a sale' %}
 {% assign name = 'RollerCoin' %}
 {% assign group = 'Mining game' %}
 {% assign description = 'Miner prices, races, and what to do with RLT.' %}
@@ -21,6 +22,7 @@ permalink: /platforms.html
 {% assign notes = '/platform-rollercoin.html' %}
 {% assign old = 'burn,league,experiments' | split: ',' %}
 {% when 'miningblocks' %}
+{% assign capture_caption = 'Material listings in the marketplace' %}
 {% assign name = 'MiningBlocks' %}
 {% assign group = 'Mining simulator and ads' %}
 {% assign description = 'Marketplace notes and the results of a small ad test.' %}
@@ -28,6 +30,7 @@ permalink: /platforms.html
 {% assign notes = '/platform-miningblocks.html' %}
 {% assign old = 'ad,marketplace' | split: ',' %}
 {% when 'faucetpay' %}
+{% assign capture_caption = 'FaucetPay’s earn menu' %}
 {% assign name = 'FaucetPay' %}
 {% assign group = 'Payment wallet' %}
 {% assign description = 'How I check what a site reported against what arrived.' %}
@@ -35,6 +38,7 @@ permalink: /platforms.html
 {% assign notes = '/platform-faucetpay.html' %}
 {% assign old = 'ad,payout' | split: ',' %}
 {% when 'publish0x' %}
+{% assign capture_caption = 'The companion write-up on Publish0x' %}
 {% assign name = 'Publish0x' %}
 {% assign group = 'Publishing' %}
 {% assign description = 'The written notes that go alongside my videos.' %}
@@ -42,6 +46,7 @@ permalink: /platforms.html
 {% assign notes = '/platform-publish0x.html' %}
 {% assign old = 'experiments,writing' | split: ',' %}
 {% when 'mein-ppc' %}
+{% assign capture_caption = 'MiningBlocks ad views for the mein.ppc test' %}
 {% assign name = 'mein.ppc' %}
 {% assign group = 'Paid-to-promote site' %}
 {% assign description = 'Where I checked the displayed earnings after the ad test.' %}
@@ -49,6 +54,7 @@ permalink: /platforms.html
 {% assign notes = '/platform-mein-ppc.html' %}
 {% assign old = 'ad,test' | split: ',' %}
 {% when 'leadsleap' %}
+{% assign capture_caption = 'The My Credit Ads dashboard' %}
 {% assign name = 'LeadsLeap' %}
 {% assign group = 'Ad credits' %}
 {% assign description = 'Where I used credits to put a link in front of readers.' %}
@@ -57,8 +63,10 @@ permalink: /platforms.html
 {% assign old = 'traffic,test' | split: ',' %}
 {% endcase %}
 {% assign matches = candidates | where_exp: 'entry', 'entry.platforms contains key' %}
-<article class="card platform-card"><img class="platform-art" src="platform-art-{{ key }}.webp" alt="" width="800" height="400" loading="lazy"><div class="platform-card-copy">
-<p class="small-label">{{ group }}</p><h3>{{ name }}</h3><p>{{ description }}</p>
+<article class="card platform-card platform-field">
+<div class="platform-field-heading"><p class="platform-role">{{ group }}</p><h3>{{ name }}</h3></div>
+<figure class="platform-shot"><img src="platform-field-{{ key }}.webp" alt="" width="800" height="342" loading="lazy"><figcaption>{{ capture_caption | escape }}</figcaption></figure>
+<div class="platform-card-copy"><p class="platform-blurb">{{ description }}</p>
 <div class="platform-card-actions"><a class="button" href="{{ visit | escape }}" rel="sponsored nofollow" aria-label="Open {{ name }} (referral link)">Open platform ↗</a><a href="{{ notes | relative_url }}">Platform notes</a></div>
 <div class="platform-refs"><h4>Related reading</h4><ul class="rows">
 {% assign used = '' %}{% assign count = 0 %}

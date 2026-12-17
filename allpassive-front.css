@@ -1,0 +1,48 @@
+/* Homepage opening and platform field cards. Loaded after the shared theme. */
+.front-intro.start-panel.start-panel-v2{
+  display:block;
+  margin:clamp(.9rem,2.65vw,1.8rem) 0 clamp(1.1rem,3vw,1.65rem);
+  padding:clamp(1.15rem,4vw,2.75rem);
+  border:1px solid var(--line);
+  border-left:3px solid var(--action);
+  border-radius:.8rem;
+  background:linear-gradient(145deg,#17213e 0%,#111a30 72%);
+  overflow:visible;
+}
+.start-panel-v2::before{display:none}
+.front-intro.start-panel.start-panel-v2 h1{
+  max-width:none;
+  white-space:normal;
+  font-size:clamp(2.75rem,5.85vw,4.8rem);
+  line-height:.99;
+  text-wrap:balance;
+  text-align:left;
+  margin:.13em 0 .16em;
+}
+.start-panel-v2 .label{margin:0;color:var(--rust)}
+.start-panel-v2 .start-deck{max-width:58ch;line-height:1.55}
+.start-panel-v2 .start-links{
+  justify-content:flex-start;
+  max-width:none;
+  margin-top:1.05rem;
+  gap:.35rem 1.15rem;
+}
+.start-panel-v2 .start-links>a:not(.button){display:inline-flex;align-items:center;min-height:2.5rem}
+.platform-shelf-grid .platform-field{padding:0;overflow:hidden;display:flex;flex-direction:column;border-radius:.7rem;border:1px solid var(--line)}
+.platform-field-heading{padding:.8rem .95rem .65rem}
+.platform-shelf-grid .platform-field h3{font-size:clamp(1.62rem,2.75vw,2.18rem);line-height:1;margin:.17rem 0 0;font-weight:700;color:var(--ink)}
+.platform-field .platform-role,.home-platforms .platform-field .platform-role{
+  display:block;color:var(--pine);background:none;padding:0;margin:0;
+  text-transform:uppercase;letter-spacing:.075em;font-size:.72rem;font-weight:800
+}
+.platform-shot{margin:0 .85rem;background:var(--recess);border:1px solid var(--line);overflow:hidden;border-radius:.5rem}
+.platform-shot img{display:block;width:100%;height:auto;aspect-ratio:2.34;object-fit:cover}
+.platform-shot figcaption{font-size:.73rem;color:var(--sub);padding:.35rem .55rem;border-top:1px solid var(--line);line-height:1.34}
+.platform-field .platform-card-copy{padding:.67rem .95rem .9rem}
+.platform-field .platform-blurb{font-size:.89rem;line-height:1.42;margin:0 0 .65rem}
+.platform-field .platform-card-actions{display:flex;flex-wrap:wrap;gap:.4rem .75rem}
+.platform-field .platform-card-actions a.button{padding:.42rem .7rem}
+@media(max-width:690px){
+  .front-intro.start-panel.start-panel-v2 h1{font-size:clamp(2.38rem,9.8vw,3.6rem)}
+  .start-panel-v2 .start-links{column-gap:.85rem}
+}
