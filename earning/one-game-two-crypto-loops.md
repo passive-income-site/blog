@@ -20,6 +20,8 @@ permalink: /earning/one-game-two-crypto-loops.html
 <figcaption><a href="https://youtu.be/dvf2df40z-Q">Watch One Game, Two Loops on YouTube</a> · <a href="{{ '/passive-loops.html#one-game-two-loops' | relative_url }}">See the two routes side by side</a></figcaption>
 </figure>
 
+*Some platform links in this article are referrals. I may benefit if you sign up through them.*
+
 When I open MiningBlocks, the first thing I notice is my mining power. If you’re new, it can look like everyone else is miles ahead. I was looking at the whole site through that one number. Then I started paying attention to what I could do with the things I picked up along the way: keep a miner, list materials, buy a small ad, or check what actually arrived after a withdrawal.
 
 That’s where the two loops in the video come from. One follows the funds: **MiningBlocks → FaucetPay → another site, such as DutchyCorp**. The other follows people: **an ad or shared link → a visit to a page → whatever the visitor chooses to do next**. I can use both routes in the same week, but I don’t count the same thing twice.
@@ -30,9 +32,9 @@ That’s where the two loops in the video come from. One follows the funds: **Mi
 
 ## The MiningBlocks ad test
 
-MiningBlocks is a mining game simulator. Getting started doesn’t mean I have to buy an upgrade right away. There are daily tasks and boxes, but there’s also a reason I mention ads before the mining side: I could test a page without first building up a huge account.
+<a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks (referral link)</a> is a mining game simulator. Getting started doesn’t mean I have to buy an upgrade right away. There are daily tasks and boxes, but there’s also a reason I mention ads before the mining side: I could test a page without first building up a huge account.
 
-The game’s ad tool uses its currency, Blocks. A price I remember seeing was about **0.2 Blocks for 1,000 views**. That’s a past example, not a current quote. I check the rate and available campaign options in the account before I put anything into another ad. I’ve used advertising to send people to faucet pages and to try destinations such as Mein PPC, Rotate4All, and LeadsLeap.
+The game’s ad tool uses its currency, Blocks. A price I remember seeing was about **0.2 Blocks for 1,000 views**. That’s a past example, not a current quote. I check the rate and available campaign options in the account before I put anything into another ad. I’ve used advertising to send people to faucet pages and to try destinations such as <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC (referral link)</a>, Rotate4All, and LeadsLeap.
 
 ![A real MiningBlocks ad panel showing available views, total views and view time]({{ '/assets/two-loops/miningblocks-ad-panel.webp' | relative_url }})
 
@@ -42,7 +44,7 @@ I pick the page first and the ad source second. A page that explains one thing g
 
 ## FaucetPay: where I check the payout
 
-I use FaucetPay as a place to receive small MiningBlocks withdrawals. If I move funds, I look at the record on the sending site and then check what arrived on the receiving side. An in-game balance and an available balance on FaucetPay aren’t the same.
+I use <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay (referral link)</a> as a place to receive small MiningBlocks withdrawals. If I move funds, I look at the record on the sending site and then check what arrived on the receiving side. An in-game balance and an available balance on FaucetPay aren’t the same.
 
 The wallet is only part of the site. The faucet catalog is where I look through listings. The games and activity areas have other things to try. The faucet builder is for setting up a faucet rather than finding one. Deposit and earn are different sections again. I don’t include anything in my MiningBlocks result just because the option appears on the same site.
 
@@ -54,7 +56,7 @@ That’s why I use MiningBlocks and FaucetPay together. The game is where the ac
 
 ## Where DutchyCorp and the ads fit
 
-One place I might use those funds is DutchyCorp Autofaucet. The decision to top up a campaign is separate from the withdrawal. I can leave the funds alone if I don’t have a page I want to test. If I do, the paid-to-click wall is one way to put that page in front of people.
+One place I might use those funds is <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet (referral link)</a>. The decision to top up a campaign is separate from the withdrawal. I can leave the funds alone if I don’t have a page I want to test. If I do, the paid-to-click wall is one way to put that page in front of people.
 
 The other route starts with an ad, not a payout. I can use a MiningBlocks campaign or a faucet’s paid-to-click wall to send visitors to an article, a referral page, or my own site. Those are separate traffic sources. I note where each visit is supposed to come from rather than assuming everything that happened afterward was due to the ad.
 
@@ -64,7 +66,7 @@ On some campaigns a qualifying referral may earn points. If a platform allows me
 
 ## LeadsLeap: after someone sees the ad
 
-I don’t use LeadsLeap only for paid clicks. The email builder and list tools give me a way to stay in touch with people who chose to subscribe. The advertising tools let me promote a page when I have something worth sending people to. A MiningBlocks ad, a faucet ad wall, or a social post can all send visitors toward a LeadsLeap link. What those people do next matters more to me than the counter.
+I don’t use <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap (referral link)</a> only for paid clicks. The email builder and list tools give me a way to stay in touch with people who chose to subscribe. The advertising tools let me promote a page when I have something worth sending people to. A MiningBlocks ad, a faucet ad wall, or a social post can all send visitors toward a LeadsLeap link. What those people do next matters more to me than the counter.
 
 ![Three different outcomes from the ad workflow: a view, a destination visit and an email signup]({{ '/assets/two-loops/leadsleap-graphic.webp' | relative_url }})
 

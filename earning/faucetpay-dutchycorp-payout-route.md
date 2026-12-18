@@ -17,7 +17,9 @@ permalink: /earning/faucetpay-dutchycorp-payout-route.html
   
 [Watch this part of the video](https://youtu.be/dvf2df40z-Q?t=71) · [Read the full Two Loops article]({{ '/earning/one-game-two-crypto-loops.html' | relative_url }})
 
-FaucetPay is where I receive small withdrawals from MiningBlocks. If I want to try a campaign somewhere else, I can use those funds to top up a site such as DutchyCorp Autofaucet. I check what the receiving site supports before moving the funds.
+*Some platform links in this article are referrals. I may benefit if you sign up through them.*
+
+<a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay (referral link)</a> is where I receive small withdrawals from <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks (referral link)</a>. If I want to try a campaign somewhere else, I can use those funds to top up a site such as <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet (referral link)</a>. I check what the receiving site supports before moving the funds.
 
 ## What I use in FaucetPay
 

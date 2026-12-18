@@ -17,13 +17,15 @@ permalink: /earning/miningblocks-tasks-boxes-marketplace.html
   
 [Watch this part of the video](https://youtu.be/dvf2df40z-Q?t=366) · [Read the full Two Loops article]({{ '/earning/one-game-two-crypto-loops.html' | relative_url }})
 
-When I first open MiningBlocks, I see my mining power. It can be hard to know what to make of that number when you’re new. Some people have had years to add equipment and build up their accounts. I started by looking at the things I could do right away, including daily tasks and the advertising side.
+*Some platform links in this article are referrals. I may benefit if you sign up through them.*
+
+When I first open <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks (referral link)</a>, I see my mining power. It can be hard to know what to make of that number when you’re new. Some people have had years to add equipment and build up their accounts. I started by looking at the things I could do right away, including daily tasks and the advertising side.
 
 ## Starting with advertising
 
-I can use the in-game currency, Blocks, to run ads. One price I remember was about 0.2 Blocks for 1,000 views. Check the price and limits shown when you create a campaign. I’ve tried sending visitors to faucet sites, Mein PPC, Rotate4All, and LeadsLeap. I can repeat a campaign if I want to test a page again, and I look at what people do when they get there before deciding.
+I can use the in-game currency, Blocks, to run ads. One price I remember was about 0.2 Blocks for 1,000 views. Check the price and limits shown when you create a campaign. I’ve tried sending visitors to faucet sites, <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC (referral link)</a>, Rotate4All, and <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap (referral link)</a>. I can repeat a campaign if I want to test a page again, and I look at what people do when they get there before deciding.
 
-When I move a small MiningBlocks payout, I use FaucetPay. That gives me a place to receive it and decide where else I might use it. Advertising inside MiningBlocks is a separate decision about what to do with my Blocks.
+When I move a small MiningBlocks payout, I use <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay (referral link)</a>. That gives me a place to receive it and decide where else I might use it. Advertising inside MiningBlocks is a separate decision about what to do with my Blocks.
 
 ## Build the setup over time
 
