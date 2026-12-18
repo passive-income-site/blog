@@ -21,6 +21,10 @@ I won a <a href="https://rollercoin.com/?r=lr91xa72" rel="sponsored nofollow">Ro
 
 ## What I saw in the marketplace
 
+<figure class="article-graphic" style="margin:1rem 0 1.5rem"><img src="{{ '/assets/article-graphics/rollercoin-burning-event-freon-graphic.webp' | relative_url }}" alt="Read the listing: An asking price does not prove a sale.; Log the race: Keep the race result in its own line.; Recheck freon: Compare the crate options before opening." loading="lazy" decoding="async" style="width:100%;height:auto"><figcaption>What a miner listing actually showed, why I waited on Freon, and how I kept that separate from my race reward.</figcaption></figure>
+
+
+
 I bought miners when the listings looked cheap to me, expecting more demand around the burning event. Prices did rise in the stretch I was watching. One example was Luxe Symphony: I bought around 5 RLT and listed at 6.2 RLT. The screenshot shows my asking price, not a completed sale, so I’m not counting that difference as money made.
 
 ![Luxe Symphony marketplace listing at 6.2 RLT per unit showing zero sold at capture](assets/rollercoin-burning-event-freon/luxe-symphony-listing.png)

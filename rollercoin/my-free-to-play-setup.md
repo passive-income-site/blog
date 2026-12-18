@@ -16,6 +16,10 @@ I’d been playing <a href="https://rollercoin.com/?r=lr91xa72" rel="sponsored n
 
 ## Why I was mining XRP
 
+<figure class="article-graphic" style="margin:1rem 0 1.5rem"><img src="{{ '/assets/article-graphics/my-free-to-play-setup-graphic.webp' | relative_url }}" alt="Compare coins: Start with your own power estimate.; Check the league: Moving up does not guarantee more.; Look at the wallet: An estimate is not a withdrawal." loading="lazy" decoding="async" style="width:100%;height:auto"><figcaption>My RollerCoin setup, why I tried XRP, and why a higher estimate or league did not settle the decision.</figcaption></figure>
+
+
+
 I was mining XRP in the recording. I could check my power and compare the estimates for different coins. In the comparison I made, LTC looked like it could earn more, but XRP withdrawals had been quick for me. That mattered when I decided where to put my power.
 
 ![RollerCoin power and a calculator with estimated payouts for several coins](../archive-setup-91.webp)

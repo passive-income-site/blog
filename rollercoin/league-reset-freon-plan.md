@@ -24,6 +24,10 @@ I was frustrated. I had spent time putting the setup together, and suddenly the 
 
 ## The new range made me recheck the plan
 
+<figure class="article-graphic" style="margin:1rem 0 1.5rem"><img src="{{ '/assets/article-graphics/league-reset-freon-plan-graphic.webp' | relative_url }}" alt="Check the range: Use the new league table, not the old one.; Check your power: Base and temporary power are different.; Compare or wait: Price the boost before changing the setup." loading="lazy" decoding="async" style="width:100%;height:auto"><figcaption>Why I rechecked my miner power and compared the cost of Freon after the league ranges changed.</figcaption></figure>
+
+
+
 My earlier screenshot showed Diamond I at 200–375 EH. The updated table shows Diamond II at 350–800 EH, and that’s the range I’m now looking at. The screenshot also shows how much the ranges changed in several other leagues.
 
 The 800 EH figure is the top of the Diamond II range in this table. I’m using it to show the scale of the change—not claiming everyone needs 800 EH to enter or stay in Diamond II.
