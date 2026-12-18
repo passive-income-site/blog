@@ -30,7 +30,7 @@ permalink: /
 {% endif %}
 {% endfor %}
 {% if best == nil %}{% break %}{% endif %}
-<article class="recent-tile"><a href="{{ best.url | relative_url }}" aria-labelledby="recent-post-{{ card }}"><img src="https://i.ytimg.com/vi/{{ best.youtube_id }}/maxresdefault.jpg" data-youtube-thumb="{{ best.youtube_id }}" alt="" width="1280" height="720"{% if card > 3 %} loading="lazy"{% endif %}><div class="recent-copy"><p class="small-label">{{ best.date | date: '%b %d, %Y' }}</p><h3 id="recent-post-{{ card }}" data-youtube-title="{{ best.youtube_id }}">{{ best.title | escape }}</h3><p>{{ best.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a><a class="tile-video" href="https://youtu.be/{{ best.youtube_id }}">Watch video ↗</a></article>
+<article class="recent-tile"><a href="{{ best.url | relative_url }}" aria-labelledby="recent-post-{{ card }}"><img src="https://i.ytimg.com/vi/{{ best.youtube_id }}/maxresdefault.jpg" data-youtube-thumb="{{ best.youtube_id }}" alt="" width="1280" height="720"{% if card > 3 %} loading="lazy"{% endif %}><div class="recent-copy"><p class="small-label">{{ best.date | date: '%b %d, %Y' }}</p><h3 id="recent-post-{{ card }}"{% unless best.editorial_title %} data-youtube-title="{{ best.youtube_id }}"{% endunless %}>{{ best.title | escape }}</h3><p>{{ best.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a><a class="tile-video" href="https://youtu.be/{{ best.youtube_id }}">Watch video ↗</a></article>
 {% assign shown = shown | append: '|' | append: best.url | append: '|' %}
 {% endfor %}
 </div></section><section class="section home-workflows" id="loops">
