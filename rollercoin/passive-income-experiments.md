@@ -34,6 +34,10 @@ For more detail, read my <a href="https://www.publish0x.com/why-opportunities-ar
 
 ## What I’m testing in MiningBlocks
 
+<figure class="article-graphic" style="margin:1rem 0 1.5rem"><img src="{{ '/assets/article-graphics/passive-income-experiments-graphic.webp' | relative_url }}" alt="Pick one test: Start with a specific setup or listing.; Save the screen: Keep the price, unit and context together.; Explain the result: Say what the screenshot cannot prove." loading="lazy" decoding="async" style="width:100%;height:auto"><figcaption>A look at what I tested in RollerCoin and MiningBlocks, and why I kept the screenshots for a written follow-up.</figcaption></figure>
+
+
+
 ![MiningBlocks marketplace listing with item filters, crypto selection, and per-unit prices](/rollercoin/images/miningblocks-marketplace.png)
 
 MiningBlocks has a familiar mining-game feel, but its marketplace gives me another set of mechanics to explore. In the video, I look at miner listings with crypto prices, other marketplace activity, and the promotion tools I’ve been testing.

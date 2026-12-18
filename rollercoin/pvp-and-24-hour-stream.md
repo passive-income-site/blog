@@ -20,6 +20,10 @@ The team talked about events and sales, but I was more interested in the questio
 
 ## The part I wanted to try: Roller PvP
 
+<figure class="article-graphic" style="margin:1rem 0 1.5rem"><img src="{{ '/assets/article-graphics/pvp-and-24-hour-stream-graphic.webp' | relative_url }}" alt="Watch the matchup: Notice what the character screen shows.; Read the roadmap: Keep plans separate from what is live.; Try it yourself: See how it feels in an actual match." loading="lazy" decoding="async" style="width:100%;height:auto"><figcaption>What the livestream showed about Roller PvP, what was on the roadmap, and what I still wanted to try.</figcaption></figure>
+
+
+
 The PvP demo caught my eye because you’re controlling three characters at once. Seeing the characters lined up made it easier to understand why it might be challenging. I liked that it gave me something different to try, rather than another reason to check my mining power.
 
 ![Three characters on the Roller PvP selection screen](../archive-pvp-84.webp)

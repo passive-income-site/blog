@@ -16,6 +16,10 @@ I used to leave Freon alone and just keep my miners running. But when I recorded
 
 ## What I look at before a burning event
 
+<figure class="article-graphic" style="margin:1rem 0 1.5rem"><img src="{{ '/assets/article-graphics/freon-season-and-burning-events-graphic.webp' | relative_url }}" alt="Check unused miners: Would the room still work without them?; Read base power: Separate it from boosts and bonuses.; Compare the cost: Check the current league and event rules." loading="lazy" decoding="async" style="width:100%;height:auto"><figcaption>Compare unused miners, base power and the cost of Freon before you commit anything.</figcaption></figure>
+
+
+
 I start with miners that I can’t place or that have been sitting idle. If I burn something, I want to know what I’m giving up, what the event can return, and whether my room can still do what I need it to do afterward. A crate might return RLT or RST, but I don’t count it before it opens. I also compare the miner’s raw power and its bonus separately. Those numbers can tell a different story from the total on the room screen.
 
 ![The video compares unused miners in the burning event with the Freon screen](../archive-freon-64.jpg)
