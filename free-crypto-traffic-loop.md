@@ -25,6 +25,10 @@ On <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow"
 
 ## FaucetPay is where I check the withdrawal
 
+<figure class="article-graphic" style="margin:1rem 0 1.5rem"><img src="{{ '/assets/article-graphics/free-crypto-traffic-loop-graphic.webp' | relative_url }}" alt="Miningblocks: A listing is not a completed trade.; Faucetpay: Check what arrived in the wallet.; Leadsleap: Track what the ad actually did." loading="lazy" decoding="async" style="width:100%;height:auto"><figcaption>How I use MiningBlocks, FaucetPay, and LeadsLeap without treating a listing, a payout, and an ad click as the same thing.</figcaption></figure>
+
+
+
 <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay</a> is where I check that a withdrawal actually arrived. The [faucet directory at 7:00](https://youtu.be/hpemT8IXvII?t=420) is a separate option. I don’t count offers there as part of my MiningBlocks result just because I can see them in the same place.
 
 ## LeadsLeap is where I promote my links
