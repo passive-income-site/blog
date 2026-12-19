@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 670" width="1080" height="670" role="img" aria-labelledby="title desc">
+<title id="title">Where the rewards go</title>
+<desc id="desc">Two separate routes: games and writing may bring eligible rewards or tips, which can fund a project once received. MiningBlocks ad credits pay for an ad test, which is measured in visits or signups, not cash.</desc>
+<defs>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#edbf7c" opacity=".17"/></pattern>
+<marker id="gold" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0l10 5L0 10" fill="none" stroke="#edbf7c" stroke-width="1.4"/></marker>
+<marker id="sage" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0l10 5L0 10" fill="none" stroke="#a1c1ad" stroke-width="1.4"/></marker>
+</defs>
+<rect width="1080" height="670" fill="#191714"/>
+<rect x="20" y="20" width="1040" height="630" fill="none" stroke="#645241"/>
+<rect x="836" y="32" width="208" height="110" fill="url(#dots)"/>
+<path d="M48 76h38m839 0h111" stroke="#edbf7c" stroke-width="3"/>
+<g font-family="system-ui, sans-serif">
+<text x="101" y="83" fill="#edbf7c" font-size="24" font-weight="650" letter-spacing="4">ALLPASSIVE / START HERE</text>
+<text x="46" y="170" fill="#f7ead9" font-family="Georgia, serif" font-size="85" letter-spacing="-2">Where the rewards go</text>
+<text x="50" y="230" fill="#edbf7c" font-size="30" font-weight="700">01 / PAYOUT ROUTE</text>
+<text x="50" y="432" fill="#a1c1ad" font-size="30" font-weight="700">02 / AD CREDIT ROUTE</text>
+<path d="M50 374H1031M50 584H1031" stroke="#645241"/>
+<path d="M70 268H1023" stroke="#edbf7c" stroke-width="3" marker-end="url(#gold)"/>
+<path d="M70 467H1023" stroke="#a1c1ad" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#sage)"/>
+<g stroke-width="4" fill="#191714">
+<circle cx="70" cy="268" r="11" stroke="#edbf7c"/><circle cx="327" cy="268" r="11" stroke="#edbf7c"/><circle cx="581" cy="268" r="11" stroke="#edbf7c"/><circle cx="816" cy="268" r="11" stroke="#edbf7c"/>
+<rect x="59" y="456" width="22" height="22" stroke="#a1c1ad"/><rect x="426" y="456" width="22" height="22" stroke="#a1c1ad"/><rect x="749" y="456" width="22" height="22" stroke="#a1c1ad"/>
+</g>
+<g fill="#f7ead9" font-size="35" font-weight="650">
+<text x="50" y="319">Games<tspan x="50" dy="36">+ writing</tspan></text>
+<text x="307" y="319">Rewards<tspan x="307" dy="36">or tips</tspan></text>
+<text x="561" y="319">Payout<tspan x="561" dy="36" fill="#c6b9a9" font-size="27" font-weight="500">when eligible</tspan></text>
+<text x="796" y="319">Next<tspan x="796" dy="36">project</tspan></text>
+<text x="50" y="525">MiningBlocks<tspan x="50" dy="36">ad credits</tspan></text>
+<text x="417" y="525">Run an<tspan x="417" dy="36">ad test</tspan></text>
+<text x="740" y="525">Measure visits<tspan x="740" dy="36">or signups</tspan></text>
+</g>
+<text x="50" y="625" fill="#d7c8b6" font-size="29" font-weight="500">Ad credits pay for a test. They aren’t cash.</text>
+</g>
+</svg>
