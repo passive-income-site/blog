@@ -1,0 +1,18 @@
+{% capture jumps %}
+{% assign section_pieces = include.html | split: '<h2 ' %}
+{% for section_piece in section_pieces offset:1 %}
+  {% assign opening_tag = section_piece | split: '>' | first %}
+  {% if opening_tag contains 'id="' %}
+    {% assign section_id = opening_tag | split: 'id="' | last | split: '"' | first %}
+    {% assign section_title = section_piece | split: '</h2>' | first | prepend: '<h2 ' | strip_html | strip %}
+    {% if section_id != '' and section_title != '' %}<li><a href="#{{ section_id | escape }}">{{ section_title }}</a></li>{% endif %}
+  {% endif %}
+{% endfor %}
+{% endcapture %}
+{% assign jump_links = jumps | strip %}
+{% if jump_links != '' %}
+<nav class="ascii-note-panel ascii-section-nav" aria-label="On this page">
+<h2 class="ascii-article-label">On this page</h2>
+<ol>{{ jump_links }}</ol>
+</nav>
+{% endif %}

@@ -1,0 +1,13 @@
+{%- assign ascii_id = include.video_id | default: include.entry.youtube_id -%}
+{%- if ascii_id -%}
+  {%- assign ascii_path = '/assets/ascii-covers/' | append: ascii_id | append: '.webp' -%}
+  {%- assign ascii_cached = site.static_files | where: 'path', ascii_path | first -%}
+  {%- unless ascii_cached -%}
+    {%- assign ascii_path = '/assets/ascii-covers/unavailable.svg' -%}
+  {%- endunless -%}
+  <img class="ascii-cover-image" src="{{ ascii_path | relative_url }}" data-ascii-youtube="{{ ascii_id | escape }}" width="840" height="480" alt="" loading="lazy" decoding="async">
+{%- elsif include.entry.cover_image -%}
+  <img class="ascii-cover-image" src="{{ include.entry.cover_image | relative_url }}" width="1280" height="720" alt="" loading="lazy" decoding="async">
+{%- else -%}
+  <img class="ascii-cover-image" src="{{ '/assets/ascii-covers/unavailable.svg' | relative_url }}" width="840" height="480" alt="" loading="lazy" decoding="async">
+{%- endif -%}

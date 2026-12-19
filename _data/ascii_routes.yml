@@ -1,0 +1,48 @@
+- id: payout
+  index: "01"
+  title: Follow a payout
+  prompt: Where did the crypto actually arrive?
+  reference_title: Read the payout notes
+  reference_url: /earning/faucetpay-dutchycorp-payout-route.html
+  steps:
+    - title: MiningBlocks
+      label: Game balance
+      url: /platform-miningblocks.html
+    - title: FaucetPay
+      label: Check the receipt
+      url: /platform-faucetpay.html
+    - title: DutchyCorp
+      label: Optional next use
+      url: /earning/one-game-two-crypto-loops.html#where-dutchycorp-and-the-ads-fit
+- id: traffic
+  index: "02"
+  title: Run a traffic test
+  prompt: A delivered ad is not a visit or a signup.
+  reference_title: Read the traffic notes
+  reference_url: /earning/leadsleap-ppc-traffic.html
+  steps:
+    - title: MiningBlocks credits
+      label: In-game budget
+      url: /earning/one-game-two-crypto-loops.html#the-miningblocks-ad-test
+    - title: Ad campaign
+      label: Record views and cost
+      url: /guide-measure-traffic-test.html
+    - title: LeadsLeap
+      label: Check the destination
+      url: /platform-leadsleap.html
+- id: writing
+  index: "03"
+  title: Turn a test into a post
+  prompt: The same test can become a video and an article.
+  reference_title: Read the writing notes
+  reference_url: /growth-video-into-a-blog.html
+  steps:
+    - title: The experiment
+      label: Keep the useful evidence
+      url: /earning/what-is-passive-income.html#what-ive-earned
+    - title: The video
+      label: Show what happened
+      url: /rollercoin/passive-income-experiments.html
+    - title: Publish0x
+      label: Write up the details
+      url: /platform-publish0x.html

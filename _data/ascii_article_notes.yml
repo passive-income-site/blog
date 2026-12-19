@@ -1,0 +1,23 @@
+"/earning/what-is-passive-income.html":
+  platforms: [rollercoin, miningblocks, faucetpay, dutchycorp, leadsleap, mein-ppc, publish0x]
+  glance:
+    - label: Separate the setup from the upkeep
+      note: A setup can earn while I do other work. Daily clicks and trades are still work.
+      to: "#platforms-i-use"
+    - label: Read the result in the right units
+      note: About 50 RLT was an in-game reward; one Block was spent on an ad.
+      to: "#what-ive-earned"
+    - label: Pick one route to start
+      note: Check what it takes to reach a real payout before spending anything.
+      to: "#where-id-start"
+"/earning/one-game-two-crypto-loops.html":
+  glance:
+    - label: Follow the payout
+      note: MiningBlocks is where it starts. FaucetPay is where I check what arrived.
+      to: "#faucetpay-where-i-check-the-payout"
+    - label: Follow the visitor
+      note: A view, a page visit and an opt-in are three different results.
+      to: "#leadsleap-after-someone-sees-the-ad"
+    - label: Decide what a reward is good for
+      note: Compare keeping a miner, listing it or using Blocks for an ad.
+      to: "#back-to-mining-tasks-boxes-and-the-marketplace"
