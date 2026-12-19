@@ -9,21 +9,21 @@ permalink: /
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Earning and learning | AllPassive</title>
 <meta name="description" content="Working notes and practical guides on passive loops, online earning platforms, and learning to make better work.">
-<meta name="theme-color" content="#10100f">
+<meta name="theme-color" content="#eee5d2">
 <link rel="canonical" href="{{ '/' | absolute_url }}">
 <link rel="stylesheet" href="{{ '/allpassive-hub.css' | relative_url }}?v=ink">
 <link rel="stylesheet" href="{{ '/passive-atlas.css' | relative_url }}?v=ink">
 <link rel="stylesheet" href="{{ '/allpassive-front.css' | relative_url }}?v=brand">
 <link rel="stylesheet" href="{{ '/two-loops-case.css' | relative_url }}?v=2">
 <link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=start-here">
-<link rel="stylesheet" href="{{ '/ascii-editorial.css' | relative_url }}?v=1">
+<link rel="stylesheet" href="{{ '/ascii-editorial.css' | relative_url }}?v=poster-2">
 <script defer src="{{ '/youtube-cards.js' | relative_url }}"></script>
 </head>
-<body class="ascii-site ascii-home">
+<body class="ascii-site ascii-home press-home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast">
   <div class="wrap mast-inner">
-    <a class="logo ascii-mast-logo" href="{{ '/' | relative_url }}" aria-label="AllPassive home"><span class="ascii-mast-bug" aria-hidden="true">[ AP ]</span></a>
+    <a class="logo ascii-mast-logo" href="{{ '/' | relative_url }}" aria-label="AllPassive home"><span class="ascii-mast-bug" aria-hidden="true">AllPassive<span class="press-dot">.</span></span></a>
     <nav class="nav" aria-label="Main navigation">
       <a href="{{ '/passive-loops.html' | relative_url }}">Loops</a>
       <a href="{{ '/earning-guides.html' | relative_url }}">Earning guides</a>
@@ -34,30 +34,36 @@ permalink: /
   </div>
 </header>
 <main class="wrap" id="main">
-  <section class="ascii-billboard" aria-labelledby="home-title">
-    <div>
-      <p class="ascii-kicker ascii-billboard-tag">Field notes on earning online</p>
-      <h1 id="home-title">AllPassive<span aria-hidden="true">.</span></h1>
-    </div>
-    <div class="ascii-billboard-aside">
-      <p class="ascii-kicker"><span aria-hidden="true">+</span> Earning &amp; learning</p>
-      <p>I test small ways to earn online and keep notes on what worked, what didn’t, and what I’d try next.</p>
-    </div>
-  </section>
-
   {% assign start_here = site.pages | where: 'path', 'earning/what-is-passive-income.md' | first %}
   {% assign start_here_route = start_here.url | default: '/earning/what-is-passive-income.html' %}
   <article class="ascii-lead" aria-labelledby="feature-title">
     <div class="ascii-lead-copy">
-      <p class="ascii-kicker ascii-section-tag"><span>[ 01 ]</span> Start here</p>
-      <h2 id="feature-title">What is passive income?</h2>
-      <p class="ascii-lead-deck">How I use it to fund my side projects.</p>
-      <p>What earns while I’m doing other things, what still takes work, and how I use small payouts to fund the next thing I want to make.</p>
-      <a class="button ascii-cta" href="{{ start_here_route | relative_url }}">Read the guide <span aria-hidden="true">↗</span></a>
+      <p class="ascii-kicker ascii-section-tag"><span class="press-dash" aria-hidden="true"></span> AllPassive / Start here</p>
+      <h1 id="feature-title">What is <br>passive <em>income?</em></h1>
+      
+      <p>My mining setup can keep running while I edit a video. Clicking ads all morning is a different story. Here’s what still takes work, and what helps pay for my next project.</p>
+      <a class="button ascii-cta" href="{{ start_here_route | relative_url }}">Read the opening story <span aria-hidden="true">↗</span></a>
     </div>
     <figure class="ascii-lead-poster">
-      <img src="{{ '/assets/start-here/passive-income-map.svg' | relative_url }}" alt="Two paths: cash received can fund the next project; ad credits buy a test, not a payout." width="1080" height="670" fetchpriority="high">
-      <figcaption><span aria-hidden="true">FIG. 01</span><span>Where the rewards go</span></figcaption>
+      <svg class="press-proof" viewBox="0 0 540 320" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <defs><pattern id="ap-ink" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M1 3h.7M6 7h.8" stroke="#a4a388" stroke-width="1"/></pattern></defs>
+        <rect width="540" height="320" fill="#142328"/><rect width="540" height="320" fill="url(#ap-ink)" opacity=".45"/>
+        <g transform="rotate(-22 250 170)" fill="none">
+        {% for ring in (1..18) %}<ellipse cx="250" cy="130" rx="{{ ring | times: 4 | plus: 175 }}" ry="{{ ring | times: 3 | plus: 19 }}" stroke="#96ecb2" stroke-width="1.6"/>{% endfor %}
+        </g>
+        <g transform="translate(71,42) rotate(-11 100 115)">
+          <path d="M6 5H221V230L211 224 201 230 191 224 181 230 171 224 161 230 151 224 141 230 131 224 121 230 111 224 101 230 91 224 81 230 71 224 61 230 51 224 41 230 31 224 21 230 11 224 6 230Z" fill="#080f10" opacity=".38"/>
+          <path d="M0 0H215V222L205 216 195 222 185 216 175 222 165 216 155 222 145 216 135 222 125 216 115 222 105 216 95 222 85 216 75 222 65 216 55 222 45 216 35 222 25 216 15 222 5 216 0 222Z" fill="#eee6cf"/>
+          <g fill="#192522"><text x="18" y="27" font-size="12" font-family="monospace">01 / WALLET RECORD</text><path d="M18 38h179" stroke="#192522"/>
+          <text x="15" y="93" font-size="52" font-family="Georgia,serif" font-weight="bold" letter-spacing="-3">Payout</text><text x="18" y="122" font-size="16" font-family="monospace">MiningBlocks</text><text x="18" y="146" font-size="16" font-family="monospace">→ FaucetPay</text>
+          <path d="M18 164h177" stroke="#192522" stroke-dasharray="4 3"/><text x="18" y="191" font-size="14" font-family="monospace">CHECK WHAT ARRIVED</text></g>
+        </g>
+        <g transform="translate(278,94) rotate(10 100 80)">
+          <path d="M0 0h208v176l-9 -5 -10 5 -10 -5 -10 5 -10 -5 -10 5 -10 -5 -10 5 -10 -5 -10 5 -10 -5 -10 5 -10 -5 -10 5 -10 -5 -10 5 -10 -5 -10 5 -10 -5 -10 5 -9 -5z" fill="#f59b81"/>
+          <g fill="#30180f"><text x="16" y="25" font-size="12" font-family="monospace">02 / CAMPAIGN NOTE</text><path d="M16 36h175" stroke="#30180f"/><text x="14" y="79" font-size="43" font-family="Georgia,serif" font-weight="bold" letter-spacing="-2">Ad credit</text><text x="16" y="108" font-size="15" font-family="monospace">1 Block → ad test</text><path d="M16 123h175" stroke="#30180f" stroke-dasharray="4 3"/><text x="16" y="147" font-size="12" font-family="monospace">SPENT, NOT EARNED</text></g>
+        </g>
+      </svg>
+      <figcaption><span>Two entries from my notes</span><a href="{{ start_here_route | relative_url }}#what-ive-earned">See what counted ↗</a></figcaption>
     </figure>
   </article>
 
@@ -68,7 +74,7 @@ permalink: /
   <section class="ascii-archive" id="recent" aria-labelledby="recent-title">
     <header class="ascii-section-head">
       <div>
-        <p class="ascii-kicker ascii-section-tag"><span>[ 03 ]</span> The archive</p>
+        <p class="ascii-kicker ascii-section-tag">The archive</p>
         <h2 id="recent-title">Latest from the blog</h2>
       </div>
       <a href="{{ '/posts/' | relative_url }}#archive-title" class="ascii-small-link">All articles <span aria-hidden="true">↗</span></a>
@@ -94,17 +100,7 @@ permalink: /
       {% assign entry_folder = best.path | split: '/' | first %}
       <li class="ascii-card">
         <a href="{{ best.url | relative_url }}" class="ascii-card-link" aria-labelledby="recent-post-{{ card }}">
-          {% if best.youtube_id %}
-          <div class="ascii-cover ascii-card-art">
-            {% include ascii-cover.html entry=best %}
-          </div>
-          {% elsif best.cover_image %}
-          <div class="ascii-card-art ascii-card-original">
-            <img src="{{ best.cover_image | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async">
-          </div>
-          {% else %}
-          <div class="ascii-card-art ascii-card-index" aria-hidden="true"><span>[ {{ card | prepend: '0' }} ]</span><span>AllPassive<br>Field notes</span></div>
-          {% endif %}
+          <div class="ascii-cover ascii-card-art">{% include ascii-cover.html entry=best %}</div>
           <div class="ascii-card-label">
             <span aria-hidden="true">[ {{ card | prepend: '0' }} ]</span>
             <time datetime="{{ best.date | date: '%Y-%m-%d' }}">{{ best.date | date: '%b %d, %Y' }}</time>
@@ -113,7 +109,7 @@ permalink: /
           <div class="ascii-card-copy">
             <p class="ascii-kicker">{% if best.archive_label %}{{ best.archive_label | escape }}{% elsif entry_folder == 'rollercoin' %}RollerCoin{% elsif best.series == 'two-loops' %}The two loops{% else %}Field notes{% endif %}</p>
             <h3 id="recent-post-{{ card }}"{% if best.youtube_id and best.editorial_title != true %} data-youtube-title="{{ best.youtube_id }}"{% endif %}>{{ best.title | escape }}</h3>
-            {% if best.description %}<p>{{ best.description | escape }}</p>{% endif %}
+
           </div>
         </a>
       </li>
@@ -126,9 +122,9 @@ permalink: /
 <div class="section-head"><div><h2 id="home-loops-title">Loop field notes</h2></div><a class="story-link" href="{{ '/passive-loops.html' | relative_url }}">See how the sites connect →</a></div>
 <p class="section-lede">How I use a mining game, a small payout and an ad test without mixing up the results.</p>
 <div class="grid loop-home-grid">
-<article class="recent-tile loop-article-card" id="home-platform-loop"><a href="{{ '/earning/miningblocks-tasks-boxes-marketplace.html' | relative_url }}"><img src="{{ '/assets/two-loops/miningblocks-cover.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><div class="recent-copy"><p class="small-label">01 / MiningBlocks</p><h3>What I do with mining rewards</h3><p>Do the tasks, open a box, then decide what to keep or list.</p><span class="recent-read">Read about tasks and the marketplace →</span></div></a></article>
-<article class="recent-tile loop-article-card" id="home-payment-loop"><a href="{{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }}"><img src="{{ '/assets/two-loops/faucetpay-dutchycorp-cover.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><div class="recent-copy"><p class="small-label">02 / FaucetPay and DutchyCorp</p><h3>MiningBlocks withdrawal to FaucetPay</h3><p>Check what reached the wallet before deciding whether to fund another ad.</p><span class="recent-read">Read about moving a payout →</span></div></a></article>
-<article class="recent-tile loop-article-card" id="home-content-loop"><a href="{{ '/earning/leadsleap-ppc-traffic.html' | relative_url }}"><img src="{{ '/assets/two-loops/leadsleap-cover.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><div class="recent-copy"><p class="small-label">03 / LeadsLeap and ads</p><h3>What happened after a LeadsLeap Credit Ads click?</h3><p>An ad view, a visit and an email signup are three separate things.</p><span class="recent-read">Read about testing traffic →</span></div></a></article>
+<article class="recent-tile loop-article-card" id="home-platform-loop"><a href="{{ '/earning/miningblocks-tasks-boxes-marketplace.html' | relative_url }}">{% assign loop_post = site.pages | where: 'path', 'earning/miningblocks-tasks-boxes-marketplace.md' | first %}{% include ascii-cover.html entry=loop_post %}<div class="recent-copy"><p class="small-label">01 / MiningBlocks</p><h3>What I do with mining rewards</h3><p>Do the tasks, open a box, then decide what to keep or list.</p><span class="recent-read">Read about tasks and the marketplace →</span></div></a></article>
+<article class="recent-tile loop-article-card" id="home-payment-loop"><a href="{{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }}">{% assign loop_post = site.pages | where: 'path', 'earning/faucetpay-dutchycorp-payout-route.md' | first %}{% include ascii-cover.html entry=loop_post %}<div class="recent-copy"><p class="small-label">02 / FaucetPay and DutchyCorp</p><h3>MiningBlocks withdrawal to FaucetPay</h3><p>Check what reached the wallet before deciding whether to fund another ad.</p><span class="recent-read">Read about moving a payout →</span></div></a></article>
+<article class="recent-tile loop-article-card" id="home-content-loop"><a href="{{ '/earning/leadsleap-ppc-traffic.html' | relative_url }}">{% assign loop_post = site.pages | where: 'path', 'earning/leadsleap-ppc-traffic.md' | first %}{% include ascii-cover.html entry=loop_post %}<div class="recent-copy"><p class="small-label">03 / LeadsLeap and ads</p><h3>What happened after a LeadsLeap Credit Ads click?</h3><p>An ad view, a visit and an email signup are three separate things.</p><span class="recent-read">Read about testing traffic →</span></div></a></article>
 </div>
 <p class="loop-home-more"><a href="{{ '/earning/one-game-two-crypto-loops.html' | relative_url }}">Read the full One Game, Two Loops article →</a> <a href="https://youtu.be/dvf2df40z-Q">Watch the video ↗</a></p>
 </section>
@@ -192,7 +188,7 @@ permalink: /
 
   <section class="section ascii-shorts" id="shorts" aria-labelledby="shorts-title">
     <div class="ascii-short-copy">
-      <p class="ascii-kicker ascii-section-tag"><span>[ SHORTS ]</span> Earning mindset</p>
+      <p class="ascii-kicker ascii-section-tag">Watch / Earning mindset</p>
       <h2 id="shorts-title">Passive income looked easy until I tried it.</h2>
       <p>What happens when you go from watching somebody else do it to actually trying it yourself?</p>
       <a class="ascii-small-link" href="https://www.youtube.com/shorts/0v2SNflFNIk">Watch the Short <span aria-hidden="true">↗</span></a>
