@@ -8,6 +8,25 @@
     if (node instanceof HTMLImageElement) {
       const image = new URL('https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg');
       image.searchParams.set('v', String(thumbBucket));
+      if (node.hasAttribute('data-youtube-local') || node.hasAttribute('data-youtube-optional')) {
+        const remote = new Image();
+        remote.onload = () => {
+          // maxres can return a low-resolution stock placeholder instead of HTTP 404.
+          if (remote.naturalWidth < 320) {
+            remote.onerror();
+            return;
+          }
+          node.src = remote.src;
+          if (node.hasAttribute('data-youtube-optional')) node.parentElement.hidden = false;
+        };
+        remote.onerror = () => {
+          if (remote.src.includes('/maxresdefault.jpg')) {
+            remote.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+          }
+        };
+        remote.src = image.href;
+        continue;
+      }
       node.addEventListener('error', () => {
         if (!node.dataset.youtubeFallbackUsed) {
           node.dataset.youtubeFallbackUsed = 'true';

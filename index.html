@@ -6,18 +6,30 @@ permalink: /
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Earning and learning | AllPassive</title>
-<meta name="description" content="Working notes and practical guides on passive loops, online earning platforms, and learning to make better work."><meta name="theme-color" content="#0c1020">
-<link rel="stylesheet" href="allpassive-hub.css?v=ink"><script defer src="youtube-cards.js"></script><link rel="canonical" href="https://passive-income-site.github.io/blog/"><link rel="stylesheet" href="passive-atlas.css?v=ink"><link rel="stylesheet" href="allpassive-front.css"><link rel="stylesheet" href="{{ '/two-loops-case.css' | relative_url }}?v=2"></head>
+<meta name="description" content="Working notes and practical guides on passive loops, online earning platforms, and learning to make better work."><meta name="theme-color" content="#191714">
+<link rel="stylesheet" href="allpassive-hub.css?v=ink"><script defer src="youtube-cards.js"></script><link rel="canonical" href="https://passive-income-site.github.io/blog/"><link rel="stylesheet" href="passive-atlas.css?v=ink"><link rel="stylesheet" href="allpassive-front.css"><link rel="stylesheet" href="{{ '/two-loops-case.css' | relative_url }}?v=2"><link rel="stylesheet" href="editorial.css?v=1">
+</head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="mast"><div class="wrap mast-inner"><a class="logo" href="./"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a><nav class="nav" aria-label="Main navigation"><a href="passive-loops.html">Loops</a><a href="earning-guides.html">Earning guides</a><a href="platforms.html">Platforms</a><a href="growth-blog.html" class="journal-nav">Growth blog</a></nav></div></header>
-<main class="wrap" id="main"><section class="front-intro start-panel start-panel-v2" aria-labelledby="home-title">
-<div><p class="label">AllPassive / Earning notes</p><h1 id="home-title">Online earning, tested.</h1><p class="start-deck">I test earning platforms, track what they cost, and show what actually happened.</p></div>
-<div class="start-links"><a href="#recent" class="button">Read the latest posts ↓</a><a href="#platforms">Compare platforms →</a><a href="https://www.youtube.com/@passiveallincome">YouTube channel ↗</a></div>
+<header class="mast"><div class="wrap mast-inner"><a class="logo" href="./"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a><nav class="nav" aria-label="Main navigation"><a href="passive-loops.html">Loops</a><a href="earning-guides.html">Earning guides</a><a href="platforms.html">Platforms</a><a href="#shorts">Shorts</a><a href="growth-blog.html" class="journal-nav">Growth blog</a></nav></div></header>
+<main class="wrap home-editorial" id="main">
+<section class="editorial-intro" aria-labelledby="home-title">
+<h1 id="home-title">Learn and earn at the same time.</h1>
+<p>I test small ways to earn online and write down what they cost, what worked, and what I’d do differently.</p>
 </section>
-<section class="section recent-section" id="recent" aria-labelledby="recent-title"><div class="section-head"><div><p class="label">Articles and videos</p><h2 id="recent-title">Learn and earn at the same time</h2></div><a class="story-link" href="posts/#archive-title">Browse all video posts →</a></div>
+<div class="editorial-edition">
+<article class="editorial-lead" aria-labelledby="feature-title">
+<header class="editorial-heading"><span>Featured story</span><a href="platform-rollercoin.html">RollerCoin</a></header>
+<h2 id="feature-title"><a href="rollercoin/rollercoin-burning-event-freon.html">I won about 50 RLT. Here’s why I waited to spend it.</a></h2>
+<p>I had RLT from a race, a miner listed for sale and new crates on the way. Those were three separate things, and only one was a result I could count.</p>
+<div class="editorial-actions"><a class="button" href="rollercoin/rollercoin-burning-event-freon.html">Read the experiment</a><a href="https://youtu.be/0o8WiyuvrE4">Watch on YouTube</a></div>
+<a class="editorial-evidence" href="rollercoin/rollercoin-burning-event-freon.html" aria-labelledby="feature-title"><img src="rollercoin/assets/rollercoin-burning-event-freon/luxe-symphony-listing.png" alt="The Luxe Symphony marketplace listing at 6.2 RLT with zero units sold." fetchpriority="high"></a>
+<div class="editorial-byline"><a href="rollercoin/rollercoin-burning-event-freon.html#what-i-saw-in-the-marketplace">RollerCoin marketplace: listing price vs. actual sale</a><span>6.2 RLT listed, zero sold at capture.</span></div>
+</article>
+<section class="editorial-latest" id="recent" aria-labelledby="recent-title">
+<header class="editorial-heading"><h2 id="recent-title">Latest from the blog</h2><a href="posts/#archive-title">Archive</a></header>
 {% assign video_entries = site.pages | concat: site.posts | where_exp: 'entry', 'entry.youtube_id' %}
 {% assign shown = '' %}
-<div class="grid recent-grid">
+<ol class="editorial-index">
 {% for card in (1..6) %}
 {% assign best = nil %}{% assign best_date = -1 %}
 {% for entry in video_entries %}
@@ -30,16 +42,38 @@ permalink: /
 {% endif %}
 {% endfor %}
 {% if best == nil %}{% break %}{% endif %}
-<article class="recent-tile"><a href="{{ best.url | relative_url }}" aria-labelledby="recent-post-{{ card }}"><img src="https://i.ytimg.com/vi/{{ best.youtube_id }}/maxresdefault.jpg" data-youtube-thumb="{{ best.youtube_id }}" alt="" width="1280" height="720"{% if card > 3 %} loading="lazy"{% endif %}><div class="recent-copy"><p class="small-label">{{ best.date | date: '%b %d, %Y' }}</p><h3 id="recent-post-{{ card }}"{% unless best.editorial_title %} data-youtube-title="{{ best.youtube_id }}"{% endunless %}>{{ best.title | escape }}</h3><p>{{ best.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a><a class="tile-video" href="https://youtu.be/{{ best.youtube_id }}">Watch video ↗</a></article>
+{% assign thumb = best.cover_image | default: '' %}
+{% case best.youtube_id %}
+{% when '0o8WiyuvrE4' %}{% assign thumb = '/rollercoin/assets/rollercoin-burning-event-freon/rollercoin-event-cover.webp' %}
+{% when 'Ual_SejwxjI' %}{% assign thumb = '/rollercoin/images/featured-thumbnail.png' %}
+{% when 'P5H9ZLyt0uQ' %}{% assign thumb = '/rollercoin/images/league-reset/youtube-thumbnail.png' %}
+{% when 'bBjd82e9O7k' %}{% assign thumb = '/archive-freon-126.jpg' %}
+{% when 'i3IF09wijcM' %}{% assign thumb = '/archive-pvp-84.webp' %}
+{% when 'hpemT8IXvII' %}{% assign thumb = '/archive-loop-145.webp' %}
+{% when 'EdJBgOZufFw' %}{% assign thumb = '/archive-setup-91.webp' %}
+{% endcase %}
+<li{% if thumb == '' %} class="editorial-no-thumb"{% endif %}>{% if thumb != '' %}<a class="editorial-mini" href="{{ best.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ thumb | relative_url }}" data-youtube-thumb="{{ best.youtube_id }}" data-youtube-local width="120" height="68" alt=""{% if card > 4 %} loading="lazy"{% endif %}></a>{% endif %}<div class="editorial-list-copy"><time datetime="{{ best.date | date: '%Y-%m-%d' }}">{{ best.date | date: '%b %d, %Y' }}</time><h3 id="recent-post-{{ card }}"><a href="{{ best.url | relative_url }}"{% unless best.editorial_title %} data-youtube-title="{{ best.youtube_id }}"{% endunless %}>{{ best.title | escape }}</a></h3></div><a class="editorial-watch" href="https://youtu.be/{{ best.youtube_id }}" aria-describedby="recent-post-{{ card }}">Video</a></li>
 {% assign shown = shown | append: '|' | append: best.url | append: '|' %}
 {% endfor %}
-</div></section><section class="section loop-home" id="loops" aria-labelledby="home-loops-title">
+</ol></section></div>
+<p class="editorial-companion"><a href="earning/one-game-two-crypto-loops.html">One game, two crypto loops</a><span> The full walkthrough: mining rewards, checking the payout and trying a small ad.</span></p>
+<section class="section editorial-short" id="shorts" aria-labelledby="shorts-title">
+<div class="editorial-short-copy">
+<h2 id="shorts-title">Shorts &amp; earning mindset</h2>
+<p>Sometimes the useful part isn’t the balance or the payout. It’s how I think about the work and what keeps me going. I keep these quick, first-person videos separate from my platform tests.</p>
+<a class="button" href="https://www.youtube.com/shorts/0v2SNflFNIk">Watch the published Short</a>
+</div>
+<a hidden class="editorial-short-frame" href="https://www.youtube.com/shorts/0v2SNflFNIk" aria-label="Watch the published Short on YouTube">
+<img alt="" width="480" height="360" loading="lazy" data-youtube-thumb="0v2SNflFNIk" data-youtube-optional>
+</a>
+</section>
+<section class="section loop-home" id="loops" aria-labelledby="home-loops-title">
 <div class="section-head"><div><h2 id="home-loops-title">Passive loops</h2></div><a class="story-link" href="{{ '/passive-loops.html' | relative_url }}">See how the sites connect →</a></div>
 <p class="section-lede">How I use a mining game, a small payout and an ad test without mixing up the results.</p>
 <div class="grid loop-home-grid">
 <article class="recent-tile loop-article-card" id="home-platform-loop"><a href="{{ '/earning/miningblocks-tasks-boxes-marketplace.html' | relative_url }}"><img src="{{ '/assets/two-loops/miningblocks-cover.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><div class="recent-copy"><p class="small-label">01 / MiningBlocks</p><h3>What I do with mining rewards</h3><p>Do the tasks, open a box, then decide what to keep or list.</p><span class="recent-read">Read about tasks and the marketplace →</span></div></a></article>
-<article class="recent-tile loop-article-card" id="home-payment-loop"><a href="{{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }}"><img src="{{ '/assets/two-loops/faucetpay-dutchycorp-cover.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><div class="recent-copy"><p class="small-label">02 / FaucetPay and DutchyCorp</p><h3>Follow a small payout</h3><p>Check what reached the wallet before deciding whether to fund another ad.</p><span class="recent-read">Read about moving a payout →</span></div></a></article>
-<article class="recent-tile loop-article-card" id="home-content-loop"><a href="{{ '/earning/leadsleap-ppc-traffic.html' | relative_url }}"><img src="{{ '/assets/two-loops/leadsleap-cover.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><div class="recent-copy"><p class="small-label">03 / LeadsLeap and ads</p><h3>See what happened after the click</h3><p>An ad view, a visit and an email signup are three separate things.</p><span class="recent-read">Read about testing traffic →</span></div></a></article>
+<article class="recent-tile loop-article-card" id="home-payment-loop"><a href="{{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }}"><img src="{{ '/assets/two-loops/faucetpay-dutchycorp-cover.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><div class="recent-copy"><p class="small-label">02 / FaucetPay and DutchyCorp</p><h3>MiningBlocks withdrawal to FaucetPay</h3><p>Check what reached the wallet before deciding whether to fund another ad.</p><span class="recent-read">Read about moving a payout →</span></div></a></article>
+<article class="recent-tile loop-article-card" id="home-content-loop"><a href="{{ '/earning/leadsleap-ppc-traffic.html' | relative_url }}"><img src="{{ '/assets/two-loops/leadsleap-cover.webp' | relative_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async"><div class="recent-copy"><p class="small-label">03 / LeadsLeap and ads</p><h3>What happened after a LeadsLeap Credit Ads click?</h3><p>An ad view, a visit and an email signup are three separate things.</p><span class="recent-read">Read about testing traffic →</span></div></a></article>
 </div>
 <p class="loop-home-more"><a href="{{ '/earning/one-game-two-crypto-loops.html' | relative_url }}">Read the full One Game, Two Loops article →</a> <a href="https://youtu.be/dvf2df40z-Q">Watch the video ↗</a></p>
 </section><section class="section platform-shelf home-platforms" id="platforms" data-platform-field aria-labelledby="platform-shelf-title">
@@ -153,4 +187,4 @@ permalink: /
 <a href="growth-blog.html" class="story-link">Browse the Growth Blog →</a>
 </aside></div>
 </main>
-<footer class="foot"><div class="wrap"><p>AllPassive collects my own experiments and what I learn from them. The results shown are snapshots, not promised earnings.</p><a href="posts/">Video article archive</a><a href="sitemap.xml">Sitemap</a></div></footer></body></html>
+<footer class="foot"><div class="wrap"><p>AllPassive collects my own experiments and what I learn from them. The results shown are snapshots, not promised earnings.</p><a href="https://www.youtube.com/@passiveallincome">YouTube channel</a><a href="posts/">Video article archive</a><a href="sitemap.xml">Sitemap</a></div></footer></body></html>
