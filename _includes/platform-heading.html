@@ -6,7 +6,7 @@
   </span>
   {% endif %}
   <div class="platform-heading-text">
-    <h3>{{ include.name | escape }}</h3>
+    <h3{% if include.name_id %} id="{{ include.name_id | escape }}"{% endif %}>{{ include.name | escape }}</h3>
     <p class="platform-role">{{ include.role | escape }}</p>
   </div>
 </header>
