@@ -7,8 +7,8 @@ permalink: /
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Earning and learning | AllPassive</title>
-<meta name="description" content="Working notes and practical guides on passive loops, online earning platforms, and learning to make better work.">
+<title>AllPassive | Follow the money and the work behind it</title>
+<meta name="description" content="Follow my small crypto payouts and ad tests, then see how one experiment becomes a YouTube video, a written guide and a link worth sharing.">
 <meta name="theme-color" content="#eee5d2">
 <link rel="canonical" href="{{ '/' | absolute_url }}">
 <link rel="stylesheet" href="{{ '/allpassive-hub.css' | relative_url }}?v=ink">
@@ -16,7 +16,7 @@ permalink: /
 <link rel="stylesheet" href="{{ '/allpassive-front.css' | relative_url }}?v=brand">
 <link rel="stylesheet" href="{{ '/two-loops-case.css' | relative_url }}?v=2">
 <link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=start-here">
-<link rel="stylesheet" href="{{ '/ascii-editorial.css' | relative_url }}?v=poster-2">
+<link rel="stylesheet" href="{{ '/ascii-editorial.css' | relative_url }}?v=flow-1">
 <script defer src="{{ '/youtube-cards.js' | relative_url }}"></script>
 </head>
 <body class="ascii-site ascii-home press-home">
@@ -26,10 +26,11 @@ permalink: /
     <a class="logo ascii-mast-logo" href="{{ '/' | relative_url }}" aria-label="AllPassive home"><span class="ascii-mast-bug" aria-hidden="true">AllPassive<span class="press-dot">.</span></span></a>
     <nav class="nav" aria-label="Main navigation">
       <a href="{{ '/passive-loops.html' | relative_url }}">Loops</a>
-      <a href="{{ '/earning-guides.html' | relative_url }}">Earning guides</a>
+      <a href="{{ '/growth-blog.html' | relative_url }}">Growth</a>
+      <a href="#recent">Field notes</a>
       <a href="{{ '/platforms.html' | relative_url }}">Platforms</a>
       <a href="#shorts">Shorts</a>
-      <a href="{{ '/growth-blog.html' | relative_url }}">Growth blog</a>
+      
     </nav>
   </div>
 </header>
@@ -38,11 +39,10 @@ permalink: /
   {% assign start_here_route = start_here.url | default: '/earning/what-is-passive-income.html' %}
   <article class="ascii-lead" aria-labelledby="feature-title">
     <div class="ascii-lead-copy">
-      <p class="ascii-kicker ascii-section-tag"><span class="press-dash" aria-hidden="true"></span> AllPassive / Start here</p>
-      <h1 id="feature-title">What is <br>passive <em>income?</em></h1>
-      
-      <p>My mining setup can keep running while I edit a video. Clicking ads all morning is a different story. Here’s what still takes work, and what helps pay for my next project.</p>
-      <a class="button ascii-cta" href="{{ start_here_route | relative_url }}">Read the opening story <span aria-hidden="true">↗</span></a>
+      <p class="ascii-kicker ascii-section-tag"><span class="press-dash" aria-hidden="true"></span> A notebook by AllPassive</p>
+      <h1 id="feature-title">What keeps <em>earning?</em></h1>
+      <p>My mining setup keeps running while I edit. Writing about it, buying an ad and checking a payout? That’s still me at the keyboard.</p>
+      <a class="flow-story" href="{{ start_here_route | relative_url }}">Start here: what counts as passive income? <span aria-hidden="true">→</span></a>
     </div>
     <figure class="ascii-lead-poster">
       <svg class="press-proof" viewBox="0 0 540 320" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -67,15 +67,27 @@ permalink: /
     </figure>
   </article>
 
+  <nav class="flow-doors" aria-label="Two ways to explore AllPassive">
+    <a href="#loops"><span class="door-index">01 / Loops</span><strong>Follow a small payout <span aria-hidden="true">↓</span></strong><span>Where the crypto goes and what I do with the ad credits.</span></a>
+    <a href="{{ '/growth-blog.html' | relative_url }}"><span class="door-index">02 / Growth</span><strong>Follow the work <span aria-hidden="true">→</span></strong><span>How the same test becomes a video, an article and a link I share.</span></a>
+  </nav>
   <div class="ascii-wiring-slot" id="loops">
     {% include ascii-wiring.html %}
   </div>
 
+  <section class="flow-proof" id="loop-reads" aria-labelledby="home-loops-title">
+    <div><h2 id="home-loops-title">Inside this experiment</h2><a href="{{ '/passive-loops.html' | relative_url }}">Explore all loops →</a></div>
+    <nav aria-label="Read or watch the MiningBlocks experiment"><a id="home-platform-loop" href="{{ '/earning/miningblocks-tasks-boxes-marketplace.html' | relative_url }}">What I keep or list</a><a id="home-payment-loop" href="{{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }}">What reached FaucetPay</a><a id="home-content-loop" href="{{ '/earning/leadsleap-ppc-traffic.html' | relative_url }}">What happened after a click</a><a href="{{ '/earning/one-game-two-crypto-loops.html' | relative_url }}">Read the whole experiment</a><a href="https://youtu.be/dvf2df40z-Q">Watch on YouTube ↗</a></nav>
+  </section>
+  <section class="flow-growth" id="growth-blog" aria-labelledby="growth">
+    <div><p class="ascii-kicker">From the Growth notebook</p><h2 id="growth">One test. More than one way in.</h2><p>I show the experiment on YouTube. Here on the site there’s room for the detail I’d pause the video to read. If I use a referral link, I put it with the platform I’m talking about.</p><a class="flow-story" href="{{ '/growth-blog.html' | relative_url }}">See how I connect it all →</a></div>
+    <figure><span class="flow-sheet sheet-watch"><small>01 / Watch</small><b>The video</b></span><span class="flow-sheet sheet-read"><small>02 / Read</small><b>The notes</b></span><span class="flow-sheet sheet-share"><small>03 / Share</small><b>The link</b></span><figcaption>Three forms of the same experiment</figcaption></figure>
+  </section>
   <section class="ascii-archive" id="recent" aria-labelledby="recent-title">
     <header class="ascii-section-head">
       <div>
-        <p class="ascii-kicker ascii-section-tag">The archive</p>
-        <h2 id="recent-title">Latest from the blog</h2>
+        <p class="ascii-kicker ascii-section-tag">The notebook</p>
+        <h2 id="recent-title">Notes from the tests</h2>
       </div>
       <a href="{{ '/posts/' | relative_url }}#archive-title" class="ascii-small-link">All articles <span aria-hidden="true">↗</span></a>
     </header>
@@ -118,16 +130,6 @@ permalink: /
     </ol>
   </section>
 
-  <section class="section loop-home" id="loop-reads" aria-labelledby="home-loops-title">
-<div class="section-head"><div><h2 id="home-loops-title">Loop field notes</h2></div><a class="story-link" href="{{ '/passive-loops.html' | relative_url }}">See how the sites connect →</a></div>
-<p class="section-lede">How I use a mining game, a small payout and an ad test without mixing up the results.</p>
-<div class="grid loop-home-grid">
-<article class="recent-tile loop-article-card" id="home-platform-loop"><a href="{{ '/earning/miningblocks-tasks-boxes-marketplace.html' | relative_url }}">{% assign loop_post = site.pages | where: 'path', 'earning/miningblocks-tasks-boxes-marketplace.md' | first %}{% include ascii-cover.html entry=loop_post %}<div class="recent-copy"><p class="small-label">01 / MiningBlocks</p><h3>What I do with mining rewards</h3><p>Do the tasks, open a box, then decide what to keep or list.</p><span class="recent-read">Read about tasks and the marketplace →</span></div></a></article>
-<article class="recent-tile loop-article-card" id="home-payment-loop"><a href="{{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }}">{% assign loop_post = site.pages | where: 'path', 'earning/faucetpay-dutchycorp-payout-route.md' | first %}{% include ascii-cover.html entry=loop_post %}<div class="recent-copy"><p class="small-label">02 / FaucetPay and DutchyCorp</p><h3>MiningBlocks withdrawal to FaucetPay</h3><p>Check what reached the wallet before deciding whether to fund another ad.</p><span class="recent-read">Read about moving a payout →</span></div></a></article>
-<article class="recent-tile loop-article-card" id="home-content-loop"><a href="{{ '/earning/leadsleap-ppc-traffic.html' | relative_url }}">{% assign loop_post = site.pages | where: 'path', 'earning/leadsleap-ppc-traffic.md' | first %}{% include ascii-cover.html entry=loop_post %}<div class="recent-copy"><p class="small-label">03 / LeadsLeap and ads</p><h3>What happened after a LeadsLeap Credit Ads click?</h3><p>An ad view, a visit and an email signup are three separate things.</p><span class="recent-read">Read about testing traffic →</span></div></a></article>
-</div>
-<p class="loop-home-more"><a href="{{ '/earning/one-game-two-crypto-loops.html' | relative_url }}">Read the full One Game, Two Loops article →</a> <a href="https://youtu.be/dvf2df40z-Q">Watch the video ↗</a></p>
-</section>
 <section class="section platform-shelf home-platforms" id="platforms" data-platform-field aria-labelledby="platform-shelf-title">
 <div class="section-head"><h2 id="platform-shelf-title">Platforms I’ve tested</h2><a class="story-link" href="{{ '/platforms.html' | relative_url }}">View the full directory</a></div>
 {% assign keys = 'rollercoin,miningblocks,faucetpay,publish0x,mein-ppc,leadsleap' | split: ',' %}
@@ -176,15 +178,7 @@ permalink: /
 {% endfor %}
 </div>
 </section>
-<div class="split section"><section aria-labelledby="quick-guides"><p class="label">Earning guides</p><h2 id="quick-guides">Before I spend or start</h2><ul class="rows"><li><a href="guide-measure-traffic-test.html">Check what one small test really cost</a><small>Record the time, fees, and credit used.</small></li><li><a href="guide-check-a-withdrawal.html">Read a payout without mixing up totals</a><small>Track what was shown, requested, and received.</small></li><li><a href="guide-rollercoin-rlt.html">Compare a temporary boost with keeping RLT</a><small>Read the RollerCoin league reset case study.</small></li></ul><a href="earning-guides.html" class="story-link">All earning guides →</a></section><aside class="rail home-growth" aria-labelledby="growth" id="growth-blog">
-<p class="label">The Growth Blog</p><h2 id="growth">Away from the numbers</h2><p>Notes on making videos, writing, and learning with the laptop I have.</p>
-<article class="growth-home-feature"><a href="growth-video-into-a-blog.html"><img src="rollercoin/images/creative-workflow.png" alt="" loading="lazy"><div><p class="small-label">Writing</p><h3>A video can become more than one post</h3><p>What I keep from a recording and turn into an article people can use.</p></div></a></article>
-<ul class="rows">
-<li><a href="growth-voice-before-music.html">What I listen for before I add music</a><small>Editing · Start with the voice you want people to hear.</small></li>
-<li><a href="growth-learn-one-tool.html">Learning one creative tool at a time</a><small>Learning · Give yourself one small job to finish.</small></li>
-</ul>
-<a href="growth-blog.html" class="story-link">Browse the Growth Blog →</a>
-</aside></div>
+<div class="section flow-quick"><section aria-labelledby="quick-guides"><p class="label">Earning guides</p><h2 id="quick-guides">Before I spend or start</h2><ul class="rows"><li><a href="guide-measure-traffic-test.html">Check what one small test really cost</a><small>Record the time, fees, and credit used.</small></li><li><a href="guide-check-a-withdrawal.html">Read a payout without mixing up totals</a><small>Track what was shown, requested, and received.</small></li><li><a href="guide-rollercoin-rlt.html">Compare a temporary boost with keeping RLT</a><small>Read the RollerCoin league reset case study.</small></li></ul><a href="earning-guides.html" class="story-link">All earning guides →</a></section></div>
 
   <section class="section ascii-shorts" id="shorts" aria-labelledby="shorts-title">
     <div class="ascii-short-copy">

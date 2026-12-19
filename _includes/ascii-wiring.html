@@ -1,23 +1,17 @@
-<link rel="stylesheet" href="{{ '/ascii-wiring.css' | relative_url }}?v=poster2">
-<script defer src="{{ '/ascii-wiring.js' | relative_url }}?v=poster2"></script>
-<section class="fieldposter" id="loop-map" data-patch-board aria-labelledby="loop-map-heading">
-  <header class="fieldposter-top">
-    <div><p class="field-cap">The field guide · Interactive map</p><h2 id="loop-map-heading">Follow the loops.</h2></div>
-    <a href="{{ '/platforms.html' | relative_url }}">Platform directory ↗</a>
-  </header>
-  <nav class="field-tabs" aria-label="Choose a route">
-    {% for r in site.data.ascii_routes %}<a data-patch-select="{{ r.id }}" href="#patch-route-{{ r.id }}"><small>{{ r.index }}</small> {{ r.short }}</a>{% endfor %}
-  </nav>
+<link rel="stylesheet" href="{{ '/ascii-wiring.css' | relative_url }}?v=walk2">
+<script defer src="{{ '/ascii-wiring.js' | relative_url }}?v=walk2"></script>
+<section class="walkmap" id="loop-map" aria-labelledby="loop-map-heading" data-walkmap>
+  <div class="walkhead"><p class="walkkicker">Choose your starting point</p><h2 id="loop-map-heading">What’s in your hands?</h2><p>Pick what you have. I’ll show you where I take it next.</p></div>
+  <nav class="walkchoices" aria-label="Choose a path">{% for r in site.data.ascii_routes %}<a href="#patch-route-{{ r.id }}" data-choice="{{ r.id }}"><span class="walknum" aria-hidden="true">0{{ forloop.index }}</span><span><strong>{{ r.choice }}</strong><small>{{ r.path }}</small></span><b aria-hidden="true">↘</b></a>{% endfor %}</nav>
   {% for r in site.data.ascii_routes %}
-  <section class="field-sheet" id="patch-route-{{ r.id }}" data-patch-route="{{ r.id }}" aria-labelledby="field-title-{{ r.id }}">
-    <div class="field-copy"><p class="field-cap">Route {{ r.index }} / {{ r.short }}</p>
-    <h3 id="field-title-{{ r.id }}">{{ r.headline }}</h3>
-    <ol class="field-stops" aria-label="Choose a stop">{% for step in r.steps %}<li><a href="#field-{{ r.id }}-{{ forloop.index }}" data-stop>{{ step.title }}</a></li>{% endfor %}</ol>
-    {% for step in r.steps %}<div class="field-detail" data-stop-detail id="field-{{ r.id }}-{{ forloop.index }}">
-      <p class="field-cap">Stop {{ forloop.index }} / {{ step.label }}</p><p>{{ step.detail }}</p>
-      <a href="{{ step.url | relative_url }}">{{ step.action }} →</a>
-    </div>{% endfor %}</div>
-    <figure class="field-art"><div class="field-print"><img src="{{ r.image | relative_url }}" alt="{{ r.caption }}" loading="lazy" decoding="async"></div>
-    <figcaption><span>{{ r.short }} / {{ r.index }}</span><a href="{{ r.reference_url | relative_url }}">{{ r.reference_title }} ↗</a></figcaption></figure>
+  <section class="walkroute" id="patch-route-{{ r.id }}" data-route="{{ r.id }}" aria-labelledby="field-title-{{ r.id }}">
+    <div class="walkstrip"><h3 id="field-title-{{ r.id }}">{{ r.short }}</h3><nav aria-label="{{ r.short }} stops"><ol>{% for s in r.steps %}<li><a href="#field-{{ r.id }}-{{ forloop.index }}"><span>{{ forloop.index }}</span>{{ s.title }}</a></li>{% endfor %}</ol></nav></div>
+    {% for s in r.steps %}<article class="walkstep" data-step id="field-{{ r.id }}-{{ forloop.index }}">
+      <div class="walkwords"><p class="walkkicker">Stop {{ forloop.index }} of {{ r.steps.size }}</p><h4 tabindex="-1">{{ s.heading }}</h4><p>{{ s.detail }}</p>
+        <div class="walklinks"><a href="{{ s.url | relative_url }}">{{ s.action }} ↗</a></div>
+        <div class="walkmoves">{% unless forloop.first %}<a class="walkback" aria-label="Previous stop" href="#field-{{ r.id }}-{{ forloop.index | minus: 1 }}">← Back</a>{% endunless %}{% if s.next %}<a class="walknext" href="#field-{{ r.id }}-{{ forloop.index | plus: 1 }}">{{ s.next }} →</a>{% else %}<a class="walknext" href="#loop-map">Choose another path ↑</a>{% endif %}{% if s.branch %}<a class="walkbranch" href="#{{ s.branch }}">{{ s.branch_label }} ↗</a>{% endif %}</div>
+      </div><figure><img src="{{ s.image | relative_url }}" alt="{{ s.alt | escape }}" loading="lazy" decoding="async"><figcaption>{{ s.caption }}</figcaption></figure>
+    </article>{% endfor %}
+    <footer class="walksource"><span>From my AllPassive video</span><a href="{{ r.video }}">{{ r.video_label }} ↗</a></footer>
   </section>{% endfor %}
 </section>

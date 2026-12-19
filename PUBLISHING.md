@@ -57,3 +57,7 @@ Give the article its own `cover_image` when available: a 16:9 WebP with a short,
 For referral links, keep the destination URL and `rel="sponsored nofollow"`. Use ordinary platform names in the sentence, and one plain disclosure near the top before the first offer.
 
 Use `_data/ascii_routes.yml` to add a published article to a verified route in the loops map. Platform tags alone do not establish connections between platforms.
+
+## Roadmaps and updates
+
+Loops and Growth are the ways into the site; the dated posts hold the examples. Update `_data/ascii_routes.yml` when a better example replaces one of the stops. A stop should say what to check, then link to the exact article section or a verified video chapter. Don't turn a tested example into a claim that the same result will happen again. Growth lives at `/growth-blog.html`. Keep older posts at their existing URLs even if they're not featured. New posts still go in Markdown and appear in Updates without editing the homepage.

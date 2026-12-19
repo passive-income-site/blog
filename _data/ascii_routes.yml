@@ -1,78 +1,108 @@
 - id: payout
-  short: Payout
-  headline: Where did the money go?
-  image: /assets/two-loops/faucetpay-dutchycorp-graphic.webp
-  caption: The route from a withdrawal to its next use
-  index: "01"
-  title: Follow a payout
-  prompt: Where did the crypto actually arrive?
-  reference_title: Read the payout notes
-  reference_url: /earning/faucetpay-dutchycorp-payout-route.html
+  short: Follow the money
+  choice: "I have a miner"
+  path: "Boxes → Market → Wallet"
+  end: "See what arrived"
+  video: "https://youtu.be/dvf2df40z-Q?t=366"
+  video_label: "Watch the boxes and market · 6:06"
   steps:
-    - title: MiningBlocks
-      label: Game balance
-      url: /platform-miningblocks.html
-      detail: I check the asset and the withdrawal minimum before I move anything. A game balance is my starting point, not a receipt.
-      action: Open the MiningBlocks notes
-    - title: FaucetPay
-      label: Check the receipt
-      url: /platform-faucetpay.html
-      detail: Here I match the coin, amount and date. This is the point where I can say the withdrawal arrived.
-      action: Open the FaucetPay notes
-    - title: DutchyCorp
-      label: Optional next use
-      url: /earning/one-game-two-crypto-loops.html#where-dutchycorp-and-the-ads-fit
-      detail: Sometimes I use part of that balance for a DutchyCorp campaign. Moving it again isn’t a second payout.
-      action: See where DutchyCorp fits
+    - title: A box opens
+      heading: "Keep the miner or list it?"
+      detail: "I start with the miner I pulled, not the price someone put on it. If it helps my rig, I keep it. If I’d rather sell, I see what similar miners are listed for, and whether the price is in Blocks or crypto."
+      image: /assets/two-loops/miningblocks-boxes.webp
+      alt: "The boxes available in MiningBlocks"
+      caption: "A box gives me something to use. It doesn’t give me a sale."
+      url: /earning/miningblocks-tasks-boxes-marketplace.html
+      action: Read the box and market notes
+      next: "What if it sells?"
+    - title: The market
+      heading: "What did the buyer pay in?"
+      detail: "Until someone buys, all I have is a listing. After a sale the currency matters: I can put Blocks toward an ad, or look at withdrawing crypto. They don’t go to the same place."
+      image: /assets/two-loops/miningblocks-graphic.webp
+      alt: "MiningBlocks boxes and marketplace screens arranged side by side"
+      caption: "The listing is where I choose a price, not where I confirm a payout."
+      url: /earning/one-game-two-crypto-loops.html#back-to-mining-tasks-boxes-and-the-marketplace
+      action: See how I use the marketplace
+      next: "Follow the crypto"
+      branch: field-traffic-1
+      branch_label: "Use Blocks for an ad instead"
+    - title: The wallet
+      heading: "Did it reach FaucetPay?"
+      detail: "I match the coin and amount on the withdrawal with what showed up in FaucetPay. I can leave it there. If I use some of it for a DutchyCorp campaign, that’s the same money going to a new job."
+      image: /assets/two-loops/faucetpay-dutchycorp-graphic.webp
+      alt: "Diagram tracing MiningBlocks through FaucetPay to DutchyCorp"
+      caption: "My route for a withdrawal. This diagram isn’t a receipt."
+      url: /earning/faucetpay-dutchycorp-payout-route.html
+      action: Read my payout notes
+      branch: field-traffic-2
+      branch_label: "Follow a campaign next"
 - id: traffic
-  short: Traffic
-  headline: What did the ad buy?
-  image: /assets/two-loops/miningblocks-ad-panel.webp
-  caption: The MiningBlocks ad panel I use to place a campaign
-  index: "02"
-  title: Run a traffic test
-  prompt: A delivered ad is not a visit or a signup.
-  reference_title: Read the traffic notes
-  reference_url: /earning/leadsleap-ppc-traffic.html
+  short: Follow a visit
+  choice: "I have ad credits"
+  path: "Blocks → Ad → Visit"
+  end: "See what the ad did"
+  video: "https://youtu.be/dvf2df40z-Q?t=217"
+  video_label: "Watch the traffic test · 3:37"
   steps:
-    - title: MiningBlocks credits
-      label: In-game budget
+    - title: My budget
+      heading: "Where do I want people to go?"
+      detail: "I can spend Blocks on an ad instead of another miner. I’ve promoted Mein PPC, Rotate4All and LeadsLeap. I pick one destination so I know where to look after the ad runs."
+      image: /assets/two-loops/miningblocks-ad-panel.webp
+      alt: "The MiningBlocks ad panel for a Mein PPC campaign"
+      caption: "The game sells the ad. The page I send people to is somewhere else."
       url: /earning/one-game-two-crypto-loops.html#the-miningblocks-ad-test
-      detail: I set aside Blocks for one destination. This is the budget for the test, not money the ad has earned.
-      action: See the in-game ad test
-    - title: Ad campaign
-      label: Record views and cost
+      action: Read about the ad I ran
+      next: "What did I buy?"
+    - title: The ad
+      heading: "The counter went up. Now what?"
+      detail: "MiningBlocks tells me how many views it delivered. It doesn’t tell me someone joined from my link. For that I have to leave this screen and check the page the ad pointed to."
+      image: /assets/two-loops/miningblocks-ad-panel.webp
+      alt: "Available and delivered views on the MiningBlocks campaign screen"
+      caption: "The view counter answers one question: did the ad run?"
       url: /guide-measure-traffic-test.html
-      detail: I save the cost and the number of views delivered. That gives me something to compare with the destination later.
-      action: Open the traffic checklist
-    - title: LeadsLeap
-      label: Check the destination
-      url: /platform-leadsleap.html
-      detail: At the other end I check for visits and signups separately. A delivered ad alone doesn’t tell me either number.
-      action: Read my LeadsLeap notes
+      action: See what I record during a test
+      next: "Check the other end"
+    - title: The visit
+      heading: "What happened after the click?"
+      detail: "On LeadsLeap I can send people to a page or an email signup. A visit and a new subscriber are two different results. If all I have is the view count from the ad, that’s all I report."
+      image: /assets/two-loops/leadsleap-graphic.webp
+      alt: "Diagram separating ad impressions, destination visits and email signups"
+      caption: "Ad views, visitors and subscribers each have their own count."
+      url: /earning/leadsleap-ppc-traffic.html
+      action: Read the LeadsLeap and PPC notes
+      branch: field-writing-1
+      branch_label: "See how I share a test"
 - id: writing
-  short: Publishing
-  headline: What can I make from one test?
-  image: /platform-art-publish0x.webp
-  caption: Publish0x, where I write up my tests
-  index: "03"
-  title: Turn a test into a post
-  prompt: The same test can become a video and an article.
-  reference_title: Read the writing notes
-  reference_url: /growth-video-into-a-blog.html
+  short: Follow the story
+  choice: "I ran a test"
+  path: "Test → Video → Article"
+  end: "Make something worth sharing"
+  video: "https://youtu.be/dvf2df40z-Q"
+  video_label: "Watch One Game, Two Loops"
   steps:
-    - title: The experiment
-      label: Keep the useful evidence
-      url: /earning/what-is-passive-income.html#what-ive-earned
-      detail: I keep the screen that answers the question I started with. A listing, for example, is not a completed sale.
-      action: See what I count as earnings
+    - title: The test
+      heading: "Which screen tells the story?"
+      detail: "For my MiningBlocks test, the ad panel tells me the ad ran. For a withdrawal I need the receiving record instead. I keep the screen that actually answers my question."
+      image: /assets/two-loops/miningblocks-ad-panel.webp
+      alt: "The ad panel used in the Two Loops test"
+      caption: "This is evidence of ad delivery, not ad income."
+      url: /earning/one-game-two-crypto-loops.html#where-the-information-comes-from
+      action: See the sources for this story
+      next: "Make the video"
     - title: The video
-      label: Show what happened
-      url: /rollercoin/passive-income-experiments.html
-      detail: The video shows what I actually did, in order, so you can follow the decision rather than just see the result.
-      action: See the video experiment
-    - title: Publish0x
-      label: Write up the details
-      url: /platform-publish0x.html
-      detail: I turn the same test into a post. The figures and screenshots can stay on the page for anyone who wants a closer look.
-      action: Read the Publish0x notes
+      heading: "Show the route on screen."
+      detail: "In One Game, Two Loops I show where I spend Blocks and where I send a crypto withdrawal. Seeing the screens change makes it easier to tell the two routes apart."
+      image: /assets/two-loops/youtube-cover.webp
+      alt: "Cover of my One Game, Two Loops video"
+      caption: "One video follows two routes: the payout and the ad."
+      url: /earning/one-game-two-crypto-loops.html
+      action: See the video and its walkthrough
+      next: "Give the details a home"
+    - title: The article
+      heading: "Leave readers the part they need."
+      detail: "I split the video into three reads: the miner, the payout and the ad. Someone looking for FaucetPay can go straight there instead of hunting through the recording."
+      image: /assets/two-loops/platform-routes-poster.jpg
+      alt: "The two routes laid out as a poster for the written guide"
+      caption: "The same test, easier to come back to."
+      url: /growth-blog.html
+      action: Explore how I connect my work
