@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101011">
+<meta name="theme-color" content="#f7f3e9">
 <link rel="canonical" href="https://passive-income-site.github.io{{ page.url | relative_url | escape }}">
 <title>{{ page.title | default: "AllPassive" | escape }} | AllPassive</title>
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
@@ -26,7 +26,7 @@
 {% if mast_poster contains 'src="' %}{% if page.social_image %}{% assign share_src = page.social_image | relative_url %}{% else %}{% assign share_src = mast_poster | split: 'src="' | last | split: '"' | first %}{% endif %}<meta property="og:image" content="{{ site.url | append: share_src | escape }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ site.url | append: share_src | escape }}">{% endif %}
 <link rel="stylesheet" href="{{ '/allpassive-hub.css' | relative_url }}?v=ink">
 <script defer src="{{ '/youtube-cards.js' | relative_url }}"></script>
-<link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=beginner">
+<link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=shared-cream">
 <link rel="stylesheet" href="{{ '/ascii-article.css' | relative_url }}?v=roadmaps">
 <script defer src="{{ '/poster-article.js' | relative_url }}"></script>
 </head>
