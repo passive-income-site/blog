@@ -1,5 +1,6 @@
 ---
 layout: default
+evidence: miner_tasks
 title: "How I Use MiningBlocks: Daily Tasks, Boxes, and Marketplace Trades"
 description: "How I earn materials, decide what to keep or list, and use Blocks to test an ad."
 date: "2026-12-18 09:26:00 +0500"

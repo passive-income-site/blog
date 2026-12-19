@@ -1,0 +1,48 @@
+---
+hero:
+  image: "/assets/evidence/film-220.webp"
+  alt: The video shows LeadsLeap’s dashboard and Quick Start Guide.
+  label: LeadsLeap · 3:40
+  note: Why I use the same account for ads, pages and email tools.
+  video_url: https://youtu.be/dvf2df40z-Q?t=220
+intro: 'What did I buy: a chance to be seen, a reader for my article, or a signup?
+  I pick one before I start. Otherwise the biggest number on the screen always looks
+  like the answer.'
+sections:
+- id: check-delivery
+  label: Screen 01 / Ad delivery
+  title: The ad ran. Did the page open?
+  body: This <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a>
+    campaign was marked “Showing.” The two numbers are the total ad views so far and
+    the views still available. Neither says somebody opened the link. If I’m sending
+    traffic to a paid link, I also check the destination’s traffic rules first. A
+    view the ad seller counts may not be eligible on the other end.
+  image: "/assets/evidence/ad.webp"
+  alt: The new ptp ad showing 6,692 total views and 1,308 available.
+  caption: The campaign destination is hidden in this capture. No signups or earnings
+    are shown.
+  source_url: https://youtu.be/dvf2df40z-Q?t=50
+  source_label: Watch at 0:50
+- id: read-one-row
+  label: Screen 02 / Page report
+  title: One account. Two visit totals.
+  body: On <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap</a>,
+    the total at the top is for the account; the smaller number belongs to the “Passive
+    Earning Loop” row. Look down to the row before reading it as the result of one
+    ad. It was expired when captured, and the past seven days showed zero. For another
+    test I’d use one destination link for one source, then compare the same dates
+    on both sides.
+  image: "/assets/evidence/credits.webp"
+  alt: LeadsLeap dashboard with an account-wide total above the Passive Earning Loop
+    row.
+  caption: Actual account and row totals from a historical capture. Neither attributes
+    a signup to MiningBlocks.
+  source_url: https://youtu.be/dvf2df40z-Q?t=254
+  source_label: Watch at 4:14
+  metric:
+  - label: Account
+    value: '9,158'
+    note: Total visits across the account.
+  - label: One ad
+    value: '2,446'
+    note: Real Visits reported for this row.

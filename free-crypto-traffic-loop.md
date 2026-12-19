@@ -1,5 +1,6 @@
 ---
 layout: default
+evidence: crypto_traffic
 title: "The Exact Free Crypto & Traffic Loop I Actually Use Every Day"
 description: "How I used the MiningBlocks marketplace, checked withdrawals in FaucetPay and promoted links with LeadsLeap ad credits."
 date: 2026-11-25

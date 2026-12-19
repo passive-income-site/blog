@@ -1,0 +1,43 @@
+hero:
+  title: "What keeps working after I close the game?"
+  label: "RollerCoin / MiningBlocks / Publish0x"
+  image: /assets/evidence/experiment-frame.webp
+  alt: "Frame from my December video with the season announcement alongside my 3,024.79% account readout."
+  note: "From my games, writing and video experiment. Three different screens tell three different stories."
+  video_url: https://youtu.be/Ual_SejwxjI
+intro: "I can leave the mining setup running while I edit. The minute I start pricing miners or writing up the test, I’m back at work. I picked out three screens from this episode because each shows where that line falls."
+sections:
+  - id: plate-bonus
+    label: "RollerCoin"
+    title: "3,024.79% of what?"
+    body: >-
+      The <a href="https://rollercoin.com/?r=lr91xa72" rel="sponsored nofollow">RollerCoin</a> panel actually says “your bonus for all miners in all rooms.” That’s the reading for my setup at the time. It isn’t a 3,024.79% increase from a single Freon fill, and it isn’t the amount of crypto I earned. The Freon gauge and the remaining season time are separate readings further down.
+    image: /rollercoin/images/freon-season.png
+    alt: "My RollerCoin panel with the combined account bonus above, a Freon tank and fill gauge below, and a separate explanation of how to get Freon."
+    caption: "The big percentage belongs to the miner setup. For a decision about Freon, look at the tank as well."
+    details_label: "What I'd check before filling the tank"
+    details: "I want to know how much the extra fill changes my setup, what I have to give up to get it and how long it will last. Comparing the before and after on the same account tells me more than comparing my headline number with someone else’s."
+  - id: plate-market-list
+    label: "MiningBlocks"
+    title: "The marketplace is the part that needs me."
+    body: >-
+      In <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> I can keep an item for my rig or look at the market. Here I’m on the buying side. Each row has an available amount and a price per unit. Before using a listing as a comparison, I need the same item and the same currency. A row someone offers to sell tells me what I could buy. It doesn’t tell me what my own miner sold for.
+    image: /rollercoin/images/miningblocks-marketplace.png
+    alt: "The market's Buy tab with a currency filter and distinct Available Amount, Price Per Unit and Buy fields for each listing."
+    caption: "Look at the unit next to the price, not just the number beside the item."
+    callouts:
+      - {label: "Available amount", text: "How many units the seller is offering."}
+      - {label: "Price per unit", text: "What one unit costs in the selected currency."}
+    source_url: /earning/miningblocks-tasks-boxes-marketplace.html
+    source_label: "Follow the keep-or-list decision"
+  - id: plate-two-posts
+    label: "Publish0x"
+    title: "The write-up can outlast the session."
+    body: "I can turn the question that came up in the game into a post someone can find later. These two pieces don’t promise an income: one asks why I still log in after two years; the other is about how the league system splits players up. A reader can pick the question they actually have. Neither post needs me to explain it again each time somebody opens it."
+    image: /assets/evidence/publishing-frame.webp
+    alt: "Cropped frame from my Publish0x recording showing two November articles on returning to RollerCoin and league weight classes."
+    caption: "From my Publish0x recording: two published articles, with their dates and small displayed amounts. It doesn’t show how those readers found me or what I withdrew."
+    details_label: "Which part is passive here?"
+    details: "Taking the screenshot, checking the numbers and writing the piece were all work. A later reader can find the same piece while I’m making the next one. That possibility is the part I mean by passive. It isn't a reason to assume every new post will pay."
+    source_url: /growth-video-into-a-blog.html
+    source_label: "See how I choose what belongs in the article"

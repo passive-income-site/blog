@@ -1,0 +1,44 @@
+hero:
+  title: "Keep the part people would pause."
+  label: "Growth / From footage to a guide"
+  image: /assets/evidence/screening-still.webp
+  alt: "AllPassive walkthrough paused on the FaucetPay catalog with the headline Browse the faucet catalog."
+  note: "A frame from One Game, Two Loops. The catalog is only one piece of the video."
+  video_url: https://youtu.be/dvf2df40z-Q?t=71
+intro: >-
+  I don’t need to turn a whole video into a written script. I need to find the
+  question that’s easier to answer if somebody can stop and look at the screen.
+sections:
+  - id: turn-frame-into-guide
+    label: "From the footage / FaucetPay"
+    title: "The video shows where I went. The guide tells you what to compare."
+    image: /assets/two-loops/faucetpay-catalog.webp
+    alt: "FaucetPay catalog from the recorded walkthrough, with a list of faucet offers."
+    caption: "The real catalog screen. The article explains which screen to use when you’re checking a payment instead."
+    body: >-
+      This is where I can look through faucets. But if the reader’s question
+      is “did my MiningBlocks payout arrive?”, I’d send them to the receiving
+      history, not ask them to follow the rest of the tour. The written guide
+      has time to explain which coin, amount and reference to check on both
+      sides.
+    callouts:
+      - label: "Keep in the video"
+        text: "The switch between the game and FaucetPay."
+      - label: "Keep in the guide"
+        text: "The checklist and what to do if a receipt does not match."
+    source_url: /earning/faucetpay-dutchycorp-payout-route.html
+    source_label: "See that detail in the finished guide"
+  - id: share-the-question
+    label: "After publishing / Pinterest"
+    title: "Share the question the guide actually answers."
+    image: /assets/growth-prints/guide.svg
+    alt: "Illustration comparing one section of the AllPassive video with the single payout question expanded in a guide."
+    caption: "An editorial diagram, not a screenshot of traffic or a claim about who clicked."
+    body: >-
+      I can share the entire experiment or just the part someone is trying to
+      figure out. If I’m talking about checking a payout, I link to that guide.
+      If I’m sharing the two routes together, the full video makes more sense.
+      The title and the link should tell people what they’re about to get, not
+      ask them to guess from a poster.
+    source_url: https://www.pinterest.com/pin/1139762618236306512/
+    source_label: "See the full-video pin I shared"

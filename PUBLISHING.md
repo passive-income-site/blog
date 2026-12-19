@@ -65,3 +65,11 @@ Loops and Growth are the ways into the site; the dated posts hold the examples. 
 ### Explainers versus covers
 
 Inside Loops and Growth, use a short diagram that answers the question at that stop. A wallet receipt, a trade and an ad view mean different things; use labels and link out to actual screenshots for evidence. Keep article covers specific to the story: a slip for a payout, a branching sketch for a market choice, or an annotated screen when the screen is what readers need to see.
+
+## Add a visual evidence story
+
+Use the existing Markdown article and its canonical permalink. Add `evidence: my_story` to the article’s front matter, and create `_data/evidence_my_story.yml`. Keep the existing article body for full notes, old section links and references. The evidence layout uses a hero with one image and a list of `sections`. Every section should answer one question and give the reader the actual frame, screenshot or diagram that helps answer it. Give each section a unique `id`, different from any existing Markdown heading anchor. Include useful `alt` text, a caption clarifying what the image shows, and an exact source/chapter link when you have one. Use local WebPs under `assets/evidence/` for new photos and footage stills; keep the crop large enough to read when enlarged and omit private details.
+
+Use `callouts` for labels a reader can locate on the image. Use the optional metric bars only with a shared unit and an honest scale, and keep calculator scenarios separate from receipts. Place relevant sponsored links in the section that uses them after the shared disclosure. Keep `archive: false` on any companion guide you do not want to list as a post.
+
+The homepage player is set in `index.html`. When replacing it, check the channel’s Videos tab, update the video ID, release label, verified chapters and source still, and retain the external YouTube fallback. The separate Shorts entry does not need to change with a new long video.

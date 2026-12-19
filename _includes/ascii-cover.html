@@ -12,6 +12,11 @@
 {%- endif -%}
 {%- assign poster_path = include.entry.poster_image -%}
 {%- unless poster_path -%}
+  {%- assign evidence_path = '/assets/evidence/' | append: cover_id | append: '.webp' -%}
+  {%- assign evidence_cover_file = site.static_files | where: 'path', evidence_path | first -%}
+  {%- if evidence_cover_file -%}{%- assign poster_path = evidence_path -%}{%- endif -%}
+{%- endunless -%}
+{%- unless poster_path -%}
   {%- assign candidate_path = '/assets/poster-covers/' | append: cover_id | append: '.webp' -%}
   {%- assign matched = site.static_files | where: 'path', candidate_path | first -%}
   {%- if matched -%}{%- assign poster_path = candidate_path -%}{%- else -%}{%- assign poster_path = include.entry.cover_image -%}{%- endif -%}

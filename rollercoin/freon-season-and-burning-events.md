@@ -1,5 +1,6 @@
 ---
 layout: default
+evidence: freon_season
 title: "RollerCoin 60 Day Freon Season vs Burning Events: How to Stay Under the  League Cap"
 description: "How I compared miner power, unused miners and Freon ahead of a longer RollerCoin season."
 date: 2026-11-30

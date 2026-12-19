@@ -1,0 +1,86 @@
+---
+hero:
+  image: "/assets/evidence/film-153.webp"
+  alt: 'Frame from the video: payout to FaucetPay above, ad to a referral page below.'
+  label: From the walkthrough · 2:33
+  note: Same game, two different destinations. Follow the top line for money and the
+    bottom line for people.
+  video_url: https://youtu.be/dvf2df40z-Q?t=153
+intro: I can finish a session with a miner, some Blocks or a crypto balance. They
+  look like three ways of saying “I earned something.” The useful question is what
+  each one lets me do next.
+sections:
+- id: box-or-market
+  label: At the market
+  title: The button says “buy,” not “sold.”
+  body: A miner can stay in my rig, so selling isn’t the default. I look up a comparable
+    miner in <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a>,
+    check what it adds to my setup, then look at the currency beside the price. A
+    listing in Blocks might help fund my next ad. A listing in crypto would do a different
+    job. Either way, a buyer has to show up first.
+  image: "/assets/evidence/market.webp"
+  alt: Four marketplace rows showing miner cards, requirements and separate green
+    buy buttons.
+  caption: 'Read each row across: miner → requirements → buy price. There’s no completed
+    sale on this screen.'
+  source_url: https://youtu.be/dvf2df40z-Q?t=369
+  source_label: Watch at 6:09
+  callouts:
+  - label: Keep it
+    text: It helps the rig I already have.
+  - label: List it
+    text: I prefer the asking currency, and I’m prepared to wait.
+- id: campaign-record
+  label: The ad route
+  title: What my Blocks bought was screen time.
+  body: 'I used an ad to put a link in front of people. The campaign panel is the
+    first place I look: is it running, and did the view counter move? The open page,
+    signup or payout I might want later won’t appear in this counter.'
+  image: "/assets/evidence/ad.webp"
+  alt: MiningBlocks ad panel named new ptp, marked Showing, with Available Views and
+    Total Views counters.
+  caption: One historical MiningBlocks campaign, with its destination obscured in
+    the source. It does not identify individual visitors.
+  source_url: https://youtu.be/dvf2df40z-Q?t=50
+  source_label: Watch at 0:50
+  metric:
+  - label: Total views
+    value: '6,692'
+    note: Ad views recorded in this panel.
+  - label: Available views
+    value: '1,308'
+    note: Views still available when I captured it.
+- id: where-to-check
+  label: The payout route
+  title: The catalog isn’t my wallet.
+  body: When I want crypto rather than an ad, I look for the withdrawal in the game
+    and the corresponding entry in <a href="https://faucetpay.io/r/7521825" rel="sponsored
+    nofollow">FaucetPay</a>. I match the coin, amount after any fee, and the sender
+    or payment reference. The video shows me browsing faucets here. It doesn’t show
+    a matching MiningBlocks receipt, so I’m not putting a payout figure on this frame.
+  image: "/assets/evidence/film-88.webp"
+  alt: Video frame showing the FaucetPay faucet catalog, not an incoming payment log.
+  caption: Actual catalog footage at 1:28. It answers “which faucet could I try?”,
+    not “what did I receive?”
+  source_url: https://youtu.be/dvf2df40z-Q?t=88
+  source_label: Watch at 1:28
+- id: destination-results
+  label: Back at the destination
+  title: What happened after the ad?
+  body: Here’s a different report, from <a href="https://leadsleap.com/?r=karoshi11"
+    rel="sponsored nofollow">LeadsLeap</a>. The “Passive Earning Loop” row has its
+    own visit count, status and date range. There’s no campaign tag here tying those
+    visits to the MiningBlocks ad above. Dividing the two numbers would give me a
+    percentage, but it wouldn’t tell me whether that ad worked.
+  image: "/assets/evidence/credits.webp"
+  alt: LeadsLeap campaign row shows 2,446 real visits, zero in the seven day column
+    and expired status.
+  caption: Historical LeadsLeap panel. The account total at the top covers more than
+    the individual ad below.
+  source_url: https://youtu.be/dvf2df40z-Q?t=254
+  source_label: Watch at 4:14
+  callouts:
+  - label: If the goal is a reader
+    text: Check visits to the actual article from the chosen source.
+  - label: If the goal is a signup
+    text: Check the list or referral record, not the ad counter.

@@ -1,5 +1,6 @@
 ---
 layout: default
+evidence: roller_pvp
 title: "What’s Next for RollerCoin?! New PvP & 24-Hr Stream!"
 description: "What the Black Friday stream showed about Roller PvP, player support and the team’s plans at the time."
 date: 2026-11-28
