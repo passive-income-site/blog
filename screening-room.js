@@ -12,7 +12,7 @@ document.querySelectorAll('[data-screening]').forEach(section => {
     let iframe = media.querySelector('iframe');
     if (!iframe) {
       iframe = document.createElement('iframe');
-      iframe.title = 'One Game, Two Loops: AllPassive walkthrough';
+      iframe.title = section.dataset.screeningTitle || 'One Game, Two Loops: AllPassive walkthrough';
       iframe.referrerPolicy = 'strict-origin-when-cross-origin';
       iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       iframe.allowFullscreen = true;

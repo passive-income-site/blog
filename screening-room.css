@@ -15,3 +15,12 @@
 .ap-screening a:focus-visible,.ap-screening iframe:focus-visible{outline:2px solid var(--screen-accent);outline-offset:3px}
 @media(max-width:730px){.ap-screening-body{grid-template-columns:1fr;align-items:start;gap:1.1rem}.ap-screening-copy h2 br{display:none}.ap-screening-copy h2 br:after{content:' '}.ap-screening-copy h2 em{display:inline-block;margin-left:.13em}.ap-screening-copy p{max-width:50ch}.ap-screening-head{font-size:.57rem}}
 @media(prefers-reduced-motion:reduce){.ap-screening *{transition:none}}
+
+/* The same player, sized as a one-stop companion within a proof-led article. */
+.ap-article-screening{scroll-margin-top:4rem;margin:clamp(1rem,2.5vw,2rem) 0}
+.ap-article-screening .ap-screening-body{grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);padding:clamp(.9rem,2.2vw,1.5rem)}
+.ap-article-screening .ap-screening-copy{min-width:0}
+.ap-article-screening .ap-screening-copy h2{font-family:Newsreader,Georgia,serif;font-size:clamp(1.85rem,4.1vw,3.7rem);line-height:.98;color:var(--screen-paper);margin:0 0 .6rem;text-wrap:balance}
+.ap-article-screening .ap-screening-chapters a{min-height:2.75rem}
+.ap-article-screening .ap-screening-out{display:inline-flex;align-items:center;min-height:2.75rem}
+@media(max-width:730px){.ap-article-screening .ap-screening-body{grid-template-columns:minmax(0,1fr)}}

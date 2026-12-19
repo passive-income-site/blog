@@ -44,7 +44,7 @@ permalink: /
       <p class="ascii-kicker ascii-section-tag"><span class="press-dash" aria-hidden="true"></span> A notebook by AllPassive</p>
       <h1 id="feature-title">What keeps <em>earning?</em></h1>
       <p>My mining setup keeps running while I edit. Writing about it, buying an ad and checking a payout? That’s still me at the keyboard.</p>
-      <a class="flow-story" href="{{ start_here_route | relative_url }}?v=beginner">Start here: what counts as passive income? <span aria-hidden="true">→</span></a>
+      <a class="flow-story" href="{{ start_here_route | relative_url }}?v=beginner">{{ start_here.title | default: "What is passive income? Start with the work." | escape }} <span aria-hidden="true">→</span></a>
     </div>
     <figure class="ascii-lead-poster">
       <svg class="press-proof" viewBox="0 0 540 320" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -146,7 +146,7 @@ permalink: /
           </div>
           <div class="ascii-card-copy">
             <p class="ascii-kicker">{% if best.archive_label %}{{ best.archive_label | escape }}{% elsif entry_folder == 'rollercoin' %}RollerCoin{% elsif best.series == 'two-loops' %}The two loops{% else %}Field notes{% endif %}</p>
-            <h3 id="recent-post-{{ card }}"{% if best.youtube_id and best.editorial_title != true %} data-youtube-title="{{ best.youtube_id }}"{% endif %}>{{ best.title | escape }}</h3>
+            <h3 id="recent-post-{{ card }}">{{ best.title | escape }}</h3>
 
           </div>
         </a>
