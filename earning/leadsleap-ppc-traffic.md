@@ -1,5 +1,6 @@
 ---
 layout: default
+evidence: traffic_test
 title: "LeadsLeap Credit Ads: how I check where visits come from"
 description: "How I use LeadsLeap Credit Ads, Mein PPC and Rotate4All and keep ad views separate from visits and signups."
 date: "2026-12-18 09:26:00 +0500"

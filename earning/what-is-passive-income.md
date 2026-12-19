@@ -1,5 +1,6 @@
 ---
 layout: default
+evidence: start_here
 title: "What is passive income? Start with the work."
 description: "If I close my laptop, what keeps going? Here’s how I tell passive income from a side hustle, and where I’d start with writing, mining games or a first crypto payout."
 date: "2026-12-20 01:30:00 +0500"

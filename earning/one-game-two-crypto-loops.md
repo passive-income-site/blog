@@ -1,5 +1,6 @@
 ---
 layout: default
+evidence: two_loops
 title: "One Game, Two Loops: How I Use Small Crypto Payouts and Ads"
 description: "I use MiningBlocks for tasks, the marketplace and ads, FaucetPay to receive small withdrawals, and platforms like DutchyCorp and LeadsLeap to test what I do next."
 date: "2026-12-18 09:27:00 +0500"
