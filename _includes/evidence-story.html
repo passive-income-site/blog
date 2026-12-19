@@ -6,14 +6,16 @@
   <header class="ev-hero">
     <div class="ev-hero-copy">
       <p class="ev-brow">{% if platform_mark.image %}<img src="{{ platform_mark.image | relative_url }}" alt="">{% endif %}{{ ev.hero.label | default: 'From the notebook' | escape }}</p>
-      <h1 id="ev-title">{{ ev.hero.title | default: page.title | escape }}</h1>
+      <h1 id="ev-title">{{ page.title | default: ev.hero.title | escape }}</h1>
       {% if ev.intro %}<div class="ev-intro">{{ ev.intro | markdownify }}</div>{% elsif page.description %}<p class="ev-intro">{{ page.description | escape }}</p>{% endif %}
-      <p class="ev-hero-actions"><a href="#ev-index">Read the evidence <span aria-hidden="true">↓</span></a>{% if ev.hero.video_url %}{% assign watch_url = ev.hero.video_url %}{% unless watch_url contains '://' %}{% assign watch_url = watch_url | relative_url %}{% endunless %}<a class="ev-watch" href="{{ watch_url | escape }}">Watch the footage ↗</a>{% endif %}</p>
+      <p class="ev-hero-actions"><a href="#ev-index">Read the evidence <span aria-hidden="true">↓</span></a>{% if article_screening_id %}<a class="ev-watch" href="#article-video">Watch the video <span aria-hidden="true">↓</span></a>{% elsif ev.hero.video_url %}{% assign watch_url = ev.hero.video_url %}{% unless watch_url contains '://' %}{% assign watch_url = watch_url | relative_url %}{% endunless %}<a class="ev-watch" href="{{ watch_url | escape }}">Watch the footage ↗</a>{% endif %}</p>
+      {% include article-platform-actions.html platforms=article_action_platforms position="start" %}
     </div>
     {% if ev.hero.image %}<figure class="ev-hero-frame"><a class="ev-enlarge" href="{{ ev.hero.image | relative_url }}" aria-label="Enlarge the opening frame: {{ ev.hero.alt | escape }}"><img src="{{ ev.hero.image | relative_url }}" alt="{{ ev.hero.alt | escape }}" fetchpriority="high"><span class="ev-loupe" aria-hidden="true">↗</span></a>{% if ev.hero.note %}<figcaption>{{ ev.hero.note | escape }}</figcaption>{% endif %}</figure>{% endif %}
   </header>
+  {% if article_screening_id %}{% include article-screening.html %}{% endif %}
   <nav class="ev-index" id="ev-index" aria-label="Jump to an evidence spread"><p class="ev-brow">Inside this story</p><ol>{% for plate in ev.sections %}<li><a href="#{{ plate.id | escape }}"><span>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{{ plate.nav | default: plate.label | default: plate.title | escape }}</a></li>{% endfor %}</ol></nav>
-  {% if evidence_text contains 'sponsored' or article_index >= 0 %}<p class="ev-disclosure">Some links are referrals. I may benefit if you join through them.</p>{% endif %}
+  {% if article_platforms == nil and evidence_text contains 'sponsored' %}<p class="ev-disclosure">Some links are referrals. I may benefit if you join through them.</p>{% endif %}
   {% for plate in ev.sections %}
   {% assign number = forloop.index | prepend: '0' | slice: -2, 2 %}
   <section id="{{ plate.id | escape }}" class="ev-plate{% cycle ' ev-left', ' ev-right' %}{% unless plate.image %} ev-type-only{% endunless %}" aria-labelledby="ev-heading-{{ forloop.index }}">
