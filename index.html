@@ -7,7 +7,7 @@ permalink: /
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Earning and learning | AllPassive</title>
 <meta name="description" content="Working notes and practical guides on passive loops, online earning platforms, and learning to make better work."><meta name="theme-color" content="#191714">
-<link rel="stylesheet" href="allpassive-hub.css?v=ink"><script defer src="youtube-cards.js"></script><link rel="canonical" href="https://passive-income-site.github.io/blog/"><link rel="stylesheet" href="passive-atlas.css?v=ink"><link rel="stylesheet" href="allpassive-front.css?v=brand"><link rel="stylesheet" href="{{ '/two-loops-case.css' | relative_url }}?v=2"><link rel="stylesheet" href="editorial.css?v=clean">
+<link rel="stylesheet" href="allpassive-hub.css?v=ink"><script defer src="youtube-cards.js"></script><link rel="canonical" href="https://passive-income-site.github.io/blog/"><link rel="stylesheet" href="passive-atlas.css?v=ink"><link rel="stylesheet" href="allpassive-front.css?v=brand"><link rel="stylesheet" href="{{ '/two-loops-case.css' | relative_url }}?v=2"><link rel="stylesheet" href="editorial.css?v=start-here">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap mast-inner"><a class="logo" href="./"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a><nav class="nav" aria-label="Main navigation"><a href="passive-loops.html">Loops</a><a href="earning-guides.html">Earning guides</a><a href="platforms.html">Platforms</a><a href="#shorts">Shorts</a><a href="growth-blog.html" class="journal-nav">Growth blog</a></nav></div></header>
@@ -17,14 +17,15 @@ permalink: /
 <p>I test small ways to earn online and write down what they cost, what worked, and what I’d do differently.</p>
 </section>
 <div class="editorial-edition">
-<article class="editorial-lead" aria-labelledby="feature-title">
-<p class="feature-topic">Featured story / RollerCoin</p>
-<h2 id="feature-title">I won about 50 RLT. Here’s why I waited to spend it.</h2>
-<p>I had RLT from a race, a miner listed for sale and new crates on the way. Those were three separate things, and only one was a result I could count.</p>
-<div class="editorial-actions"><a class="button" href="rollercoin/rollercoin-burning-event-freon.html">Read the experiment</a><a href="https://youtu.be/0o8WiyuvrE4">Watch on YouTube</a></div>
+{% assign start_here = site.pages | where: 'path', 'earning/what-is-passive-income.md' | first %}
+<article class="editorial-lead start-here-lead" aria-labelledby="feature-title">
+<p class="feature-topic">Start here / The AllPassive guide</p>
+<h2 id="feature-title"><span>What is passive income?</span> How I use it to fund my side projects.</h2>
+<p>What earns while I’m doing other things, what still takes work, and how I use small payouts and rewards to fund the next thing I want to make.</p>
+<div class="editorial-actions"><a class="button" href="{{ start_here.url | relative_url }}">Read the beginner guide</a></div>
 <figure class="feature-figure">
-<div class="editorial-evidence"><img src="rollercoin/assets/rollercoin-burning-event-freon/luxe-symphony-listing.png" alt="The Luxe Symphony marketplace listing at 6.2 RLT with zero units sold." width="398" height="237" fetchpriority="high"></div>
-<figcaption class="editorial-byline"><a href="rollercoin/rollercoin-burning-event-freon.html#what-i-saw-in-the-marketplace">RollerCoin marketplace: listing price vs. actual sale</a><span>6.2 RLT listed, zero sold at capture.</span></figcaption>
+<div class="editorial-evidence start-here-art"><img src="{{ '/assets/start-here/passive-income-map.svg' | relative_url }}" alt="A map of the AllPassive setup: games and writing produce rewards or tips. Actual payouts can fund a project; in-game credits can fund an ad test." width="1080" height="670" fetchpriority="high"></div>
+<figcaption class="editorial-byline">Two routes: what I can withdraw and what I can reuse.</figcaption>
 </figure>
 </article>
 <section class="editorial-latest" id="recent" aria-labelledby="recent-title">

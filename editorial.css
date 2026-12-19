@@ -100,3 +100,14 @@ a:active,button:active,summary:active{color:var(--rust);text-decoration-thicknes
 .home-platforms .platform-home-link:is(:hover,:focus-visible) h3{color:var(--rust);text-decoration:underline;text-decoration-thickness:.06em}
 
 .directory-list-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* A distinct headline for the editorial entry point, not for every post. */
+.start-here-lead h2{font-size:clamp(2.25rem,4.55vw,4.15rem);line-height:.98;max-width:19ch;text-wrap:initial}
+.start-here-lead h2 span{display:block;color:var(--pine);margin-bottom:.12em}
+.start-here-art img{display:block;height:auto;aspect-ratio:auto}
+.start-here-article .article-heading h1{color:var(--pine);max-width:21ch}
+.start-here-article .article-heading>p:not(.label){max-width:62ch}
+.start-here-article .legacy-body img{display:block;width:100%;height:auto}
+.start-here-article .legacy-body figure{margin:1.6rem 0}
+.start-here-article .legacy-body figcaption{margin-top:.5rem;color:var(--sub);font-size:.87rem}
+.start-here-article .legacy-body .start-here-poster--ledger{max-width:31rem}
