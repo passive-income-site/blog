@@ -15,13 +15,17 @@
   </header>
   {% if article_screening_id %}{% include article-screening.html %}{% endif %}
   <nav class="ev-index" id="ev-index" aria-label="Jump to an evidence spread"><p class="ev-brow">Inside this story</p><ol>{% for plate in ev.sections %}<li><a href="#{{ plate.id | escape }}"><span>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{{ plate.nav | default: plate.label | default: plate.title | escape }}</a></li>{% endfor %}</ol></nav>
-  {% if article_platforms == nil and evidence_text contains 'sponsored' %}<p class="ev-disclosure">Some links are referrals. I may benefit if you join through them.</p>{% endif %}
+  {% assign article_platform_disclosed = false %}
+  {% for contextual_key in article_action_platforms %}{% assign contextual_action = site.data.platform_actions[contextual_key] %}{% if contextual_action.url %}{% unless contextual_action.sponsored == false %}{% assign article_platform_disclosed = true %}{% endunless %}{% break %}{% endif %}{% endfor %}
+  {% assign ev_context = site.data.evidence_platform_links[page.evidence] %}
+  {% unless article_platform_disclosed %}{% if evidence_text contains 'sponsored' or ev_context %}<p class="ev-disclosure" id="article-platform-disclosure">I may earn a reward if you use some platform links in this article.</p>{% assign article_platform_disclosed = true %}{% endif %}{% endunless %}
   {% for plate in ev.sections %}
   {% assign number = forloop.index | prepend: '0' | slice: -2, 2 %}
   <section id="{{ plate.id | escape }}" class="ev-plate{% cycle ' ev-left', ' ev-right' %}{% unless plate.image %} ev-type-only{% endunless %}" aria-labelledby="ev-heading-{{ forloop.index }}">
     <div class="ev-plate-line"><span>{{ number }} / {{ plate.label | default: 'Field note' | escape }}</span><span class="ev-rule"></span></div>
     <div class="ev-spread">
       <div class="ev-narrative"><h2 id="ev-heading-{{ forloop.index }}">{{ plate.title | escape }}</h2>{% if plate.body %}<div class="ev-body">{{ plate.body | markdownify }}</div>{% endif %}
+      {% include evidence-platform-links.html plate=plate %}
       {% if plate.metric and plate.metric.size > 0 %}<dl class="ev-stats">{% for datum in plate.metric %}<div><dt>{{ datum.label | escape }}</dt><dd><strong>{{ datum.value | escape }}</strong>{% if datum.bar %}<span class="ev-bar" aria-hidden="true"><i style="width:{{ datum.bar | plus: 0 | at_least: 0 | at_most: 100 }}%"></i></span>{% endif %}{% if datum.note %}<span>{{ datum.note | escape }}</span>{% endif %}</dd></div>{% endfor %}</dl>{% endif %}
       {% if plate.details %}<details class="ev-detail"><summary>{{ plate.details_label | default: 'How to read this' | escape }}</summary><div>{{ plate.details | markdownify }}</div></details>{% endif %}
       {% if plate.source_url %}{% assign src_url = plate.source_url %}{% unless src_url contains '://' %}{% assign src_url = src_url | relative_url %}{% endunless %}<a class="ev-source" href="{{ src_url | escape }}">{{ plate.source_label | default: 'Open the source' | escape }} <span aria-hidden="true">↗</span></a>{% endif %}</div>
