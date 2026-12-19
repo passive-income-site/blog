@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "How I Use FaucetPay to Move MiningBlocks Payouts and Fund DutchyCorp"
-description: "How I check what arrived and decide whether to fund a faucet campaign."
+title: "MiningBlocks withdrawal to FaucetPay: how I check what arrived"
+description: "How I check a MiningBlocks withdrawal to FaucetPay before deciding whether to fund a DutchyCorp faucet campaign."
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops

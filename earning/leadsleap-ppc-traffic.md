@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "How I Use LeadsLeap, Mein PPC, and Rotate4All to Send Traffic to My Site"
-description: "How I use email lists, eligible ad credits, and small campaigns to test where visits come from."
+title: "LeadsLeap Credit Ads: how I check where visits come from"
+description: "How I use LeadsLeap Credit Ads, Mein PPC and Rotate4All and keep ad views separate from visits and signups."
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops
