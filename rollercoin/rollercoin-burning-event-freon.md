@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "RollerCoin Burning Event: My 50 RLT Race and Why I Waited for Freon"
-description: "My RollerCoin burning event notes: about 50 RLT from a race, a Luxe Symphony listing at 6.2 RLT, waiting for Freon crates, and what I saw in a MiningBlocks ad test."
+description: "RollerCoin marketplace: listing price vs. actual sale, plus what I did with about 50 RLT from a race and why I waited for Freon."
 image: "/blog/rollercoin/assets/rollercoin-burning-event-freon/rollercoin-event-cover.webp"
 date: 2026-12-16
 youtube_id: "0o8WiyuvrE4"

@@ -1,9 +1,10 @@
 ---
 layout: default
-title: "The League Reset Changed My Freon Plan. Here’s How I’m Rethinking It"
-description: "My RollerCoin league moved, my power screen has several numbers that are easy to mix up, and Freon is no longer an automatic buy for me. Here’s the account math and the choices I’m weighing."
+title: "Is RollerCoin Freon worth it? What changed after my league reset"
+description: "Is RollerCoin Freon worth it after a league reset? I compare the boost with my base miner power and explain why I’m not buying it automatically."
 date: 2026-12-10
 youtube_id: "P5H9ZLyt0uQ"
+editorial_title: true
 platforms: [rollercoin]
 ---
 

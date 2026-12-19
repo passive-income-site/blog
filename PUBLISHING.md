@@ -11,11 +11,15 @@ platforms: [miningblocks, mein-ppc]
 ---
 ```
 
-Put articles in the appropriate existing folder or in `_posts`. After GitHub Pages builds, the homepage cards list up to three tagged articles, newest first. If a card has fewer than three tagged articles, it fills the remaining slots with existing references. Tag only platforms the post actually discusses. The homepage feature row shows the six newest dated articles with a `youtube_id`. Add the video ID from its YouTube URL as `youtube_id: "VIDEO_ID"`.
+Put articles in the appropriate existing folder or in `_posts`. After GitHub Pages builds, the homepage cards list up to two tagged articles, newest first. If a card has fewer than two tagged articles, it fills the remaining slots with existing references. Tag only platforms the post actually discusses. The compact Latest from the blog list shows the six newest dated articles with a `youtube_id`. On the homepage, add a local `cover_image` to new video posts so the list has a thumbnail even if YouTube is unavailable. The lead story is hand-picked and is edited separately in `index.html`. Add the video ID from its YouTube URL as `youtube_id: "VIDEO_ID"`.
 
 ## YouTube metadata
 
-Video article cards ask YouTube for the current title when readers open the site and use YouTube's thumbnail URL directly. The original titles stay in the HTML as fallbacks if YouTube is unavailable; thumbnails may take time to refresh in YouTube's cache. Changing the title or thumbnail on YouTube does not require a GitHub edit. New tagged and dated video posts appear on the homepage after a build. The separate seven-video archive is curated in `_layouts/default.html`.
+Video article cards ask YouTube for the current title when readers open the site and use YouTube's thumbnail URL directly. The original titles stay in the HTML as fallbacks if YouTube is unavailable; thumbnails may take time to refresh in YouTube's cache. Changing the title or thumbnail on YouTube does not require a GitHub edit. New tagged and dated video posts appear on the homepage after a build. The video archive’s featured selection is curated in `_layouts/default.html`.
+
+## Shorts & earning mindset
+
+This homepage lane is curated separately from the platform tests and guides. Replace the Short’s ID in the visible YouTube link, image link, image URL and `data-youtube-thumb` in `index.html` only after the new Short is publicly available. If an upload also has a written article, add it to the editorial list normally through its front matter.
 
 ## Sitemap
 
