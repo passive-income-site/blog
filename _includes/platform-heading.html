@@ -1,0 +1,12 @@
+{% assign mark = site.data.platform_marks[include.key] %}
+<header class="platform-field-heading">
+  {% if mark.image %}
+  <span class="platform-mark{% if mark.surface == 'dark' %} platform-mark-dark{% endif %}{% if mark.crop == 'symbol' %} platform-mark-symbol{% endif %}">
+    <img src="{{ mark.image | relative_url }}" alt="" width="36" height="36" loading="lazy" decoding="async">
+  </span>
+  {% endif %}
+  <div class="platform-heading-text">
+    <h3>{{ include.name | escape }}</h3>
+    <p class="platform-role">{{ include.role | escape }}</p>
+  </div>
+</header>
