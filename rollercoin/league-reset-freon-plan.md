@@ -1,4 +1,5 @@
 ---
+evidence: league_reset
 layout: default
 title: "Is RollerCoin Freon worth it? What changed after my league reset"
 description: "Is RollerCoin Freon worth it after a league reset? I compare the boost with my base miner power and explain why I’m not buying it automatically."

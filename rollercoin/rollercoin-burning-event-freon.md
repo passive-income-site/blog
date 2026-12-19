@@ -1,4 +1,5 @@
 ---
+evidence: burn_market
 layout: post
 title: "RollerCoin Burning Event: My 50 RLT Race and Why I Waited for Freon"
 description: "RollerCoin marketplace: listing price vs. actual sale, plus what I did with about 50 RLT from a race and why I waited for Freon."

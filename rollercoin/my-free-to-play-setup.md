@@ -1,5 +1,6 @@
 ---
 layout: default
+evidence: roller_setup
 title: "RollerCoin is My #1 Passive Income Stream: Here’s My Setup"
 description: "My free-to-play setup, why I was mining XRP, and what I checked before treating a calculator estimate as earnings."
 date: 2026-11-08

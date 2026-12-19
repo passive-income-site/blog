@@ -1,4 +1,5 @@
 ---
+evidence: passive_journal
 layout: default
 title: "RollerCoin, Writing & Video Making: My Passive Income Experiments"
 description: A look at my RollerCoin Freon setup, MiningBlocks experiments, writing, and the video-making process behind it all.
