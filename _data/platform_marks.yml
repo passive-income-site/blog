@@ -1,0 +1,20 @@
+rollercoin:
+  image: /assets/platform-marks/rollercoin.png
+  source: https://rollercoin.com/next_static/favicon/favicon_144x144.png
+faucetpay:
+  image: /assets/platform-marks/faucetpay.png
+  source: https://faucetpay.io/favicon/apple-touch-icon.png
+publish0x:
+  image: /assets/platform-marks/publish0x.png
+  source: https://www.publish0x.com/favicon.ico
+mein-ppc:
+  image: /assets/platform-marks/mein-ppc.png
+  source: https://mein-ppc.com/uploads/branding/mein-ppc-icon.png
+leadsleap:
+  image: /assets/platform-marks/leadsleap.png
+  source: https://leadsleap.com/favicon/apple-touch-icon.png
+miningblocks:
+  image: /assets/platform-marks/miningblocks.png
+  source: "Creator’s verified MiningBlocks wordmark, saved as media/logo.png in the approved video project"
+  surface: dark
+  crop: symbol

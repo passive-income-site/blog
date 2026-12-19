@@ -13,6 +13,10 @@ platforms: [miningblocks, mein-ppc]
 
 Put articles in the appropriate existing folder or in `_posts`. After GitHub Pages builds, the homepage cards list up to two tagged articles, newest first. If a card has fewer than two tagged articles, it fills the remaining slots with existing references. Tag only platforms the post actually discusses. The compact Latest from the blog list shows the six newest dated articles with a `youtube_id`. On the homepage, add a local `cover_image` to new video posts so the list has a thumbnail even if YouTube is unavailable. The lead story is hand-picked and is edited separately in `index.html`. Add the video ID from its YouTube URL as `youtube_id: "VIDEO_ID"`.
 
+## Platform brand marks
+
+The homepage and directory use the shared `_includes/platform-heading.html` template. Verified first-party icon files are stored in `assets/platform-marks`, with their official source URLs in `_data/platform_marks.yml`. If a platform does not provide a recognizable official mark, leave it without an image; the visible platform name is still the heading. Article screenshots are separate and should stay with the evidence they document.
+
 ## YouTube metadata
 
 Video article cards ask YouTube for the current title when readers open the site and use YouTube's thumbnail URL directly. The original titles stay in the HTML as fallbacks if YouTube is unavailable; thumbnails may take time to refresh in YouTube's cache. Changing the title or thumbnail on YouTube does not require a GitHub edit. New tagged and dated video posts appear on the homepage after a build. The video archive’s featured selection is curated in `_layouts/default.html`.
