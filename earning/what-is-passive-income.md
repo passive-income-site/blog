@@ -1,86 +1,52 @@
 ---
 layout: default
-title: "What Is Passive Income? How I Use It to Fund My Side Projects"
-description: "What passive income means in practice, what my crypto and writing experiments have earned, and how I use small payouts to fund the next project."
+title: "What is passive income? Start with the work."
+description: "If I close my laptop, what keeps going? Here’s how I tell passive income from a side hustle, and where I’d start with writing, mining games or a first crypto payout."
 date: "2026-12-20 01:30:00 +0500"
 permalink: /earning/what-is-passive-income.html
 sitemap: true
-cover_image: /assets/start-here/passive-income-map.png
+poster_image: /beginner-passive-poster.svg
+cover_image: /beginner-passive-poster.svg
+social_image: /beginner-passive-poster.webp
+platforms: [publish0x, miningblocks, faucetpay]
+glance:
+  - label: What can keep earning?
+    note: Compare a published guide with a trade I have to make myself.
+    to: "#what-keeps-going"
+  - label: What should I try first?
+    note: Pick writing, a mining game or checking a first payout.
+    to: "#where-id-start"
 ---
 
-<link rel="stylesheet" href="{{ '/start-field.css' | relative_url }}">
-<script src="{{ '/start-field.js' | relative_url }}" defer></script>
+<link rel="stylesheet" href="{{ '/start-field.css' | relative_url }}?v=first-steps">
+<script src="{{ '/start-field.js' | relative_url }}?v=first-steps" defer></script>
 
-If my rig keeps collecting while I’m editing, that’s passive income to me. If I spend the morning trading miners, that’s a side hustle. Both can help fund the next project. Only one kept going without me.
+## What keeps going when I log off?
+{: #what-keeps-going}
 
-## Where the rewards go
-{: #where-the-rewards-go}
+I call income passive when something I’ve already made or set up can earn without me doing the same job again. That doesn’t make the setup free or the reward certain. Here’s the difference in my own week.
 
-One route follows a crypto payout. The other buys an ad. Pick one to see where it goes.
-
-<div id="ap-route" class="ap-deck" aria-label="Two routes">
-<details class="ap-slide" open>
-<summary><span>01</span> Follow a payout</summary>
-<div class="ap-frame">
-<div class="ap-visual"><img src="{{ '/assets/poster-covers/faucetpay.webp' | relative_url }}?v=wallet-route" alt="My wallet and faucet walkthrough poster" loading="lazy"><span>Follow a payout</span></div>
-<div class="ap-copy"><small>Two routes / 01</small><h3>Where did the crypto land?</h3><p>I withdraw from MiningBlocks, then check what actually arrived in FaucetPay. I can save that amount for another project or use some on DutchyCorp. Moving it again isn’t earning it twice.</p><div class="ap-links"><a href="{{ '/guide-check-a-withdrawal.html' | relative_url }}">Check a withdrawal →</a></div></div>
-</div></details>
-<details class="ap-slide" >
-<summary><span>02</span> Follow an ad</summary>
-<div class="ap-frame">
-<div class="ap-visual"><img src="{{ '/assets/two-loops/miningblocks-ad-panel.webp' | relative_url }}" alt="The MiningBlocks advertising panel I used for the test" loading="lazy"><span>Follow an ad</span></div>
-<div class="ap-copy"><small>Two routes / 02</small><h3>What did one Block buy?</h3><p>I spent one Block putting a page in front of people. That bought an ad run, not a signup. I check the visits and any referral activity separately before deciding whether to run another.</p><div class="ap-links"><a href="{{ '/earning/one-game-two-crypto-loops.html' | relative_url }}">See both routes in the experiment →</a></div></div>
-</div></details>
+<div class="sf-press" aria-label="Compare two kinds of work">
+<div class="sf-print sf-after"><span class="sf-kicker">01 / AFTER THE WORK</span><div class="sf-signal" aria-hidden="true"><b>▤</b><i></i><span>later</span><i></i><b>✦</b></div><h3>I wrote it once.</h3><p>Someone can find my Publish0x guide days later and leave a tip while I’m editing a video. I didn’t have to write that reader a new guide.</p><strong>That later tip is the passive part.</strong></div>
+<div class="sf-print sf-again"><span class="sf-kicker">02 / BACK AT THE DESK</span><div class="sf-signal" aria-hidden="true"><b>↗</b><i></i><span>again</span><i></i><b>↗</b></div><h3>I listed a miner today.</h3><p>To list the next one, I’m back in the marketplace checking the price and choosing what to sell. If I’m doing that every morning, that’s a side hustle.</p><strong>That next trade still needs me.</strong></div>
 </div>
 
-## What I've earned
-{: #what-ive-earned}
-
-<div class="ap-ledger"><div><b>≈50 RLT</b><small>Reward from a December RollerCoin race. In-game currency, not dollars.</small></div><div><b>1 Block</b><small>What I spent on a MiningBlocks ad. A cost, not a payout.</small></div></div>
-
-RollerCoin was my biggest earner when I wrote my November 2026 notes. I don’t have a monthly total here. For spendable crypto I check the [receiving account]({{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }}), not the value of miners I’ve listed.
-
-## Platforms I use
-{: #platforms-i-use}
-
-Pick the part you want to try. Each one shows what I do there and the guide behind it.
-
-<div id="ap-platforms" class="ap-deck" aria-label="Platform notebook">
-<details id="rollercoin-and-miningblocks-games-rewards-and-trading" class="ap-slide" open>
-<summary><span>01</span> RollerCoin</summary>
-<div class="ap-frame">
-<div class="ap-visual"><img src="{{ '/assets/poster-covers/0o8WiyuvrE4.webp' | relative_url }}" alt="Poster for my RollerCoin burning event and crate experiment" loading="lazy"><span>RollerCoin</span></div>
-<div class="ap-copy"><small>Platform notebook / 01</small><h3>Keep the rig running. Decide when to trade.</h3><p>The rig can collect while I edit. Choosing whether to spend RLT on a miner or burn one for a temporary Freon boost? That part needs me.</p><div class="ap-links"><a href="{{ '/rollercoin/rollercoin-burning-event-freon.html' | relative_url }}">Burning event notes</a><a href="{{ '/rollercoin/league-reset-freon-plan.html' | relative_url }}">My Freon breakdown</a><a href="https://rollercoin.com/?r=lr91xa72" rel="sponsored nofollow">Join RollerCoin ↗</a></div></div>
-</div></details>
-<details class="ap-slide" >
-<summary><span>02</span> MiningBlocks</summary>
-<div class="ap-frame">
-<div class="ap-visual"><img src="{{ '/assets/poster-covers/miningblocks.webp' | relative_url }}" alt="Tasks, boxes and the keep-or-list decision in MiningBlocks" loading="lazy"><span>MiningBlocks</span></div>
-<div class="ap-copy"><small>Platform notebook / 02</small><h3>One miner, three choices.</h3><p>Daily tasks and boxes can give me a miner. I can put it in my rig, list it for Blocks or crypto, or use Blocks from a sale to try an ad. Until someone buys, the listing is only an asking price.</p><div class="ap-links"><a href="{{ '/earning/miningblocks-tasks-boxes-marketplace.html' | relative_url }}">Tasks, boxes and the marketplace</a><a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">Join MiningBlocks ↗</a></div></div>
-</div></details>
-<details id="faucetpay-and-dutchycorp-following-a-small-payout" class="ap-slide" >
-<summary><span>03</span> FaucetPay + DutchyCorp</summary>
-<div class="ap-frame">
-<div class="ap-visual"><img src="{{ '/assets/two-loops/faucetpay-dutchycorp-graphic.webp' | relative_url }}" alt="The payout route between the wallet and faucet" loading="lazy"><span>FaucetPay + DutchyCorp</span></div>
-<div class="ap-copy"><small>Platform notebook / 03</small><h3>Follow the withdrawal, not the balance.</h3><p>FaucetPay is where I look for my MiningBlocks withdrawal. DutchyCorp is one place I can use part of it for promotion. Before moving crypto I check the coin, network, minimum and fee.</p><div class="ap-links"><a href="{{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }}">My payout walkthrough</a><a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">Join FaucetPay ↗</a><a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">Join DutchyCorp ↗</a></div></div>
-</div></details>
-<details id="leadsleap-meinppc-and-rotate4all-testing-traffic" class="ap-slide" >
-<summary><span>04</span> Traffic + referrals</summary>
-<div class="ap-frame">
-<div class="ap-visual"><img src="{{ '/assets/poster-covers/leadsleap.webp' | relative_url }}" alt="Poster for my LeadsLeap traffic experiment" loading="lazy"><span>Traffic + referrals</span></div>
-<div class="ap-copy"><small>Platform notebook / 04</small><h3>Did anybody do more than click?</h3><p>LeadsLeap helps me promote a page or build an email list. I’ve also sent traffic to Mein.PPC and Rotate4All. A visit tells me somebody arrived; it doesn’t tell me they joined or earned me anything.</p><div class="ap-links"><a href="{{ '/earning/leadsleap-ppc-traffic.html' | relative_url }}">Inside my traffic test</a><a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">Join LeadsLeap ↗</a><a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Join Mein.PPC ↗</a></div></div>
-</div></details>
-<details id="publish0x-youtube-and-pinterest-keeping-the-work-in-use" class="ap-slide" >
-<summary><span>05</span> Writing + video</summary>
-<div class="ap-frame">
-<div class="ap-visual"><img src="{{ '/assets/two-loops/platform-routes-poster.jpg' | relative_url }}" alt="My illustrated route from the Two Loops experiment" loading="lazy"><span>Writing + video</span></div>
-<div class="ap-copy"><small>Platform notebook / 05</small><h3>Let one test do another job.</h3><p>I can show the test on YouTube, write up the steps on Publish0x and point Pinterest readers to the full guide. A reader can tip a post weeks later. Making the post in the first place is still work.</p><div class="ap-links"><a href="https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog?a=openOWr4a7" rel="sponsored nofollow">Read my Publish0x writeup ↗</a><a href="{{ '/growth-blog.html' | relative_url }}">How the pieces connect</a></div></div>
-</div></details>
-</div>
-
-## Where I'd start
+<span id="what-ive-earned" class="sf-anchor"></span><span id="platforms-i-use" class="sf-anchor"></span><span id="ap-platforms" class="sf-anchor"></span>
+## What would you like to try?
 {: #where-id-start}
 
-I’d give **one idea fifteen minutes**, not open ten accounts. For a game, I’d find out what I could actually withdraw. For writing, I’d pick a question I’ve already answered for myself. Then I’d note what took time, what it cost, and what still happened after I logged out.
+You don’t need accounts on every site. Pick something you already like doing, then read one guide before you spend anything.
 
-[Check one withdrawal]({{ '/guide-check-a-withdrawal.html' | relative_url }}) · [Plan one traffic test]({{ '/guide-measure-traffic-test.html' | relative_url }}) · [Explore the passive loops]({{ '/passive-loops.html' | relative_url }})
+<div class="sf-menu" aria-label="Three beginner paths">
+<details open id="publish0x-youtube-and-pinterest-keeping-the-work-in-use"><summary><small>01 / WRITING</small><strong>I’d rather write.</strong></summary><div class="sf-path"><img src="{{ '/platform-field-publish0x.webp' | relative_url }}" alt="" loading="lazy"><div><h3>Turn one thing you tried into a post.</h3><p><b>Publish0x</b> is where I write up my experiments. Start with one useful detail you wish you’d known, not a promise about what a post will earn.</p><a href="{{ '/growth-video-into-a-blog.html' | relative_url }}">Read: turn a video into a blog post →</a><a href="{{ '/platform-publish0x.html' | relative_url }}">Explore Publish0x</a></div></div></details>
+<details id="rollercoin-and-miningblocks-games-rewards-and-trading"><summary><small>02 / GAMES</small><strong>I’d try a mining game.</strong></summary><div class="sf-path"><img src="{{ '/platform-field-miningblocks.webp' | relative_url }}" alt="" loading="lazy"><div><h3>You opened a box. Keep the miner or list it?</h3><p>In <b>MiningBlocks</b>, that’s a real choice. Look at what the miner adds to your rig before comparing it with what someone might pay.</p><a href="{{ '/earning/miningblocks-tasks-boxes-marketplace.html' | relative_url }}">Read: tasks, boxes and the marketplace →</a><a href="{{ '/platform-miningblocks.html' | relative_url }}">Explore MiningBlocks</a></div></div></details>
+<details id="faucetpay-and-dutchycorp-following-a-small-payout"><summary><small>03 / FIRST PAYOUT</small><strong>Did my crypto arrive?</strong></summary><div class="sf-path"><img src="{{ '/platform-field-faucetpay.webp' | relative_url }}" alt="" loading="lazy"><div><h3>Check the receiving wallet.</h3><p>If you already requested a withdrawal, start here. I use <b>FaucetPay</b> to check the coin and amount that arrived. Receiving it isn’t a second way of earning it.</p><a href="{{ '/guide-check-a-withdrawal.html' | relative_url }}">Read: how to check a withdrawal →</a><a href="{{ '/platform-faucetpay.html' | relative_url }}">Explore FaucetPay</a></div></div></details>
+</div>
+
+<span id="ap-route" class="sf-anchor"></span><span id="leadsleap-meinppc-and-rotate4all-testing-traffic" class="sf-anchor"></span>
+## Ready to follow the money?
+{: #where-the-rewards-go}
+
+I can save a payout for the next project or put credits toward getting people to a guide. One gives me funds; the other buys a chance to reach someone. [Follow the two routes in my MiningBlocks experiment →]({{ '/earning/one-game-two-crypto-loops.html' | relative_url }})
+
+Looking for a different starting point? [Browse the platform guide →]({{ '/platforms.html' | relative_url }}?v=beginner)

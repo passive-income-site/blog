@@ -3,10 +3,10 @@
   glance:
     - label: Separate the setup from the upkeep
       note: A setup can earn while I do other work. Daily clicks and trades are still work.
-      to: "#platforms-i-use"
-    - label: Read the result in the right units
-      note: About 50 RLT was an in-game reward; one Block was spent on an ad.
-      to: "#what-ive-earned"
+      to: "#where-the-rewards-go"
+    - label: Choose what you want to try
+      note: Start with a game, check a payout or write about something you tried.
+      to: "#where-id-start"
     - label: Pick one route to start
       note: Check what it takes to reach a real payout before spending anything.
       to: "#where-id-start"

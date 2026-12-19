@@ -165,3 +165,7 @@ a:active,button:active,summary:active{color:var(--rust);text-decoration-thicknes
 .poster-secondary .poster-affiliate{font-size:.82rem;color:var(--sub);margin:.8rem 0 .35rem}
 .poster-secondary .poster-affiliate+.platform-visit{margin-top:0}
 .poster-secondary .guide-content>img,.poster-secondary .resource-card>img{aspect-ratio:16/9;object-fit:contain;background:var(--poster-night)}
+
+/* The MiningBlocks source is a wide wordmark: show only its icon inside the mark. */
+.platform-mark-symbol{overflow:hidden}
+.poster-secondary .platform-shelf .platform-mark-symbol img{width:36px;max-width:100%;height:36px;object-fit:cover;object-position:left center}
