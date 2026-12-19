@@ -27,21 +27,21 @@
 <link rel="stylesheet" href="{{ '/allpassive-hub.css' | relative_url }}?v=ink">
 <script defer src="{{ '/youtube-cards.js' | relative_url }}"></script>
 <link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=start-here">
-<link rel="stylesheet" href="{{ '/ascii-article.css' | relative_url }}?v=poster-1">
+<link rel="stylesheet" href="{{ '/ascii-article.css' | relative_url }}?v=roadmaps">
 <script defer src="{{ '/poster-article.js' | relative_url }}"></script>
 </head>
 <body class="ascii-journal"><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap mast-inner">
 <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a>
-<nav class="nav" aria-label="Main navigation"><a href="{{ '/passive-loops.html' | relative_url }}">Loops</a><a href="{{ '/earning-guides.html' | relative_url }}">Earning guides</a><a href="{{ '/platforms.html' | relative_url }}">Platforms</a><a class="journal-nav" href="{{ '/growth-blog.html' | relative_url }}">Growth blog</a></nav>
+<nav class="nav" aria-label="Main navigation"><a href="{{ '/passive-loops.html' | relative_url }}">Loops</a><a href="{{ '/earning-guides.html' | relative_url }}">Earning guides</a><a href="{{ '/platforms.html' | relative_url }}">Platforms</a><a class="journal-nav" href="{{ '/growth-blog.html' | relative_url }}">Growth</a><a href="{{ '/posts/' | relative_url }}">Updates</a></nav>
 </div></header>
 <main id="main" class="wrap{% if page.path == introduction %} start-here-article{% endif %}">
 {% if archive %}
 <header class="pagehead"><p class="label">The AllPassive library</p><h1>{{ page.title | escape }}</h1>
 {% if page.path == 'rollercoin/index.md' %}<p>Race notes, miner prices, season changes, and the screenshots behind my decisions.</p>
 {% elsif page.path == 'earning/index.md' %}<p>My earning experiments, from the cost of one test to what showed up in the wallet.</p>
-{% else %}<p>Browse the articles, platform notes, practical guides, and the separate growth blog.</p>{% endif %}</header>
-<section class="section archive-picks" aria-labelledby="archive-title"><h2 id="archive-title">{% if page.path == 'rollercoin/index.md' %}RollerCoin articles{% else %}Video articles{% endif %}</h2>
+{% else %}<p>The dated notes behind the roadmaps: what I tested, what changed, and what I found.</p>{% endif %}</header>
+<section class="section archive-picks" aria-labelledby="archive-title"><h2 id="archive-title">{% if page.path == 'rollercoin/index.md' %}RollerCoin articles{% else %}Updates and video notes{% endif %}</h2>
 <div class="grid recent-grid ascii-archive-grid">
  {% assign edition_number = 0 %}
  {% unless page.path == 'rollercoin/index.md' %}
@@ -68,14 +68,14 @@
 </div>
 {% capture other_articles %}{% for entry in site.pages %}{% assign folder = entry.path | split: '/' | first %}{% assign kind = entry.path | split: '/' | last %}{% if entry.title and kind != 'index.md' and kind != 'README.md' %}{% unless archive_paths contains entry.path or entry.path == two_loops_primary or entry.youtube_id %}{% if folder == 'rollercoin' or folder == 'earning' %}{% unless page.path == 'rollercoin/index.md' and folder != 'rollercoin' %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>{% if entry.description %}<small>{{ entry.description | escape }}</small>{% endif %}</li>{% endunless %}{% endif %}{% endunless %}{% endif %}{% endfor %}{% endcapture %}
 {% assign extra = other_articles | strip %}{% if extra != '' %}<h2 style="margin-top:2rem">More articles</h2><ul class="rows">{{ extra }}</ul>{% endif %}</section>
-<section class="section archive-more"><div class="section-head"><h2>Go deeper</h2></div><div class="grid"><article class="card"><h3>Platforms</h3><p>Find RollerCoin, MiningBlocks, FaucetPay, and Publish0x notes in one place.</p><a href="{{ '/platforms.html' | relative_url }}">Compare the platforms →</a></article><article class="card"><h3>Loops and guides</h3><p>See how I document a test, a video, or a payout.</p><a href="{{ '/passive-loops.html' | relative_url }}">See the loops →</a><br><a href="{{ '/earning-guides.html' | relative_url }}">Read the earning guides →</a></article><article class="card"><h3>Growth blog</h3><p>The work around the experiments: writing, editing, and learning new tools.</p><a href="{{ '/growth-blog.html' | relative_url }}">Read the growth blog →</a></article></div></section>
+<section class="section archive-more"><div class="section-head"><h2>Go deeper</h2></div><div class="grid"><article class="card"><h3>Platforms</h3><p>Find RollerCoin, MiningBlocks, FaucetPay, and Publish0x notes in one place.</p><a href="{{ '/platforms.html' | relative_url }}">Compare the platforms →</a></article><article class="card"><h3>Loops and guides</h3><p>See how I document a test, a video, or a payout.</p><a href="{{ '/passive-loops.html' | relative_url }}">See the loops →</a><br><a href="{{ '/earning-guides.html' | relative_url }}">Read the earning guides →</a></article><article class="card"><h3>Growth</h3><p>How I connect my videos, articles and links.</p><a href="{{ '/growth-blog.html' | relative_url }}">Follow the publishing route →</a></article></div></section>
 {% else %}
 {% assign article_note = site.data.ascii_article_notes[page.url] %}
 {% assign article_platforms = page.platforms | default: article_note.platforms %}
 {% if article_platforms == nil and page.path contains roller %}{% assign article_platforms = 'rollercoin' | split: '|' %}{% endif %}
 {% assign at_a_glance = page.glance | default: article_note.glance %}
 {% include poster-article-copy.html source=content %}
-<header class="edition-header">
+<header class="edition-header{% if mast_poster contains 'src="' %} edition-has-poster{% endif %}">
 <div class="edition-meta"><a href="{{ '/posts/' | relative_url }}">← Article archive</a><span>{% if page.path == introduction %}Start here{% elsif page.path contains roller %}RollerCoin field notes{% elsif page.series == 'two-loops' %}The two loops{% else %}AllPassive field notes{% endif %}</span>{% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %b %Y' }}</time>{% endif %}</div>
 
 <div class="edition-heading"><h1{% if video_key and page.editorial_title != true %} data-youtube-title="{{ video_key }}" data-youtube-page-title{% endif %}>{{ page.title | escape }}</h1>{% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}</div>
@@ -103,6 +103,10 @@
 </ul></section>
 {% endif %}
 </article>
+<nav class="edition-paths" aria-label="Where to go next">
+<a href="{{ '/passive-loops.html#loop-map' | relative_url }}"><span>See the steps</span><strong>Follow a loop <span aria-hidden="true">→</span></strong><small>Track a payout or find out what an ad actually did.</small></a>
+<a href="{{ '/growth-blog.html' | relative_url }}"><span>See how it connects</span><strong>Explore Growth <span aria-hidden="true">→</span></strong><small>Go from a YouTube video to an article worth sharing.</small></a>
+</nav>
 <aside class="rail ascii-related" aria-labelledby="related-title"><h2 id="related-title">Read next</h2><ul class="rows">
 {% if page.path == introduction %}
 <li><a href="{{ '/earning/one-game-two-crypto-loops.html' | relative_url }}">One Game, Two Loops</a><small>Follow the payout and the visitor separately.</small></li>
