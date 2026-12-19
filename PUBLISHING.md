@@ -11,7 +11,7 @@ platforms: [miningblocks, mein-ppc]
 ---
 ```
 
-Put articles in the appropriate existing folder or in `_posts`. After GitHub Pages builds, the homepage cards list up to two tagged articles, newest first. If a card has fewer than two tagged articles, it fills the remaining slots with existing references. Tag only platforms the post actually discusses. The compact Latest from the blog list shows the six newest dated articles with a `youtube_id`. On the homepage, add a local `cover_image` to new video posts so the list has a thumbnail even if YouTube is unavailable. The lead story is hand-picked and is edited separately in `index.html`. Add the video ID from its YouTube URL as `youtube_id: "VIDEO_ID"`.
+Put articles in the appropriate existing folder or in `_posts`. After GitHub Pages builds, the full platform directory lists related articles, newest first. The homepage cards link to each platform’s notes; they don’t repeat the directory’s article lists. Tag only platforms the post actually discusses. The compact Latest from the blog list shows the six newest dated articles with a `youtube_id`. On the homepage, add a local `cover_image` to new video posts so the list has a thumbnail even if YouTube is unavailable. The lead story is hand-picked and is edited separately in `index.html`. Add the video ID from its YouTube URL as `youtube_id: "VIDEO_ID"`.
 
 ## Platform brand marks
 
