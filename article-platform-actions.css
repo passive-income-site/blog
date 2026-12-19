@@ -8,3 +8,12 @@
 @media(max-width:480px){.ap-grid{display:grid;grid-template-columns:minmax(0,1fr)}.ap-join:not(.pd-entry .ap-join){justify-content:flex-start}.ap-join-arrow{margin-left:auto}.ap-entry .ap-join{width:100%}}
 @media(prefers-reduced-motion:reduce){.ap-join,.ap-join-arrow,.platform-visit a.button{transition:none!important;transform:none!important}}
 @media print{.ap-entry,.ap-panel{display:none}}
+
+/* Contextual actions belong to the story passage; the larger buttons still bookend it. */
+.ev-platform-links{display:flex;gap:.45rem;flex-wrap:wrap;margin:.68rem 0 .9rem}
+.ev-platform-link{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.42rem .65rem;border:1px solid #9bab9a;border-radius:.32rem;background:#e9efe5;color:#174b38;text-decoration:none;line-height:1.2;font-size:.89rem;font-weight:700;box-sizing:border-box;max-width:100%}
+.ev-platform-link img{object-fit:contain;flex:none}
+.ev-platform-link:hover{background:#dce9dd;color:#12362b;text-decoration:underline;text-underline-offset:.13em}
+.ev-platform-link:focus-visible{outline:2px solid #174b38;outline-offset:2px}
+.ev-body a[rel~="sponsored"]{font-weight:700;text-decoration-thickness:.08em;text-underline-offset:.14em}
+@media(max-width:420px){.ev-platform-links{display:grid;grid-template-columns:minmax(0,1fr)}}

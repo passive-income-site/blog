@@ -57,7 +57,7 @@ sections:
     and the corresponding entry in <a href="https://faucetpay.io/r/7521825" rel="sponsored
     nofollow">FaucetPay</a>. I match the coin, amount after any fee, and the sender
     or payment reference. The video shows me browsing faucets here. It doesn’t show
-    a matching MiningBlocks receipt, so I’m not putting a payout figure on this frame.
+    a matching MiningBlocks receipt, so I’m not putting a payout figure on this frame. Once a withdrawal matches, DutchyCorp is one place I can use some of that balance to run a campaign. Moving it isn’t earning it again.
   image: "/assets/evidence/film-88.webp"
   alt: Video frame showing the FaucetPay faucet catalog, not an incoming payment log.
   caption: Actual catalog footage at 1:28. It answers “which faucet could I try?”,
@@ -71,7 +71,7 @@ sections:
     rel="sponsored nofollow">LeadsLeap</a>. The “Passive Earning Loop” row has its
     own visit count, status and date range. There’s no campaign tag here tying those
     visits to the MiningBlocks ad above. Dividing the two numbers would give me a
-    percentage, but it wouldn’t tell me whether that ad worked.
+    percentage, but it wouldn’t tell me whether that ad worked. I’ve also tried sending traffic to Mein.PPC. I check the destination’s own report before treating views as anything more.
   image: "/assets/evidence/credits.webp"
   alt: LeadsLeap campaign row shows 2,446 real visits, zero in the seven day column
     and expired status.

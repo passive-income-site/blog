@@ -1,0 +1,18 @@
+{%- comment -%}A small platform action goes beside the matching explanation, not in every section. Destination and sponsorship status come from the same registry as the end panel.{%- endcomment -%}
+{% assign ep_story = site.data.evidence_platform_links[page.evidence] %}
+{% assign ep_id = include.plate.id %}
+{% assign ep_default_targets = ep_story[ep_id] %}
+{% assign ep_targets = include.plate.platform_links | default: ep_default_targets %}
+{% assign ep_body = include.plate.body | default: '' | replace: '&amp;', '&' %}
+{% capture ep_rendered %}{% for ep_entry in ep_targets %}
+  {% assign ep_key = ep_entry | first %}
+  {% assign ep_action = site.data.platform_actions[ep_key] %}
+  {% if ep_action.url and ep_action.url != include.plate.source_url %}
+    {% unless ep_body contains ep_action.url %}
+      <a class="ev-platform-link" href="{{ ep_action.url | escape }}"{% unless ep_action.sponsored == false %} rel="sponsored nofollow"{% if article_platform_disclosed %} aria-describedby="article-platform-disclosure"{% endif %}{% endunless %}>
+        {% assign ep_mark = site.data.platform_marks[ep_key] %}{% if ep_mark.image %}<img src="{{ ep_mark.image | relative_url }}" alt="" width="18" height="18" loading="lazy">{% endif %}<span>{{ ep_entry[1] | default: ep_action.label | escape }}</span><span aria-hidden="true">↗</span>
+      </a>
+    {% endunless %}
+  {% endif %}
+{% endfor %}{% endcapture %}
+{% if ep_rendered contains '<a ' %}<div class="ev-platform-links">{{ ep_rendered }}</div>{% endif %}
