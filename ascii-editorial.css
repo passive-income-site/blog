@@ -331,3 +331,14 @@
  .flow-proof a{min-height:40px}
 }
 @media(prefers-reduced-motion:reduce){.flow-doors>a{transition:none}}
+
+/* Homepage picks lead to the beginner directory instead of repeating all six cards. */
+.home-start-platforms .section-head h2{max-width:24ch}
+.home-start-platforms .section-head .ascii-kicker{margin:0 0 .45rem}
+.home-start-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.7rem,1.8vw,1.4rem)}
+.ascii-home .home-start-grid>a{display:grid;align-content:start;gap:.35rem;min-width:0;padding:1.15rem;background:var(--paper,#f9f3e8);border:1px solid var(--line,#cfc2ad);border-radius:12px;color:var(--ink,#2a2119);text-decoration:none}
+.ascii-home .home-start-grid>a:hover{background:#eee3d0}
+.home-start-grid>a>span{font:700 .75rem/1.25 ui-monospace,monospace;color:#853b25}
+.home-start-grid strong{font-family:var(--press-display,Georgia,serif);font-size:clamp(1.18rem,2.1vw,1.58rem);line-height:1.18}
+.home-start-grid small{line-height:1.45;color:var(--sub,#564f45)}
+@media(max-width:660px){.home-start-grid{grid-template-columns:1fr}}
