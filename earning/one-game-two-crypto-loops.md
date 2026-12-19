@@ -24,6 +24,12 @@ I can spend Blocks on an ad without withdrawing anything. I can also withdraw cr
 
 ![One route follows my payout from the game to a wallet. The other follows a visitor from an ad to a page.]({{ '/assets/two-loops/platform-routes-poster.jpg' | relative_url }})
 
+## Why I keep the two loops separate
+
+Say I have something useful in my game account. A miner can stay in my rig or go on the market. If a buyer pays in Blocks, I can use those Blocks to build the rig or show an ad. If I have withdrawable crypto, I can try moving it to my receiving account. None of those actions automatically leads to the next one. The miner might not sell, my crypto might be below the withdrawal minimum, and the ad might run without sending a reader to my site.
+
+My payout loop ends when I can match the payment in the receiving account. The promotion loop ends when I can see what, if anything, happened at the link the ad pointed to. I call them loops because each result helps me decide what to do next. I might leave the payout alone, repeat a small campaign, or decide the test wasn't worth the time. It isn't a system that pays itself just because I set it up.
+
 ## The MiningBlocks ad test
 
 What I liked about <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> was that I didn’t need a powerful rig to try the advertising side. In the video, my example was about **0.2 Blocks for 1,000 ad views**. That's the price from my test, not a price list for today. Before spending anything, I pick one page I actually want people to open. That might be a faucet referral page, a link from <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>, or a page I wrote.
@@ -47,6 +53,12 @@ Sometimes it’s my own work I want people to find. <a href="https://leadsleap.c
 ## Back to mining: tasks, boxes, and the marketplace
 
 Tasks can give me materials and boxes. A box might hold a miner. If it improves my rig, keeping it makes sense; otherwise I look up what people are asking for one like it. Some listings are in crypto and others in Blocks. The rare miner example I mentioned was around **30 Blocks**. That's an asking price, not a sale I made. If someone buys a miner for Blocks, *then* I have the choice to buy another miner or run ads again.
+
+## Try one route before you connect anything
+
+If all you have right now is a new account, follow one task and see what it actually gives you. There's no need to look up an ad network while you're still learning what a box or a miner does. If you already have a withdrawal in progress, check that first. And if you already have Blocks and a page worth promoting, make the ad your test rather than trying to measure the whole system at once.
+
+Here's an example of how I'd close out a session. A miner that I've **listed** stays in my notes as a listing until it sells. A withdrawal I've **requested** stays pending in my notes until I can find the matching receipt. And an ad with **reported views** tells me that it ran, not that someone signed up. Where I can't see the last step, that's what I write down. It makes the next decision easier than adding the three numbers together.
 
 ## Where the information comes from
 

@@ -31,6 +31,12 @@ I call income passive when something I’ve already made or set up can earn with
 <div class="sf-print sf-again"><span class="sf-kicker">02 / BACK AT THE DESK</span><div class="sf-signal" aria-hidden="true"><b>↗</b><i></i><span>again</span><i></i><b>↗</b></div><h3>I listed a miner today.</h3><p>To list the next one, I’m back in the marketplace checking the price and choosing what to sell. If I’m doing that every morning, that’s a side hustle.</p><strong>That next trade still needs me.</strong></div>
 </div>
 
+### Passive income, a side hustle, or a bit of both?
+
+The label depends on which part of the work I'm talking about. Writing the guide is work. A later tip can come in while I'm doing something else. In a mining game, a setup I've already built can collect rewards in the background, but claiming, trading and deciding what to buy still takes my time. I can have a passive part and an active part on the same platform.
+
+What I like about the background part is that I can leave it alone while I make something else. If a reward becomes money I can use, I can put it toward a project or a small side hustle. I don't budget a project around a balance I haven't withdrawn, or call the time I spent on it free. When a setup turns into something I have to check all day, I start judging it like a side hustle: is it worth the time even if the next reward is small or doesn't come?
+
 <span id="what-ive-earned" class="sf-anchor"></span><span id="platforms-i-use" class="sf-anchor"></span><span id="ap-platforms" class="sf-anchor"></span>
 ## What would you like to try?
 {: #where-id-start}
@@ -42,6 +48,12 @@ You don’t need accounts on every site. Pick something you already like doing, 
 <details id="rollercoin-and-miningblocks-games-rewards-and-trading"><summary><small>02 / GAMES</small><strong>I’d try a mining game.</strong></summary><div class="sf-path"><img src="{{ '/platform-field-miningblocks.webp' | relative_url }}" alt="" loading="lazy"><div><h3>You opened a box. Keep the miner or list it?</h3><p>In <b>MiningBlocks</b>, that’s a real choice. Look at what the miner adds to your rig before comparing it with what someone might pay.</p><a href="{{ '/earning/miningblocks-tasks-boxes-marketplace.html' | relative_url }}">Read: tasks, boxes and the marketplace →</a><a href="{{ '/platform-miningblocks.html' | relative_url }}">Explore MiningBlocks</a></div></div></details>
 <details id="faucetpay-and-dutchycorp-following-a-small-payout"><summary><small>03 / FIRST PAYOUT</small><strong>Did my crypto arrive?</strong></summary><div class="sf-path"><img src="{{ '/platform-field-faucetpay.webp' | relative_url }}" alt="" loading="lazy"><div><h3>Check the receiving wallet.</h3><p>If you already requested a withdrawal, start here. I use <b>FaucetPay</b> to check the coin and amount that arrived. Receiving it isn’t a second way of earning it.</p><a href="{{ '/guide-check-a-withdrawal.html' | relative_url }}">Read: how to check a withdrawal →</a><a href="{{ '/platform-faucetpay.html' | relative_url }}">Explore FaucetPay</a></div></div></details>
 </div>
+
+### What I'd do on the first day
+
+If you like writing, explain one thing you already tried. Write the question at the top, add the bit you wish somebody had shown you, and give it a title another beginner would recognise. You can learn whether the post is useful without waiting for a tip. If a game is more your thing, do one task without buying an upgrade and see what you can actually do with the reward. If you already requested a payout, start with the wallet guide. Receiving money is a check, not a new side hustle.
+
+I wouldn't start by signing up everywhere. I'd write down three things after that first session: **what I did, how long it took, and what happened after I stopped**. “Nothing yet” is a useful answer. It tells me what I still need to learn before I decide to do it again.
 
 <span id="ap-route" class="sf-anchor"></span><span id="leadsleap-meinppc-and-rotate4all-testing-traffic" class="sf-anchor"></span>
 ## Ready to follow the money?
