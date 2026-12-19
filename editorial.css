@@ -169,3 +169,40 @@ a:active,button:active,summary:active{color:var(--rust);text-decoration-thicknes
 /* The MiningBlocks source is a wide wordmark: show only its icon inside the mark. */
 .platform-mark-symbol{overflow:hidden}
 .poster-secondary .platform-shelf .platform-mark-symbol img{width:36px;max-width:100%;height:36px;object-fit:cover;object-position:left center}
+
+/* Shared page canvas. Art and interactive component colors stay local. */
+:root{
+  --ap-page:#f7f3e9;
+  --ap-page-ink:#201d17;
+  --ap-page-copy:#51493c;
+  --ap-page-rule:#c5bcaa;
+  --ap-page-foot:#eee7d6;
+  --ap-page-link:#7d3525;
+}
+html body:is(.ascii-home,.ascii-journal,.poster-secondary){
+  background-color:var(--ap-page);
+  color:var(--ap-page-ink);
+  color-scheme:light;
+}
+html body:is(.ascii-home,.ascii-journal,.poster-secondary) .mast{
+  background:var(--ap-page);
+  color:var(--ap-page-ink);
+  border-top:0;
+  border-bottom:1px solid var(--ap-page-rule);
+}
+html body:is(.ascii-home,.ascii-journal,.poster-secondary) .mast :is(.logo,.nav a){
+  color:var(--ap-page-ink);
+}
+html body:is(.ascii-home,.ascii-journal,.poster-secondary) .mast .nav a:is(:hover,[aria-current="page"]){
+  color:var(--ap-page-link);
+}
+html body:is(.ascii-home,.ascii-journal,.poster-secondary) .mast .nav a:focus-visible{
+  outline:2px solid var(--ap-page-link);outline-offset:3px
+}
+html body:is(.ascii-home,.ascii-journal,.poster-secondary) .foot{
+  background:var(--ap-page-foot);
+  border-top:1px solid var(--ap-page-rule);
+  color:var(--ap-page-ink);
+}
+html body:is(.ascii-home,.ascii-journal,.poster-secondary) .foot p{color:var(--ap-page-copy)}
+html body:is(.ascii-home,.ascii-journal,.poster-secondary) .foot a{color:var(--ap-page-link)}
