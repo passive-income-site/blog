@@ -1,0 +1,26 @@
+{% capture platform_keys %}{% for entry_platform in include.platforms %}{% unless forloop.first %}|{% endunless %}{{ entry_platform }}{% endfor %}{% endcapture %}
+{% assign known_platforms = platform_keys | strip | split: '|' %}
+{% if known_platforms.size > 0 %}
+<section class="ascii-note-panel ascii-article-platforms" aria-labelledby="ascii-platform-label">
+  <h2 id="ascii-platform-label" class="ascii-article-label">Platforms in this article</h2>
+  <ul class="ascii-article-platform-list">
+  {% for key in known_platforms %}
+    {% case key %}
+    {% when 'rollercoin' %}{% assign service = 'RollerCoin' %}{% assign path = '/platform-rollercoin.html' %}
+    {% when 'miningblocks' %}{% assign service = 'MiningBlocks' %}{% assign path = '/platform-miningblocks.html' %}
+    {% when 'faucetpay' %}{% assign service = 'FaucetPay' %}{% assign path = '/platform-faucetpay.html' %}
+    {% when 'dutchycorp' %}{% assign service = 'DutchyCorp' %}{% assign path = '/earning/faucetpay-dutchycorp-payout-route.html' %}
+    {% when 'leadsleap' %}{% assign service = 'LeadsLeap' %}{% assign path = '/platform-leadsleap.html' %}
+    {% when 'mein-ppc' %}{% assign service = 'Mein.PPC' %}{% assign path = '/platform-mein-ppc.html' %}
+    {% when 'publish0x' %}{% assign service = 'Publish0x' %}{% assign path = '/platform-publish0x.html' %}
+    {% else %}{% assign service = key | replace: '-', ' ' %}{% assign path = '' %}
+    {% endcase %}
+    {% assign badge = site.data.platform_marks[key] %}
+    <li>{% if path != '' %}<a class="ascii-platform-chip" href="{{ path | relative_url }}">{% else %}<span class="ascii-platform-chip">{% endif %}
+      {% if badge.image %}<span class="platform-mark{% if badge.surface == 'dark' %} platform-mark-dark{% endif %}{% if badge.crop == 'symbol' %} platform-mark-symbol{% endif %}"><img src="{{ badge.image | relative_url }}" width="36" height="36" alt="" decoding="async" loading="lazy"></span>{% endif %}
+      <span>{{ service | escape }}</span>{% if path != '' %}<span class="ascii-platform-arrow" aria-hidden="true">↗</span></a>{% else %}</span>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
