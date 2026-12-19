@@ -1,0 +1,44 @@
+---
+hero:
+  image: "/assets/evidence/film-88.webp"
+  alt: The video opens the faucet catalog with listings and filters.
+  label: FaucetPay · 1:28
+  note: This is the browsing screen from the video, not payment history.
+  video_url: https://youtu.be/dvf2df40z-Q?t=88
+intro: A game balance, a withdrawal request and an incoming payment are three different
+  records. If I want to use a payout for something else, only one tells me it actually
+  arrived.
+sections:
+- id: find-the-sender
+  label: Read the receiving record
+  title: Right wallet. Wrong sender.
+  body: 'Here’s a real entry from my <a href="https://faucetpay.io/r/7521825" rel="sponsored
+    nofollow">FaucetPay</a> history. It names mein-PPC.com and shows a positive USDT
+    amount. That makes it useful for seeing what a receipt looks like. It also rules
+    it out as proof of a MiningBlocks withdrawal: the sender is right there. For a
+    game payout I’d look for the matching game request, coin, amount after fees, and
+    time or reference.'
+  image: "/assets/evidence/incoming-detail.webp"
+  alt: 'Redacted receiving-history crop: mein-PPC.com, USDT, plus 0.2844.'
+  caption: Actual account capture from a different platform, not a MiningBlocks payout.
+    The transaction identifier is omitted.
+  callouts:
+  - label: Match the sender
+    text: A payment in the same coin can still be from a different site.
+  - label: Do the amounts match?
+    text: Use the amount the sender says will arrive after any fee. If the records
+      don’t line up, leave it unconfirmed.
+- id: choose-to-spend
+  label: Optional next stop
+  title: Paying for an ad is spending the payout.
+  body: 'I can stop once a withdrawal is matched. If I already have a page to promote,
+    another option is to fund a campaign on <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source"
+    rel="sponsored nofollow">DutchyCorp</a>. Look across this campaign table: the
+    view duration, interval and status describe how an ad runs. None of those columns
+    says a visitor signed up or earned me another payment.'
+  image: "/assets/evidence/dutchy.webp"
+  alt: DutchyCorp campaign list with view limits, duration, interval and ended statuses.
+  caption: My DutchyCorp campaign screen from the walkthrough. It shows settings and
+    delivery, not where the funding came from.
+  source_url: https://youtu.be/dvf2df40z-Q?t=288
+  source_label: Watch at 4:48

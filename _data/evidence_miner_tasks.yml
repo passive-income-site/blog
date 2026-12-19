@@ -1,0 +1,58 @@
+---
+hero:
+  image: "/assets/evidence/film-393.webp"
+  alt: Actual walkthrough frame showing the MiningBlocks box selection.
+  label: MiningBlocks · 6:33
+  note: Different boxes on the same screen. Picking one isn’t the same as knowing
+    what’s inside.
+  video_url: https://youtu.be/dvf2df40z-Q?t=393
+intro: 'When I open the game, I’d rather start with something I can actually do than
+  compare my setup with a player who’s had years to build theirs. Here’s the order
+  I use: read one task, check the reward, then decide whether I even want to sell.'
+sections:
+- id: task-before-box
+  label: 01 / Pick one task
+  title: The target and the reward are different columns.
+  body: The first task in this <a href="https://miningblocks.club/?Referral=112280"
+    rel="sponsored nofollow">MiningBlocks</a> capture asks for five faucet claims.
+    Its progress reads 0/5. That tells me what to do, not that I’ve earned what’s
+    in the reward column. I look for a task I already want to do before chasing a
+    box. Manual claims still need my time, even if my rig is running while I’m elsewhere.
+  image: "/assets/evidence/tasks.webp"
+  alt: Task rows show required actions, rewards, progress and Not Completed Yet.
+  caption: 'Read the first task left to right: claim five times → listed reward →
+    0/5 → not completed.'
+  source_url: https://youtu.be/dvf2df40z-Q?t=386
+  source_label: Watch at 6:26
+- id: box-odds
+  label: 02 / Open the box
+  title: "“View chances” comes before “open.”"
+  body: The box cards offer a way to view chances. That’s useful when I’m comparing
+    boxes, but I still wait to see what actually drops. A material might be more useful
+    for another task than for sale; a miner might be worth keeping if it improves
+    the rig. Those are decisions I can only make with the item in hand.
+  image: "/assets/evidence/boxes.webp"
+  alt: MiningBlocks grid of different box types with Open and View Chances buttons.
+  caption: A menu of possible boxes, not a record of what dropped from one.
+  source_url: https://youtu.be/dvf2df40z-Q?t=393
+  source_label: Watch at 6:33
+- id: read-currency
+  label: 03 / Compare like with like
+  title: Same marketplace. Different currency.
+  body: When I look up a similar item, I read the unit beside “Buy for.” This individual
+    listing in the video uses a crypto icon. Other listings use Blocks. I wouldn’t
+    take a large looking number in one currency as a better offer in the other. And
+    the price on either button still needs a buyer.
+  image: "/assets/evidence/solana.webp"
+  alt: One marketplace row with stats, required level, card power bonus and a buy
+    price in crypto.
+  caption: A listing close-up from the crypto chapter. There is no completed sale
+    in the image.
+  source_url: https://youtu.be/dvf2df40z-Q?t=374
+  source_label: Watch at 6:14
+  callouts:
+  - label: If I keep it
+    text: I can use the miner in my setup.
+  - label: If I list it
+    text: I record proceeds only after a sale. A sale in Blocks could fund an ad without
+      a crypto withdrawal.

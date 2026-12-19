@@ -1,0 +1,40 @@
+hero:
+  title: "The league changed. My miners didn’t."
+  label: "RollerCoin / League reset"
+  image: /assets/evidence/league-frame.webp
+  alt: "Frame from the league reset edit showing the account panel and the miner base, maximum power and temporary power readings."
+  note: "A frame from my league-reset walkthrough. The account screenshot below keeps the labels and units attached to the numbers."
+  video_url: https://youtu.be/P5H9ZLyt0uQ
+intro: "I’d been saving RLT for Freon. When the league table changed, I almost treated its new upper figure like a shopping target. I went back to three screens first: the ranges, my actual miner power and the calculator."
+sections:
+  - id: plate-league-table
+    label: "The range"
+    title: "Compare Diamond II with Diamond II."
+    body: "My old notes were about Diamond I, where the old upper figure was 375 EH/s. If I want to know how Diamond II itself changed, I need to stay on a single row. In this table it goes from 375–650 to 350–800 EH/s. The upper end rose, but the lower end went down. I don't need to own 800 EH/s just to be in that range."
+    image: /rollercoin/images/league-reset/league-range-changes.png
+    alt: "Captured league chart with Old Range and New Range columns; Diamond II changes from 375–650 EH/s to 350–800 EH/s."
+    caption: "The bars compare the old and new upper ends of the same Diamond II row, on a zero-to-800 EH/s scale."
+    metric:
+      - {label: "Old upper end", value: "650 EH/s", note: "Diamond II, old table.", bar: 81.25}
+      - {label: "New upper end", value: "800 EH/s", note: "Diamond II, new table.", bar: 100}
+  - id: plate-miner-base
+    label: "The account"
+    title: "I read the label before I compare the number."
+    body: "On my <a href=\"https://rollercoin.com/?r=lr91xa72\" rel=\"sponsored nofollow\">RollerCoin</a> screen, **Miners** says 170.560 EH/s. **Current power** says 7.226 ZH/s. The rows underneath also show miner bonuses, hamster bonuses and temporary power. If I’m thinking of buying another miner, the first number is the one I start with. I don’t treat the bigger current rate as power I own permanently."
+    image: /rollercoin/images/league-reset/account-power.png
+    alt: "Account screenshot with Miners at 170.560 EH/s, Maximum power at 693.838 EH/s, Current power at 7.226 ZH/s and Temporary at 2.382 EH/s."
+    caption: "One account, captured at one moment. Even the units change between rows."
+    details_label: "Where did the 106.162 figure in my video come from?"
+    details: "800 minus the displayed maximum of 693.838 is 106.162 EH/s. That's a comparison with the top of the range. It isn't a bill for miners, and it isn't the difference between 800 and my base miner power."
+  - id: plate-calculator-pair
+    label: "The calculator"
+    title: "The second number came from changing the input."
+    body: "I kept Diamond II selected and compared the daily USDT row at 7.2264 ZH/s and at 15 ZH/s. The difference is **5.67 USDT per day in the calculator**. The screenshots don’t show that one Freon case gets me to 15 ZH/s, or how long I could hold that rate. For the buying decision I’d use the power I could actually reach and the days the boost would last."
+    image: /assets/evidence/calculator-rows.webp
+    alt: "Two cropped calculator captures. The 7.2264 ZH/s input shows 5.27 USDT daily; the 15 ZH/s input shows 10.94. Both show Diamond II."
+    caption: "Top: my captured setting. Bottom: the separate 15 ZH/s scenario. These are two estimates, not two wallet payments."
+    metric:
+      - {label: "7.2264 ZH/s", value: "5.27 USDT/day", note: "Diamond II calculator estimate.", bar: 48.17}
+      - {label: "15 ZH/s", value: "10.94 USDT/day", note: "Diamond II calculator estimate.", bar: 100}
+    source_url: /rollercoin/rollercoin-burning-event-freon.html
+    source_label: "See why I waited before spending the race reward"

@@ -1,0 +1,44 @@
+hero:
+  title: "One material. Three different records."
+  label: "MiningBlocks / FaucetPay / LeadsLeap"
+  image: /archive-loop-145.webp
+  alt: "MiningBlocks Sell Material dialog open on top of the materials list."
+  note: "The sell dialog is an action I can take, not a completed trade."
+  video_url: https://youtu.be/hpemT8IXvII
+intro: >-
+  The game is where I can list something. The wallet is where I can check
+  if a withdrawal arrived. The ad report is where I can check if an ad ran.
+  Putting them in one video doesn't turn them into the same result.
+sections:
+  - id: inspect-sell-material
+    label: "MiningBlocks / At 2:25"
+    title: "The sell dialog shows a choice, not a result."
+    image: /archive-loop-145.webp
+    alt: "The MiningBlocks Sell Material dialog from the recorded walkthrough."
+    caption: "Opening a listing screen shows the option to sell. It isn’t proof of a buyer or a withdrawal."
+    body: >-
+      This is where I start if a material isn't needed for a task. I check
+      what it is, what I could do with it and what people are asking for
+      similar items. I record a completed sale separately. For crypto, I
+      still check the [receiving account](/blog/earning/faucetpay-dutchycorp-payout-route.html)
+      before treating it as money I got out.
+    source_url: https://youtu.be/hpemT8IXvII?t=145
+    source_label: "Watch the listing screen at 2:25"
+    callouts:
+      - label: "In the game"
+        text: "Compare the item and currency before you think about the price."
+      - label: "In the wallet"
+        text: "Look for a receipt that matches your withdrawal, not an offer on a faucet page."
+  - id: inspect-credit-ad
+    label: "LeadsLeap / At 8:20"
+    title: "A credit can get an ad shown."
+    image: /archive-loop-500.webp
+    alt: "LeadsLeap My Credit Ads screen from the recording."
+    caption: "The video’s ad screen lets me follow a campaign. It isn’t evidence someone joined."
+    body: >-
+      My first check is in the ad account. My next is at the link I sent
+      people to. If I put an article in the ad, I look for visits to that
+      article; if I ask for a signup, I check the list itself. If I can’t
+      connect a result to the campaign, I leave that part unknown.
+    source_url: https://youtu.be/hpemT8IXvII?t=500
+    source_label: "See the Credit Ads screen at 8:20"

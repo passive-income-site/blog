@@ -1,0 +1,43 @@
+hero:
+  title: "The calculator said one thing. I mined XRP."
+  label: "RollerCoin / My free-to-play setup"
+  image: /archive-setup-91.webp
+  alt: "RollerCoin screen next to a mining calculator with estimated payouts by coin."
+  note: "From my original setup walkthrough. This is an estimate screen, not payment history."
+  video_url: https://youtu.be/EdJBgOZufFw
+intro: >-
+  The highest estimate didn’t settle what I wanted to mine. I was looking at
+  my own power, the league I was sharing rewards in, and whether I could
+  actually get the reward out.
+sections:
+  - id: compare-the-coins
+    label: "The calculator / At 1:31"
+    title: "An estimate helps me compare, not count earnings."
+    image: /archive-setup-91.webp
+    alt: "The creator's game power and a calculator with several coin estimates side by side."
+    caption: "LTC looked higher in this comparison. I was using XRP because of my withdrawal experience."
+    body: >-
+      I entered my account’s power and compared the coins before choosing.
+      LTC looked higher in that example, but XRP withdrawals had been quick
+      for me. If I’m checking what I made later, I want the actual receipt.
+      I don’t multiply the good-looking number on a calculator and call it a month's payout.
+    source_url: https://youtu.be/EdJBgOZufFw?t=91
+    source_label: "Pause on the inputs and estimates at 1:31"
+    callouts:
+      - label: "Same snapshot"
+        text: "Compare options based on the same power and conditions."
+      - label: "Different record"
+        text: "Wallet history is where you check what came out."
+  - id: read-the-market
+    label: "The market / At 3:45"
+    title: "The price is what someone’s asking."
+    image: /archive-setup-225.webp
+    alt: "RollerCoin marketplace grid with miners and listed asking prices."
+    caption: "Marketplace prices at the time of this recording; no completed trades are shown."
+    body: >-
+      I like checking which miners might be a good fit for the room. For one
+      I’m not using, I can keep it, try to sell it, or see what a burn event
+      offers. The market grid gives me prices to compare. It can’t tell me
+      whether I’ve made a sale.
+    source_url: https://youtu.be/EdJBgOZufFw?t=225
+    source_label: "Look through the marketplace at 3:45"
