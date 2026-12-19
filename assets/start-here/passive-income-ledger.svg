@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 800" width="780" height="800" role="img" aria-labelledby="title desc">
+<title id="title">What actually came in?</title>
+<desc id="desc">Separate what was shown on the site, what you requested, and what your wallet received. Keep credits and costs separate.</desc>
+<defs><pattern id="rule" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9L9 0" stroke="#a28154" stroke-width=".7" opacity=".62"/></pattern></defs>
+<rect width="780" height="800" fill="#191714"/>
+<rect x="20" y="20" width="740" height="760" stroke="#645241" fill="none"/>
+<path d="M40 45h24m652 0h24M40 755h24m652 0h24" stroke="#edbf7c" stroke-width="3"/>
+<g font-family="system-ui, sans-serif">
+<text x="54" y="99" fill="#edbf7c" font-size="26" font-weight="650" letter-spacing="3.7">ALLPASSIVE / PAYOUT NOTES</text>
+<rect x="649" y="125" width="71" height="95" fill="url(#rule)"/>
+<text x="47" y="178" fill="#f7ead9" font-family="Georgia, serif" font-size="76" letter-spacing="-1.4">What actually<tspan x="47" dy="77">came in?</tspan></text>
+<path d="M50 283h680M50 386h680M50 491h680" stroke="#645241" stroke-width="2"/>
+<path d="M76 330v220" stroke="#ab916f" stroke-width="2" stroke-dasharray="4 8"/>
+<g fill="#191714" stroke-width="3">
+<circle cx="76" cy="332" r="17" stroke="#ab916f"/><circle cx="76" cy="438" r="17" stroke="#edbf7c"/>
+</g>
+<path d="M69 438h14m-6-6 6 6-6 6" fill="none" stroke="#edbf7c" stroke-width="2.5"/>
+<g fill="#f7ead9" font-size="41" font-weight="650">
+<text x="112" y="331">Shown on the site</text><text x="112" y="438">Requested</text>
+</g>
+<g fill="#d7c8b6" font-size="27" font-weight="500">
+<text x="113" y="367">A balance you can see</text><text x="113" y="474">A withdrawal you started</text>
+</g>
+<path d="M50 516H730V643l-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7-11-7-11 7L50 644Z" fill="#a1c1ad"/>
+<circle cx="76" cy="566" r="17" fill="#191714"/>
+<path d="m68 565 6 6 10-11" fill="none" stroke="#a1c1ad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="570" fill="#191714" font-size="43" font-weight="750">Received</text>
+<text x="113" y="609" fill="#191714" font-size="27" font-weight="550">What landed in your wallet</text>
+<text x="54" y="717" fill="#edbf7c" font-size="31" font-weight="650">Keep credits and costs separate.</text>
+</g>
+</svg>
