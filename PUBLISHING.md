@@ -73,3 +73,7 @@ Use the existing Markdown article and its canonical permalink. Add `evidence: my
 Use `callouts` for labels a reader can locate on the image. Use the optional metric bars only with a shared unit and an honest scale, and keep calculator scenarios separate from receipts. Place relevant sponsored links in the section that uses them after the shared disclosure. Keep `archive: false` on any companion guide you do not want to list as a post.
 
 The homepage player is set in `index.html`. When replacing it, check the channel’s Videos tab, update the video ID, release label, verified chapters and source still, and retain the external YouTube fallback. The separate Shorts entry does not need to change with a new long video.
+
+### Platform links in visual articles
+
+Keep a primary button near the start and the full list at the end. For a new platform introduced in an evidence section, add a contextual row to `_data/evidence_platform_links.yml` under the article’s evidence key and section ID, or add a `platform_links` mapping directly to the section. Use keys from `_data/platform_actions.yml`, with a short action that explains what to do there. A contextual link already present in the section text is not repeated. Use regular links for sources that aren’t referrals, and keep sponsored destinations disclosed.
