@@ -1,13 +1,21 @@
-{%- assign ascii_id = include.video_id | default: include.entry.youtube_id -%}
-{%- if ascii_id -%}
-  {%- assign ascii_path = '/assets/ascii-covers/' | append: ascii_id | append: '.webp' -%}
-  {%- assign ascii_cached = site.static_files | where: 'path', ascii_path | first -%}
-  {%- unless ascii_cached -%}
-    {%- assign ascii_path = '/assets/ascii-covers/unavailable.svg' -%}
-  {%- endunless -%}
-  <img class="ascii-cover-image" src="{{ ascii_path | relative_url }}" data-ascii-youtube="{{ ascii_id | escape }}" width="840" height="480" alt="" loading="lazy" decoding="async">
-{%- elsif include.entry.cover_image -%}
-  <img class="ascii-cover-image" src="{{ include.entry.cover_image | relative_url }}" width="1280" height="720" alt="" loading="lazy" decoding="async">
-{%- else -%}
-  <img class="ascii-cover-image" src="{{ '/assets/ascii-covers/unavailable.svg' | relative_url }}" width="840" height="480" alt="" loading="lazy" decoding="async">
+{%- comment -%}Legacy include name, used by older pages. Local editorial posters; no third-party image requests. New entries may set poster_image in their front matter.{%- endcomment -%}
+{%- assign cover_id = include.video_id | default: include.entry.youtube_id -%}
+{%- assign entry_url = include.entry.permalink | default: include.entry.url | default: '' -%}
+{%- if entry_url contains 'what-is-passive-income' -%}
+  {%- assign cover_id = 'start-here' -%}
+{%- elsif entry_url contains 'miningblocks-tasks-boxes' -%}
+  {%- assign cover_id = 'miningblocks' -%}
+{%- elsif entry_url contains 'faucetpay-dutchycorp' -%}
+  {%- assign cover_id = 'faucetpay' -%}
+{%- elsif entry_url contains 'leadsleap-ppc' -%}
+  {%- assign cover_id = 'leadsleap' -%}
+{%- endif -%}
+{%- assign poster_path = include.entry.poster_image -%}
+{%- unless poster_path -%}
+  {%- assign candidate_path = '/assets/poster-covers/' | append: cover_id | append: '.webp' -%}
+  {%- assign matched = site.static_files | where: 'path', candidate_path | first -%}
+  {%- if matched -%}{%- assign poster_path = candidate_path -%}{%- else -%}{%- assign poster_path = include.entry.cover_image -%}{%- endif -%}
+{%- endunless -%}
+{%- if poster_path -%}
+  <img class="poster-cover-image ascii-cover-image" src="{{ poster_path | relative_url | escape }}" width="1200" height="675" alt="{{ include.alt | default: '' | escape }}" {% if include.variant == 'hero' %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
 {%- endif -%}

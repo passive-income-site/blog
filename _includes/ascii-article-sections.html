@@ -12,7 +12,7 @@
 {% assign jump_links = jumps | strip %}
 {% if jump_links != '' %}
 <nav class="ascii-note-panel ascii-section-nav" aria-label="On this page">
-<h2 class="ascii-article-label">On this page</h2>
-<ol>{{ jump_links }}</ol>
+<details><summary class="ascii-article-label">Inside this article</summary>
+<ol>{{ jump_links }}</ol></details>
 </nav>
 {% endif %}
