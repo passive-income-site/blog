@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<title>Two possible ways to organize projects under one domain, shown as examples only.</title>
+<path fill="#241f31" d="M0 0h960v540H0z"/><path d="M44 70H916M44 487H916" stroke="#b8acd8" opacity=".7"/>
+<g fill="#f2e6cd"><text x="44" y="50" font-family="monospace" font-size="19" letter-spacing="3">ALLPASSIVE / PROJECT MAP</text><text x="44" y="146" font-family="Georgia,serif" font-size="60">One domain, more room.</text><text x="44" y="519" font-family="monospace" font-size="17">ADDRESS EXAMPLES ONLY / NOT LIVE PROJECTS</text></g>
+<path fill="#f2e6cd" d="M44 191h872v74H44z"/><text x="66" y="239" font-family="monospace" font-size="26" fill="#211d2c">allpassive.online</text>
+<path d="M480 265v30H253v28m227-28h226v28" fill="none" stroke="#f2e6cd" stroke-width="2"/>
+<path fill="#a9d8be" d="M44 323h418v127H44z"/><path fill="#b8acd8" d="M497 323h419v127H497z"/>
+<g fill="#211d2c" font-family="monospace"><text x="66" y="362" font-size="19">SECTION IN THE SAME SITE</text><text x="66" y="410" font-size="25">allpassive.online/guides/</text><text x="519" y="362" font-size="19">SEPARATE PROJECT</text><text x="519" y="410" font-size="25">tools.allpassive.online</text></g>
+</svg>
