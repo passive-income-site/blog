@@ -61,3 +61,7 @@ Use `_data/ascii_routes.yml` to add a published article to a verified route in t
 ## Roadmaps and updates
 
 Loops and Growth are the ways into the site; the dated posts hold the examples. Update `_data/ascii_routes.yml` when a better example replaces one of the stops. A stop should say what to check, then link to the exact article section or a verified video chapter. Don't turn a tested example into a claim that the same result will happen again. Growth lives at `/growth-blog.html`. Keep older posts at their existing URLs even if they're not featured. New posts still go in Markdown and appear in Updates without editing the homepage.
+
+### Explainers versus covers
+
+Inside Loops and Growth, use a short diagram that answers the question at that stop. A wallet receipt, a trade and an ad view mean different things; use labels and link out to actual screenshots for evidence. Keep article covers specific to the story: a slip for a payout, a branching sketch for a market choice, or an annotated screen when the screen is what readers need to see.

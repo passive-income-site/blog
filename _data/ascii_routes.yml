@@ -9,18 +9,18 @@
     - title: A box opens
       heading: "Keep the miner or list it?"
       detail: "I start with the miner I pulled, not the price someone put on it. If it helps my rig, I keep it. If I’d rather sell, I see what similar miners are listed for, and whether the price is in Blocks or crypto."
-      image: /assets/two-loops/miningblocks-boxes.webp
-      alt: "The boxes available in MiningBlocks"
-      caption: "A box gives me something to use. It doesn’t give me a sale."
+      image: /assets/loop-diagrams/box.svg
+      alt: "A miner from a box branches into keeping it in the rig or listing it for sale."
+      caption: "Opening the box gives me a miner. What I do with it comes next."
       url: /earning/miningblocks-tasks-boxes-marketplace.html
       action: Read the box and market notes
       next: "What if it sells?"
     - title: The market
       heading: "What did the buyer pay in?"
       detail: "Until someone buys, all I have is a listing. After a sale the currency matters: I can put Blocks toward an ad, or look at withdrawing crypto. They don’t go to the same place."
-      image: /assets/two-loops/miningblocks-graphic.webp
-      alt: "MiningBlocks boxes and marketplace screens arranged side by side"
-      caption: "The listing is where I choose a price, not where I confirm a payout."
+      image: /assets/loop-diagrams/market.svg
+      alt: "A sale paid in Blocks can fund an ad. Crypto from a sale can be considered for withdrawal."
+      caption: "I look at the currency after the sale, not just the asking price."
       url: /earning/one-game-two-crypto-loops.html#back-to-mining-tasks-boxes-and-the-marketplace
       action: See how I use the marketplace
       next: "Follow the crypto"
@@ -29,9 +29,9 @@
     - title: The wallet
       heading: "Did it reach FaucetPay?"
       detail: "I match the coin and amount on the withdrawal with what showed up in FaucetPay. I can leave it there. If I use some of it for a DutchyCorp campaign, that’s the same money going to a new job."
-      image: /assets/two-loops/faucetpay-dutchycorp-graphic.webp
-      alt: "Diagram tracing MiningBlocks through FaucetPay to DutchyCorp"
-      caption: "My route for a withdrawal. This diagram isn’t a receipt."
+      image: /assets/loop-diagrams/wallet.svg
+      alt: "The withdrawal record from MiningBlocks sits beside the receiving record from FaucetPay. Match coin and amount."
+      caption: "I match the coin and the amount. Moving it again isn’t another payout."
       url: /earning/faucetpay-dutchycorp-payout-route.html
       action: Read my payout notes
       branch: field-traffic-2
@@ -47,27 +47,27 @@
     - title: My budget
       heading: "Where do I want people to go?"
       detail: "I can spend Blocks on an ad instead of another miner. I’ve promoted Mein PPC, Rotate4All and LeadsLeap. I pick one destination so I know where to look after the ad runs."
-      image: /assets/two-loops/miningblocks-ad-panel.webp
-      alt: "The MiningBlocks ad panel for a Mein PPC campaign"
-      caption: "The game sells the ad. The page I send people to is somewhere else."
+      image: /assets/loop-diagrams/budget.svg
+      alt: "An ad budget in Blocks points to a single chosen destination, such as Mein PPC, Rotate4All or LeadsLeap."
+      caption: "One campaign, one destination. That way I know where to check."
       url: /earning/one-game-two-crypto-loops.html#the-miningblocks-ad-test
       action: Read about the ad I ran
       next: "What did I buy?"
     - title: The ad
       heading: "The counter went up. Now what?"
       detail: "MiningBlocks tells me how many views it delivered. It doesn’t tell me someone joined from my link. For that I have to leave this screen and check the page the ad pointed to."
-      image: /assets/two-loops/miningblocks-ad-panel.webp
-      alt: "Available and delivered views on the MiningBlocks campaign screen"
-      caption: "The view counter answers one question: did the ad run?"
+      image: /assets/loop-diagrams/delivery.svg
+      alt: "The MiningBlocks ad counter shows views delivered. A signup needs a different record at the destination."
+      caption: "An ad view tells me the ad ran. It can’t tell me someone joined."
       url: /guide-measure-traffic-test.html
       action: See what I record during a test
       next: "Check the other end"
     - title: The visit
       heading: "What happened after the click?"
       detail: "On LeadsLeap I can send people to a page or an email signup. A visit and a new subscriber are two different results. If all I have is the view count from the ad, that’s all I report."
-      image: /assets/two-loops/leadsleap-graphic.webp
-      alt: "Diagram separating ad impressions, destination visits and email signups"
-      caption: "Ad views, visitors and subscribers each have their own count."
+      image: /assets/loop-diagrams/visit.svg
+      alt: "Three separate stops: an ad is shown, somebody opens the destination, and somebody signs up. None guarantees the next."
+      caption: "Count what you can see. An impression, a visit and a signup aren’t interchangeable."
       url: /earning/leadsleap-ppc-traffic.html
       action: Read the LeadsLeap and PPC notes
       branch: field-writing-1
@@ -83,26 +83,26 @@
     - title: The test
       heading: "Which screen tells the story?"
       detail: "For my MiningBlocks test, the ad panel tells me the ad ran. For a withdrawal I need the receiving record instead. I keep the screen that actually answers my question."
-      image: /assets/two-loops/miningblocks-ad-panel.webp
-      alt: "The ad panel used in the Two Loops test"
-      caption: "This is evidence of ad delivery, not ad income."
+      image: /assets/loop-diagrams/test.svg
+      alt: "Two notes pair each question with its evidence: did the ad run with the ad panel, and did it pay with the wallet record."
+      caption: "The ad panel tells me about delivery. For a payout, I check the wallet."
       url: /earning/one-game-two-crypto-loops.html#where-the-information-comes-from
       action: See the sources for this story
       next: "Make the video"
     - title: The video
       heading: "Show the route on screen."
       detail: "In One Game, Two Loops I show where I spend Blocks and where I send a crypto withdrawal. Seeing the screens change makes it easier to tell the two routes apart."
-      image: /assets/two-loops/youtube-cover.webp
-      alt: "Cover of my One Game, Two Loops video"
-      caption: "One video follows two routes: the payout and the ad."
+      image: /assets/loop-diagrams/video.svg
+      alt: "A video timeline has two tracks. One follows a payout to FaucetPay. The other follows ad credits to a campaign."
+      caption: "One video, two routes. Follow the money or follow the ad."
       url: /earning/one-game-two-crypto-loops.html
       action: See the video and its walkthrough
       next: "Give the details a home"
     - title: The article
       heading: "Leave readers the part they need."
       detail: "I split the video into three reads: the miner, the payout and the ad. Someone looking for FaucetPay can go straight there instead of hunting through the recording."
-      image: /assets/two-loops/platform-routes-poster.jpg
-      alt: "The two routes laid out as a poster for the written guide"
-      caption: "The same test, easier to come back to."
+      image: /assets/loop-diagrams/article.svg
+      alt: "A single video becomes three written guides: the miner, the payout and the ad."
+      caption: "Looking for a withdrawal? Open the payout guide without scrubbing through the video."
       url: /growth-blog.html?v=visual-guide
       action: Explore how I connect my work

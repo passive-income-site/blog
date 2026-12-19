@@ -342,3 +342,9 @@
 .home-start-grid strong{font-family:var(--press-display,Georgia,serif);font-size:clamp(1.18rem,2.1vw,1.58rem);line-height:1.18}
 .home-start-grid small{line-height:1.45;color:var(--sub,#564f45)}
 @media(max-width:660px){.home-start-grid{grid-template-columns:1fr}}
+
+/* Show the story of the Growth route rather than placeholder cards. */
+.flow-growth figure.flow-growth-print{display:block;isolation:auto;max-width:590px;min-height:0;margin:0}
+.flow-growth-print a{display:block;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.flow-growth-print img{width:100%;height:auto}
+.flow-growth figure.flow-growth-print figcaption{padding-top:.6rem;text-align:start}
