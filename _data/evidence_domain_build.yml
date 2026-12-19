@@ -4,6 +4,9 @@ hero:
   image: /assets/growth-prints/domain-stack.svg
   alt: "The address allpassive.online, Hostinger DNS, and GitHub Pages hosting shown as three separate jobs."
   note: "I bought the name at Hostinger. GitHub Pages does the hosting."
+  video_url: https://youtu.be/dvf2df40z-Q?t=71
+  video_image: /assets/evidence/screening-still.webp
+  video_heading: "Watch the YouTube example"
 intro: >-
   I wanted somewhere to put the details that move too fast in a video. So I made
   a site on GitHub Pages, then paid about $1 for the first year of my own domain.
