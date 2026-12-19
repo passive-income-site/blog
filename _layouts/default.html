@@ -23,17 +23,17 @@
 {% assign archive = false %}
 {% if page.path == 'rollercoin/index.md' or page.path == 'earning/index.md' or page.path == 'posts/index.md' or page.path == 'library.md' %}{% assign archive = true %}{% endif %}
 {% capture mast_poster %}{% include ascii-cover.html entry=page video_id=video_key variant='hero' %}{% endcapture %}
-{% if mast_poster contains 'src="' %}{% assign share_src = mast_poster | split: 'src="' | last | split: '"' | first %}<meta property="og:image" content="{{ site.url | append: share_src | escape }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ site.url | append: share_src | escape }}">{% endif %}
+{% if mast_poster contains 'src="' %}{% if page.social_image %}{% assign share_src = page.social_image | relative_url %}{% else %}{% assign share_src = mast_poster | split: 'src="' | last | split: '"' | first %}{% endif %}<meta property="og:image" content="{{ site.url | append: share_src | escape }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ site.url | append: share_src | escape }}">{% endif %}
 <link rel="stylesheet" href="{{ '/allpassive-hub.css' | relative_url }}?v=ink">
 <script defer src="{{ '/youtube-cards.js' | relative_url }}"></script>
-<link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=start-here">
+<link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=beginner">
 <link rel="stylesheet" href="{{ '/ascii-article.css' | relative_url }}?v=roadmaps">
 <script defer src="{{ '/poster-article.js' | relative_url }}"></script>
 </head>
 <body class="ascii-journal"><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap mast-inner">
 <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-icon" aria-hidden="true">↻</span>AllPassive</a>
-<nav class="nav" aria-label="Main navigation"><a href="{{ '/passive-loops.html' | relative_url }}">Loops</a><a href="{{ '/earning-guides.html' | relative_url }}">Earning guides</a><a href="{{ '/platforms.html' | relative_url }}">Platforms</a><a class="journal-nav" href="{{ '/growth-blog.html' | relative_url }}?v=visual-guide">Growth</a><a href="{{ '/posts/' | relative_url }}">Updates</a></nav>
+<nav class="nav" aria-label="Main navigation"><a href="{{ '/passive-loops.html' | relative_url }}">Loops</a><a href="{{ '/earning-guides.html' | relative_url }}">Earning guides</a><a href="{{ '/platforms.html' | relative_url }}?v=beginner">Platforms</a><a class="journal-nav" href="{{ '/growth-blog.html' | relative_url }}?v=visual-guide">Growth</a><a href="{{ '/posts/' | relative_url }}">Updates</a></nav>
 </div></header>
 <main id="main" class="wrap{% if page.path == introduction %} start-here-article{% endif %}">
 {% if archive %}
@@ -68,7 +68,7 @@
 </div>
 {% capture other_articles %}{% for entry in site.pages %}{% assign folder = entry.path | split: '/' | first %}{% assign kind = entry.path | split: '/' | last %}{% if entry.title and kind != 'index.md' and kind != 'README.md' %}{% unless archive_paths contains entry.path or entry.path == two_loops_primary or entry.youtube_id %}{% if folder == 'rollercoin' or folder == 'earning' %}{% unless page.path == 'rollercoin/index.md' and folder != 'rollercoin' %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>{% if entry.description %}<small>{{ entry.description | escape }}</small>{% endif %}</li>{% endunless %}{% endif %}{% endunless %}{% endif %}{% endfor %}{% endcapture %}
 {% assign extra = other_articles | strip %}{% if extra != '' %}<h2 style="margin-top:2rem">More articles</h2><ul class="rows">{{ extra }}</ul>{% endif %}</section>
-<section class="section archive-more"><div class="section-head"><h2>Go deeper</h2></div><div class="grid"><article class="card"><h3>Platforms</h3><p>Find RollerCoin, MiningBlocks, FaucetPay, and Publish0x notes in one place.</p><a href="{{ '/platforms.html' | relative_url }}">Compare the platforms →</a></article><article class="card"><h3>Loops and guides</h3><p>See how I document a test, a video, or a payout.</p><a href="{{ '/passive-loops.html' | relative_url }}">See the loops →</a><br><a href="{{ '/earning-guides.html' | relative_url }}">Read the earning guides →</a></article><article class="card"><h3>Growth</h3><p>How I connect my videos, articles and links.</p><a href="{{ '/growth-blog.html' | relative_url }}?v=visual-guide">Follow the publishing route →</a></article></div></section>
+<section class="section archive-more"><div class="section-head"><h2>Go deeper</h2></div><div class="grid"><article class="card"><h3>Platforms</h3><p>Find RollerCoin, MiningBlocks, FaucetPay, and Publish0x notes in one place.</p><a href="{{ '/platforms.html' | relative_url }}?v=beginner">Compare the platforms →</a></article><article class="card"><h3>Loops and guides</h3><p>See how I document a test, a video, or a payout.</p><a href="{{ '/passive-loops.html' | relative_url }}">See the loops →</a><br><a href="{{ '/earning-guides.html' | relative_url }}">Read the earning guides →</a></article><article class="card"><h3>Growth</h3><p>How I connect my videos, articles and links.</p><a href="{{ '/growth-blog.html' | relative_url }}?v=visual-guide">Follow the publishing route →</a></article></div></section>
 {% else %}
 {% assign article_note = site.data.ascii_article_notes[page.url] %}
 {% assign article_platforms = page.platforms | default: article_note.platforms %}
@@ -112,7 +112,7 @@
 <li><a href="{{ '/earning/one-game-two-crypto-loops.html' | relative_url }}">One Game, Two Loops</a><small>Follow the payout and the visitor separately.</small></li>
 <li><a href="{{ '/guide-check-a-withdrawal.html' | relative_url }}">How I check a withdrawal</a><small>What was shown, requested and received.</small></li>
 <li><a href="{{ '/guide-measure-traffic-test.html' | relative_url }}">What a small ad test really costs</a><small>Compare the time and credits spent with what came back.</small></li>
-</ul><p><a href="{{ '/platforms.html' | relative_url }}">Browse the platform directory →</a></p>
+</ul><p><a href="{{ '/platforms.html' | relative_url }}?v=beginner">Browse the platform directory →</a></p>
 {% elsif page.series == 'two-loops' %}
 {% assign series_entries = site.pages | where: 'series', 'two-loops' %}
 {% for entry in series_entries %}{% unless page.path == entry.path %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>{% endunless %}{% endfor %}
