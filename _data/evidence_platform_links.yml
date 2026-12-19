@@ -1,0 +1,68 @@
+# Contextual entry points, keyed by article's evidence value and section id.
+# Existing contextual inline links are kept. Never attach a platform to an unrelated example.
+burn_market:
+  plate-asking-price:
+    rollercoin: Open the RollerCoin marketplace
+crypto_traffic:
+  inspect-sell-material:
+    miningblocks: Open MiningBlocks
+    faucetpay: Open FaucetPay to check a withdrawal
+  inspect-credit-ad:
+    leadsleap: Open LeadsLeap for the ad report
+domain_build:
+  connect-the-address:
+    hostinger: Check domain prices at Hostinger
+  connect-video-and-guide:
+    miningblocks: Open MiningBlocks, the game in the example
+freon_season:
+  choose-what-to-burn:
+    rollercoin: Open RollerCoin
+league_reset:
+  plate-league-table:
+    rollercoin: Open RollerCoin to check your league
+miner_tasks:
+  task-before-box:
+    miningblocks: Open MiningBlocks
+passive_journal:
+  plate-bonus:
+    rollercoin: Open RollerCoin
+  plate-market-list:
+    miningblocks: Open MiningBlocks
+  plate-two-posts:
+    publish0x: Read my post on Publish0x
+payout_route:
+  find-the-sender:
+    faucetpay: Open FaucetPay
+    mein-ppc: Open Mein.PPC, the sender in this example
+  choose-to-spend:
+    dutchycorp: Open DutchyCorp for the campaign step
+roller_pvp:
+  read-the-demo:
+    rollercoin: Open RollerCoin
+roller_setup:
+  compare-the-coins:
+    rollercoin: Open RollerCoin to check your mining settings
+start_here:
+  pick-writing:
+    publish0x: Read my post on Publish0x
+  pick-game:
+    miningblocks: Open MiningBlocks to try a task
+  pick-wallet:
+    faucetpay: Open FaucetPay to check the wallet
+traffic_test:
+  check-delivery:
+    miningblocks: Open MiningBlocks
+  read-one-row:
+    leadsleap: Open LeadsLeap
+two_loops:
+  box-or-market:
+    miningblocks: Open MiningBlocks
+  where-to-check:
+    faucetpay: Open FaucetPay
+    dutchycorp: Open DutchyCorp if you want to fund a campaign
+  destination-results:
+    leadsleap: Open LeadsLeap
+    mein-ppc: Open Mein.PPC, another destination I tested
+writing_cut:
+  turn-frame-into-guide:
+    faucetpay: Open FaucetPay to check a receipt
