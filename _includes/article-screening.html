@@ -1,0 +1,17 @@
+<section class="ap-screening ap-article-screening" id="article-video" aria-labelledby="article-screening-title" data-screening="{{ article_screening_id | escape }}" data-screening-title="YouTube: {{ page.title | escape }}">
+  <div class="ap-screening-head"><span><i class="ap-screening-lamp" aria-hidden="true"></i> From AllPassive on YouTube</span><span>Watch here</span></div>
+  <div class="ap-screening-body">
+    <div class="ap-screening-media" data-screening-media>
+      <a class="ap-screening-facade" href="{{ article_screening_url | escape }}" data-screening-start="{{ article_screening_start }}" aria-label="{{ article_screening_heading | escape }}">
+        {% if evidence.hero.video_image %}<img src="{{ evidence.hero.video_image | relative_url | escape }}" alt="" loading="lazy" decoding="async">{% elsif evidence.hero.image %}<img src="{{ evidence.hero.image | relative_url | escape }}" alt="" loading="lazy" decoding="async">{% else %}{% include ascii-cover.html entry=page video_id=article_screening_id %}{% endif %}
+        <span class="ap-screening-vignette" aria-hidden="true"></span><span class="ap-screening-play"><span aria-hidden="true">▶</span> Play video</span>
+      </a>
+    </div>
+    <div class="ap-screening-copy">
+      <h2 id="article-screening-title">{{ article_screening_heading | escape }}</h2>
+      {% capture chapters %}{% for plate in evidence.sections %}{% if plate.source_url contains article_screening_prefix and plate.source_url contains '?t=' %}{% assign chapter_second = plate.source_url | split: '?t=' | last | plus: 0 %}{% if chapter_second > 0 %}{% assign chapter_min = chapter_second | divided_by: 60 %}{% assign chapter_sec = chapter_second | modulo: 60 | prepend: '0' | slice: -2, 2 %}<a href="{{ plate.source_url | escape }}" data-screening-start="{{ chapter_second }}"><time>{{ chapter_min }}:{{ chapter_sec }}</time><span>{{ plate.nav | default: plate.title | escape }}</span><span aria-hidden="true">↗</span></a>{% endif %}{% endif %}{% endfor %}{% endcapture %}
+      {% if chapters contains '<a ' %}<nav class="ap-screening-chapters" aria-label="Jump to a moment in the video">{{ chapters }}</nav>{% endif %}
+      <a class="ap-screening-out" href="{{ article_screening_url | escape }}">Open on YouTube ↗</a>
+    </div>
+  </div>
+</section>

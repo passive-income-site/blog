@@ -1,0 +1,19 @@
+{% assign ap_shown = 0 %}
+{% assign ap_sponsored_shown = false %}
+{% capture ap_links %}{% for ap_key in include.platforms %}
+{% assign ap_target = site.data.platform_actions[ap_key] %}
+{% if ap_target.url %}
+{% unless ap_target.sponsored == false %}{% assign ap_sponsored_shown = true %}{% endunless %}
+{% assign ap_mark = site.data.platform_marks[ap_key] %}
+<a class="ap-join" href="{{ ap_target.url | escape }}"{% unless ap_target.sponsored == false %} rel="sponsored nofollow"{% if include.position == 'start' or include.disclosed %} aria-describedby="article-platform-disclosure"{% endif %}{% endunless %}>{% if ap_mark.image %}<span class="ap-join-mark"><img src="{{ ap_mark.image | relative_url }}" width="24" height="24" alt=""></span>{% endif %}<span>{{ ap_target.label | escape }}</span><span class="ap-join-arrow" aria-hidden="true">↗</span></a>
+{% assign ap_shown = ap_shown | plus: 1 %}
+{% if include.position == 'start' %}{% break %}{% endif %}
+{% endif %}
+{% endfor %}{% endcapture %}
+{% if ap_shown > 0 %}
+  {% if include.position == 'start' %}
+    <div class="ap-entry">{% if ap_sponsored_shown %}<p id="article-platform-disclosure" class="ap-disclosure">I may earn a reward if you use a platform link here.</p>{% endif %}{{ ap_links }}</div>
+  {% else %}
+    <section class="ap-panel" aria-labelledby="ap-next-title"><p class="ap-kicker">Try it yourself</p><h2 id="ap-next-title">{{ page.action_heading | default: "Open the platforms in this story" | escape }}</h2><div class="ap-grid">{{ ap_links }}</div></section>
+  {% endif %}
+{% endif %}
