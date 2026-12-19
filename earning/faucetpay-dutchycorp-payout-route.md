@@ -5,6 +5,7 @@ description: "How I check a MiningBlocks withdrawal to FaucetPay before deciding
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops
+archive: false
 cover_image: "/assets/two-loops/faucetpay-dutchycorp-cover.webp"
 platforms: [faucetpay, dutchycorp, miningblocks]
 loops: [payment-loop]

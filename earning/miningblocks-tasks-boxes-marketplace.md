@@ -5,6 +5,7 @@ description: "How I earn materials, decide what to keep or list, and use Blocks 
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops
+archive: false
 cover_image: "/assets/two-loops/miningblocks-cover.webp"
 platforms: [miningblocks, mein-ppc]
 loops: [platform-loop]

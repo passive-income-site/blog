@@ -5,6 +5,7 @@ description: "How I use LeadsLeap Credit Ads, Mein PPC and Rotate4All and keep a
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops
+archive: false
 cover_image: "/assets/two-loops/leadsleap-cover.webp"
 platforms: [leadsleap, mein-ppc, miningblocks]
 loops: [payment-loop]
