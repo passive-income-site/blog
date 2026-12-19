@@ -201,3 +201,79 @@
 @media (prefers-reduced-motion:reduce) {
   .ascii-site *, .ascii-site *::before, .ascii-site *::after {scroll-behavior:auto !important}
 }
+
+/* The field journal. The archive and long-form pages can share the paper
+   edition without requiring an image of the text or a JavaScript layout. */
+.press-home {
+  color-scheme:light;
+  --az-bg:#f3edde;--az-panel:#ece2cd;--az-ink:#171912;--az-dim:#514c41;
+  --az-rule:#ad9f84;--az-accent:#a93420;--az-accent-hot:#78210f;
+  --az-display:Georgia,"Times New Roman",serif;--press-body:Manrope,system-ui,sans-serif;
+  --paper:var(--az-bg);--cream:var(--az-panel);--panel:var(--az-panel);--ink:var(--az-ink);
+  --sub:var(--az-dim);--line:var(--az-rule);--pine:var(--az-accent);--rust:var(--az-accent-hot);
+  font-family:var(--press-body);--width:1260px;
+}
+.press-home .mast {background:var(--paper);border-top:5px solid var(--ink);border-bottom:1px solid var(--ink)}
+.press-home .mast .mast-inner {padding-block:.45rem;align-items:center}
+.press-home .mast .ascii-mast-logo {font: bold clamp(1.85rem,3.2vw,2.8rem)/1 var(--az-display);letter-spacing:-.09em;color:var(--ink)}
+.press-dot {color:var(--pine)}
+.press-home .mast .nav a {font:650 .82rem/1.35 var(--press-body);color:var(--ink)}
+.press-home .mast .nav a:hover {color:var(--pine)}
+.press-home .ascii-lead {padding:0;align-items:stretch;gap:0;margin:clamp(1rem,2.3vw,2rem) 0 0;grid-template-columns:minmax(0,.94fr) minmax(0,1.1fr);border:1px solid var(--ink);background:#e9dec7}
+.press-home .ascii-lead-copy {padding:clamp(1.1rem,3.1vw,3rem);align-self:center}
+.press-home .ascii-lead-copy .ascii-kicker {display:flex;align-items:center;gap:.6rem;color:#762b1a;font-size:.68rem}
+.press-dash {display:inline-block;width:2.4rem;height:.34rem;background:#c65036}
+.press-home .ascii-lead h1 {font: bold clamp(3.15rem,6.7vw,6.5rem)/.9 var(--az-display);letter-spacing:-.075em;color:var(--ink);margin:.3em 0 .25em;text-transform:none;text-wrap:initial}
+.press-home .ascii-lead h1 em {font-weight:normal;color:#813322}
+.press-home .ascii-lead-copy>p:not(.ascii-kicker) {font:500 clamp(.94rem,1.1vw,1.07rem)/1.53 var(--press-body);color:#3e3a32;max-width:42ch;margin:0 0 1.05rem}
+.press-home .ascii-cta {border:0;background:var(--ink);color:#fbf3df;box-shadow:none;border-radius:0;padding:.75rem .95rem;font:700 .85rem/1.2 var(--press-body)}
+.press-home .ascii-cta:hover {color:white;background:#85301f}
+.press-home .ascii-lead-poster {display:flex;flex-flow:column;justify-content:center;background:#142328;border-inline-start:clamp(5px,.65vw,10px) solid #c9543b;overflow:hidden}
+.press-home .press-proof {display:block;width:100%;height:auto;flex:1;min-height:0}
+.press-home .ascii-lead-poster figcaption {align-items:center;margin:0;padding:.6rem .9rem;background:#142328;color:#f5edd9;border-top:1px solid #566662;font:550 .72rem/1.4 var(--az-mono)}
+.press-home .ascii-lead-poster figcaption :is(span,a) {color:#e7f0d2}
+.press-home .ascii-lead-poster figcaption a {text-underline-offset:.2em}
+.press-home :is(.ascii-section-head h2,.ascii-shorts h2,.section-head h2,.split h2) {line-height:1.04;font-weight:700;letter-spacing:-.064em}
+.press-home .ascii-card-grid {gap:clamp(1rem,2vw,1.8rem)}
+.press-home .ascii-card {background:none;border:0;border-bottom:1px solid var(--ink)}
+.press-home .ascii-card-art {border:1px solid var(--ink);background:#e5d8c4}
+.press-home .ascii-card-label {display:flex;border:0;padding:.75rem 0 .1rem;color:var(--sub);font-size:.65rem}
+.press-home .ascii-card-label span:first-child {display:none}
+.press-home .ascii-card-label span:last-child {margin-left:auto;font-size:1rem}
+.press-home .ascii-card-copy {padding:.15rem 0 .85rem}
+.press-home .ascii-card-copy .ascii-kicker {display:none}
+.press-home .ascii-card-copy h3 {font:700 clamp(1.35rem,2.25vw,2rem)/1.04 var(--az-display);letter-spacing:-.045em;margin:0;color:var(--ink)}
+.press-home .ascii-small-link,.press-home .story-link {color:var(--pine);text-underline-offset:.25em}
+.press-home .section,.press-home .rail {border-color:var(--line)}
+.press-home :is(.section,.split,.loop-home,.home-platforms,.home-growth) {color:var(--ink)}
+.press-home :is(.loop-home,.platform-shelf) .section-head {align-items:end}
+.press-home .loop-home .recent-tile,.press-home .platform-shelf .platform-card {border-radius:0;box-shadow:none;border-color:var(--line);background:transparent}
+.press-home .loop-home .recent-tile {border:0;border-bottom:1px solid var(--line)}
+.press-home .loop-home .recent-copy {padding:.65rem 0 .9rem}
+.press-home .loop-home .recent-copy p:not(.small-label),.press-home .home-growth .growth-home-feature p {color:var(--sub)}
+.press-home .loop-home-grid .loop-article-card> a>img {width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;filter:none}
+.press-home .home-growth .growth-home-feature img {filter:none}
+.press-home :is(.home-platforms .platform-field-heading,.home-growth) {background:var(--az-panel)}
+.press-home .home-platforms .platform-field-heading {align-items:center}
+.press-home .home-platforms .platform-blurb {margin-top:.55rem}
+.press-home .home-platforms .platform-field h3 {font-family:var(--az-display);letter-spacing:-.045em}
+.press-home .split {align-items:start}
+.press-home .ascii-shorts {border-top:3px solid var(--ink)}
+.press-home .foot {background:#20241e;color:#f0e8d6}
+.press-home .foot :is(p,a) {color:#f0e8d6}
+@media(max-width:760px){
+  .press-home .ascii-lead {grid-template-columns:1fr;grid-template-areas:"copy" "art"}
+  .press-home .ascii-lead-copy {padding:clamp(1.15rem,5.5vw,2.2rem)}
+  .press-home .ascii-lead h1 {font-size:clamp(2.9rem,12vw,5rem);margin:.15em 0}
+  .press-home .ascii-lead h1 br {display:none}
+  .press-home .ascii-lead h1 br::after {content:' '}
+  .press-home .ascii-lead-poster {border-inline:0;border-top:5px solid #c9543b}
+  .press-home .press-proof {flex:none;max-height:390px}
+  .press-home .ascii-lead-poster figcaption {gap:.45rem;font-size:.65rem}
+}
+@media(max-width:470px){
+  .press-home .mast .mast-inner {align-items:center;gap:.25rem}
+  .press-home .mast .nav {gap:.05rem .7rem}
+  .press-home .mast .nav a {font-size:.72rem;min-height:28px}
+  .press-home .ascii-short-copy h2 {font-size:2.1rem}
+}

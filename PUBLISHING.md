@@ -48,10 +48,12 @@ sitemap: true
 
 Available keys: `platform-loop` (game decisions), `content-loop` (publishing), and `payment-loop` (traffic and payments). Keep each optional `loop_notes` entry to one source-backed takeaway. The card shows that note instead of the article description. The diagrams and featured case studies are edited by hand; new tags and takeaways update the reference lists, not the editorial advice. Set `sitemap: true` for a new standalone non-video Markdown page when it should also be in the public sitemap.
 
-## ASCII edition: publish a new article
+## Poster edition: publish a new article
 
-Keep the article in Markdown with `layout: default`, a unique `permalink`, title, description, date and `sitemap: true`. For the homepage's latest list, use the `earning/` or `rollercoin/` folder; keep evergreen Start Here separate. Specify `youtube_id` only for the actual companion video. For an article without a video, use a local `cover_image` poster if you have one. Add `platforms` tags using the platform keys in `_data/platform_marks.yml`. Link related articles from the section where they answer the next question; keep documented takeaways and real screenshots in the article. The homepage and archives reuse the cover component, titles and dates automatically.
+Keep the article as Markdown with `layout: default`, a title, description, date, unique `permalink` and `sitemap: true`. Use `youtube_id` only for the actual companion video. Use `platforms` tags for the platforms covered and link to the most useful related guide at the point where it helps.
 
-Video art is converted from your real YouTube thumbnail. It first loads a local lightweight cover, then refreshes and converts the live thumbnail once it comes near the screen. It does not display a raw thumbnail if the refresh fails. To update the offline fallbacks before publishing (requires Python 3 and ImageMagick), run `python scripts/refresh-ascii-covers.py` from the repo. You can also give the command one or more 11-character video IDs. No key needed. Keep the previous fallback if the source is unavailable.
+Give the article its own `cover_image` when available: a 16:9 WebP with a short, readable headline, a paper-colored type panel, and a real shot or diagram from the piece. If adding a designed cover for a cataloged story, follow the matching rules in `_includes/ascii-cover.html`. These are editorial covers for the site, independent of the video's cover on YouTube. Leave original screenshots sharp in the body.
 
-To connect a new article in the interactive map, edit the named route in `_data/ascii_routes.yml`. Add only a route you explain in a published guide; platform tags alone don't assert that funds or visitors can move between two sites.
+For referral links, keep the destination URL and `rel="sponsored nofollow"`. Use ordinary platform names in the sentence, and one plain disclosure near the top before the first offer.
+
+Use `_data/ascii_routes.yml` to add a published article to a verified route in the loops map. Platform tags alone do not establish connections between platforms.

@@ -1,4 +1,8 @@
 - id: payout
+  short: Payout
+  headline: Where did the money go?
+  image: /assets/two-loops/faucetpay-dutchycorp-graphic.webp
+  caption: The route from a withdrawal to its next use
   index: "01"
   title: Follow a payout
   prompt: Where did the crypto actually arrive?
@@ -8,13 +12,23 @@
     - title: MiningBlocks
       label: Game balance
       url: /platform-miningblocks.html
+      detail: I check the asset and the withdrawal minimum before I move anything. A game balance is my starting point, not a receipt.
+      action: Open the MiningBlocks notes
     - title: FaucetPay
       label: Check the receipt
       url: /platform-faucetpay.html
+      detail: Here I match the coin, amount and date. This is the point where I can say the withdrawal arrived.
+      action: Open the FaucetPay notes
     - title: DutchyCorp
       label: Optional next use
       url: /earning/one-game-two-crypto-loops.html#where-dutchycorp-and-the-ads-fit
+      detail: Sometimes I use part of that balance for a DutchyCorp campaign. Moving it again isn’t a second payout.
+      action: See where DutchyCorp fits
 - id: traffic
+  short: Traffic
+  headline: What did the ad buy?
+  image: /assets/two-loops/miningblocks-ad-panel.webp
+  caption: The MiningBlocks ad panel I use to place a campaign
   index: "02"
   title: Run a traffic test
   prompt: A delivered ad is not a visit or a signup.
@@ -24,13 +38,23 @@
     - title: MiningBlocks credits
       label: In-game budget
       url: /earning/one-game-two-crypto-loops.html#the-miningblocks-ad-test
+      detail: I set aside Blocks for one destination. This is the budget for the test, not money the ad has earned.
+      action: See the in-game ad test
     - title: Ad campaign
       label: Record views and cost
       url: /guide-measure-traffic-test.html
+      detail: I save the cost and the number of views delivered. That gives me something to compare with the destination later.
+      action: Open the traffic checklist
     - title: LeadsLeap
       label: Check the destination
       url: /platform-leadsleap.html
+      detail: At the other end I check for visits and signups separately. A delivered ad alone doesn’t tell me either number.
+      action: Read my LeadsLeap notes
 - id: writing
+  short: Publishing
+  headline: What can I make from one test?
+  image: /platform-art-publish0x.webp
+  caption: Publish0x, where I write up my tests
   index: "03"
   title: Turn a test into a post
   prompt: The same test can become a video and an article.
@@ -40,9 +64,15 @@
     - title: The experiment
       label: Keep the useful evidence
       url: /earning/what-is-passive-income.html#what-ive-earned
+      detail: I keep the screen that answers the question I started with. A listing, for example, is not a completed sale.
+      action: See what I count as earnings
     - title: The video
       label: Show what happened
       url: /rollercoin/passive-income-experiments.html
+      detail: The video shows what I actually did, in order, so you can follow the decision rather than just see the result.
+      action: See the video experiment
     - title: Publish0x
       label: Write up the details
       url: /platform-publish0x.html
+      detail: I turn the same test into a post. The figures and screenshots can stay on the page for anyone who wants a closer look.
+      action: Read the Publish0x notes

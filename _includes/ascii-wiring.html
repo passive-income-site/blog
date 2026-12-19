@@ -1,54 +1,23 @@
-<link rel="stylesheet" href="{{ '/ascii-wiring.css' | relative_url }}?v=1">
-<script defer src="{{ '/ascii-wiring.js' | relative_url }}?v=1"></script>
-<section class="patch-board" id="loop-map" data-patch-board aria-labelledby="loop-map-heading">
-  <div class="patch-board__header">
-    <div>
-      <p class="patch-board__kicker"><span aria-hidden="true">[+]</span> ALLPASSIVE / FIELD MAP</p>
-      <h2 id="loop-map-heading">How the loops connect</h2>
-      <p>Pick a route to follow it. Each stop opens a platform note, guide, or real example.</p>
-    </div>
-    <a class="patch-board__directory" href="{{ '/platforms.html' | relative_url }}">Platform directory <span aria-hidden="true">↗</span></a>
-  </div>
-  <div class="patch-board__tools">
-    <div class="patch-board__controls" role="group" aria-label="Highlight a route" hidden>
-      <button type="button" data-patch-select="all" aria-pressed="true">All routes</button>
-      {% for route in site.data.ascii_routes %}
-      <button type="button" data-patch-select="{{ route.id | escape }}" aria-pressed="false">{{ route.title | escape }}</button>
-      {% endfor %}
-    </div>
-    <p class="patch-board__status" data-patch-status role="status"></p>
-  </div>
-  <div class="patch-board__diagram">
-    {% for route in site.data.ascii_routes %}
-    <section class="patch-route patch-route--{{ route.id | escape }}" data-patch-route="{{ route.id | escape }}" aria-labelledby="patch-route-{{ route.id | escape }}">
-      <header class="patch-route__head">
-        <span aria-hidden="true">{{ route.index | escape }}</span>
-        <div>
-          <h3 id="patch-route-{{ route.id | escape }}">{{ route.title | escape }}</h3>
-          <p>{{ route.prompt | escape }}</p>
-        </div>
-      </header>
-      <ol class="patch-route__steps">
-        {% for step in route.steps %}
-        <li>
-          <a href="{{ step.url | relative_url }}">
-            <span>{{ step.label | escape }}</span>
-            <strong>{{ step.title | escape }}</strong>
-            <i aria-hidden="true">↗</i>
-          </a>
-          {% unless forloop.last %}
-          <svg class="patch-route__cable" viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-            <path d="M0 20H7C17 20 17 8 27 8H34C45 8 45 20 55 20H60"/>
-            <path class="patch-route__signal" d="M0 20H7C17 20 17 8 27 8H34C45 8 45 20 55 20H60"/>
-            <circle cx="30" cy="8" r="2"/>
-          </svg>
-          {% endunless %}
-        </li>
-        {% endfor %}
-      </ol>
-      <a class="patch-route__reference" href="{{ route.reference_url | relative_url }}">{{ route.reference_title | escape }} <span aria-hidden="true">→</span></a>
-    </section>
-    {% endfor %}
-  </div>
-  <p class="patch-board__footer"><span aria-hidden="true">└─</span> Separate checks: money received, traffic delivered, work published. <span aria-hidden="true">─┘</span></p>
+<link rel="stylesheet" href="{{ '/ascii-wiring.css' | relative_url }}?v=poster2">
+<script defer src="{{ '/ascii-wiring.js' | relative_url }}?v=poster2"></script>
+<section class="fieldposter" id="loop-map" data-patch-board aria-labelledby="loop-map-heading">
+  <header class="fieldposter-top">
+    <div><p class="field-cap">The field guide · Interactive map</p><h2 id="loop-map-heading">Follow the loops.</h2></div>
+    <a href="{{ '/platforms.html' | relative_url }}">Platform directory ↗</a>
+  </header>
+  <nav class="field-tabs" aria-label="Choose a route">
+    {% for r in site.data.ascii_routes %}<a data-patch-select="{{ r.id }}" href="#patch-route-{{ r.id }}"><small>{{ r.index }}</small> {{ r.short }}</a>{% endfor %}
+  </nav>
+  {% for r in site.data.ascii_routes %}
+  <section class="field-sheet" id="patch-route-{{ r.id }}" data-patch-route="{{ r.id }}" aria-labelledby="field-title-{{ r.id }}">
+    <div class="field-copy"><p class="field-cap">Route {{ r.index }} / {{ r.short }}</p>
+    <h3 id="field-title-{{ r.id }}">{{ r.headline }}</h3>
+    <ol class="field-stops" aria-label="Choose a stop">{% for step in r.steps %}<li><a href="#field-{{ r.id }}-{{ forloop.index }}" data-stop>{{ step.title }}</a></li>{% endfor %}</ol>
+    {% for step in r.steps %}<div class="field-detail" data-stop-detail id="field-{{ r.id }}-{{ forloop.index }}">
+      <p class="field-cap">Stop {{ forloop.index }} / {{ step.label }}</p><p>{{ step.detail }}</p>
+      <a href="{{ step.url | relative_url }}">{{ step.action }} →</a>
+    </div>{% endfor %}</div>
+    <figure class="field-art"><div class="field-print"><img src="{{ r.image | relative_url }}" alt="{{ r.caption }}" loading="lazy" decoding="async"></div>
+    <figcaption><span>{{ r.short }} / {{ r.index }}</span><a href="{{ r.reference_url | relative_url }}">{{ r.reference_title }} ↗</a></figcaption></figure>
+  </section>{% endfor %}
 </section>
