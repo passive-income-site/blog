@@ -23,6 +23,26 @@
 {% assign archive = false %}
 {% if page.path == 'rollercoin/index.md' or page.path == 'earning/index.md' or page.path == 'posts/index.md' or page.path == 'library.md' %}{% assign archive = true %}{% endif %}
 {% if page.evidence %}{% assign evidence_key = page.evidence | prepend: 'evidence_' %}{% assign evidence = site.data[evidence_key] %}{% endif %}
+{% assign article_screening_id = video_key %}
+{% assign article_screening_start = 0 %}
+{% assign article_screening_heading = evidence.hero.video_heading | default: 'Watch the walkthrough' %}
+{% assign article_screening_href = evidence.hero.video_url %}
+{% if article_screening_href contains 'https://youtu.be/' %}
+  {% assign article_screening_ref = article_screening_href | remove_first: 'https://youtu.be/' %}
+  {% assign article_screening_ref_id = article_screening_ref | split: '?' | first %}
+  {% if article_screening_ref_id.size == 11 %}
+    {% assign article_screening_id = article_screening_id | default: article_screening_ref_id %}
+    {% if article_screening_ref_id == article_screening_id and article_screening_ref contains '?t=' and video_key == nil %}
+      {% assign article_screening_start = article_screening_ref | split: '?t=' | last | plus: 0 | at_least: 0 %}
+      {% assign article_screening_heading = evidence.hero.video_heading | default: 'Watch this part' %}
+    {% endif %}
+  {% endif %}
+{% endif %}
+{% if article_screening_id %}
+  {% assign article_screening_prefix = 'https://youtu.be/' | append: article_screening_id %}
+  {% assign article_screening_url = article_screening_prefix %}
+  {% if article_screening_start > 0 %}{% assign article_screening_url = article_screening_url | append: '?t=' | append: article_screening_start %}{% endif %}
+{% endif %}
 {% capture mast_poster %}{% include ascii-cover.html entry=page video_id=video_key variant='hero' %}{% endcapture %}
 {% if mast_poster contains 'src="' %}{% if page.social_image %}{% assign share_src = page.social_image | relative_url %}{% else %}{% assign share_src = mast_poster | split: 'src="' | last | split: '"' | first %}{% endif %}<meta property="og:image" content="{{ site.url | append: share_src | escape }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ site.url | append: share_src | escape }}">{% endif %}
 <link rel="stylesheet" href="{{ '/allpassive-hub.css' | relative_url }}?v=ink">
@@ -30,7 +50,12 @@
 <link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=shared-cream">
 <link rel="stylesheet" href="{{ '/ascii-article.css' | relative_url }}?v=roadmaps">
 <script defer src="{{ '/poster-article.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/article-platform-actions.css' | relative_url }}?v=1">
 {% if evidence.sections and evidence.sections.size > 0 %}<link rel="stylesheet" href="{{ '/evidence-story.css' | relative_url }}?v=proof-edition"><script defer src="{{ '/evidence-story.js' | relative_url }}?v=proof-edition"></script>{% endif %}
+{% if article_screening_id and archive == false %}
+<link rel="stylesheet" href="{{ '/screening-room.css' | relative_url }}?v=article-cut">
+<script defer src="{{ '/screening-room.js' | relative_url }}?v=article-cut"></script>
+{% endif %}
 </head>
 <body class="ascii-journal"><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap mast-inner">
@@ -54,7 +79,7 @@
 {% if page.path == 'rollercoin/index.md' and path == 'free-crypto-traffic-loop.md' %}{% continue %}{% endif %}
 {% assign entry = site.pages | where: 'path', path | first %}
 {% if entry %}{% assign edition_number = edition_number | plus: 1 %}{% assign id = archive_ids[forloop.index0] %}{% assign label = archive_labels[forloop.index0] %}
-<article class="recent-tile"><a href="{{ entry.url | relative_url }}">{% include ascii-cover.html entry=entry video_id=id %}<div class="recent-copy"><p class="small-label"><span class="ascii-archive-number" aria-hidden="true">{% if edition_number < 10 %}0{% endif %}{{ edition_number }}</span>{{ label }}</p><h3{% unless entry.editorial_title %} data-youtube-title="{{ id }}"{% endunless %}>{{ entry.title | escape }}</h3><p>{{ entry.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a>
+<article class="recent-tile"><a href="{{ entry.url | relative_url }}">{% include ascii-cover.html entry=entry video_id=id %}<div class="recent-copy"><p class="small-label"><span class="ascii-archive-number" aria-hidden="true">{% if edition_number < 10 %}0{% endif %}{{ edition_number }}</span>{{ label }}</p><h3>{{ entry.title | escape }}</h3><p>{{ entry.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a>
 <a class="tile-video" href="https://youtu.be/{{ id }}">Watch the video ↗</a></article>
 {% endif %}{% endfor %}
 {% assign archive_candidates = site.pages | concat: site.posts | where_exp: 'entry', 'entry.youtube_id' %}
@@ -62,7 +87,7 @@
   {% unless entry.archive == false or archive_paths contains entry.path or entry.path == two_loops_primary %}
     {% if page.path != 'rollercoin/index.md' or entry.platforms contains 'rollercoin' or entry.path contains 'rollercoin/' %}
       {% assign edition_number = edition_number | plus: 1 %}
-      <article class="recent-tile"><a href="{{ entry.url | relative_url }}">{% include ascii-cover.html entry=entry video_id=entry.youtube_id %}<div class="recent-copy"><p class="small-label"><span class="ascii-archive-number" aria-hidden="true">{% if edition_number < 10 %}0{% endif %}{{ edition_number }}</span>Video notes</p><h3{% unless entry.editorial_title %} data-youtube-title="{{ entry.youtube_id }}"{% endunless %}>{{ entry.title | escape }}</h3>{% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}<span class="recent-read" aria-hidden="true">Read the article →</span></div></a>
+      <article class="recent-tile"><a href="{{ entry.url | relative_url }}">{% include ascii-cover.html entry=entry video_id=entry.youtube_id %}<div class="recent-copy"><p class="small-label"><span class="ascii-archive-number" aria-hidden="true">{% if edition_number < 10 %}0{% endif %}{{ edition_number }}</span>Video notes</p><h3>{{ entry.title | escape }}</h3>{% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}<span class="recent-read" aria-hidden="true">Read the article →</span></div></a>
       <a class="tile-video" href="https://youtu.be/{{ entry.youtube_id }}">Watch the video ↗</a></article>
     {% endif %}
   {% endunless %}
@@ -75,8 +100,18 @@
 {% assign article_note = site.data.ascii_article_notes[page.url] %}
 {% assign article_platforms = page.platforms | default: article_note.platforms %}
 {% if article_platforms == nil and page.path contains roller %}{% assign article_platforms = 'rollercoin' | split: '|' %}{% endif %}
+{% assign article_action_platforms = page.action_platforms | default: article_platforms %}
 {% assign at_a_glance = page.glance | default: article_note.glance %}
 {% include poster-article-copy.html source=content %}
+{% assign old_embed_marker = '<figure class="article-video-embed">' %}
+{% if article_screening_id and article_html contains old_embed_marker %}
+  {% assign old_embed_tail = article_html | split: old_embed_marker | last %}
+  {% assign old_embed_inner = old_embed_tail | split: '</figure>' | first %}
+  {% if old_embed_inner contains article_screening_id %}
+    {% assign old_embed = old_embed_marker | append: old_embed_inner | append: '</figure>' %}
+    {% assign article_html = article_html | remove_first: old_embed %}
+  {% endif %}
+{% endif %}
 {% if evidence.sections and evidence.sections.size > 0 %}
 {% include evidence-story.html story=evidence %}
 <details class="ev-notes" id="full-notes"><summary><span>Field notebook</span> Read the full notes and sources <i aria-hidden="true">＋</i></summary>
@@ -84,9 +119,11 @@
 <header class="edition-header{% if mast_poster contains 'src="' %} edition-has-poster{% endif %}">
 <div class="edition-meta"><a href="{{ '/posts/' | relative_url }}">← Article archive</a><span>{% if page.path == introduction %}Start here{% elsif page.path contains roller %}RollerCoin field notes{% elsif page.series == 'two-loops' %}The two loops{% else %}AllPassive field notes{% endif %}</span>{% if page.date %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %b %Y' }}</time>{% endif %}</div>
 
-<div class="edition-heading"><h1{% if video_key and page.editorial_title != true %} data-youtube-title="{{ video_key }}" data-youtube-page-title{% endif %}>{{ page.title | escape }}</h1>{% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}</div>
+<div class="edition-heading"><h1>{{ page.title | escape }}</h1>{% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}</div>
+{% if article_action_platforms and article_action_platforms.size > 0 %}<div class="edition-platform-entry">{% include article-platform-actions.html platforms=article_action_platforms position="start" %}</div>{% endif %}
 {% if mast_poster contains 'src="' %}<figure class="edition-cover">{{ mast_poster }}</figure>{% endif %}
 </header>
+{% if article_screening_id %}{% include article-screening.html %}{% endif %}
 {% endif %}
 <div class="reading">
 <aside class="ascii-article-tools" aria-label="Article navigation">
@@ -96,19 +133,8 @@
 </aside>
 {% if at_a_glance and at_a_glance.size > 0 %}<details class="edition-glance"><summary>My notes at a glance</summary><ol>{% for point in at_a_glance %}<li>{% if point.to %}<a href="{{ point.to | escape }}">{{ point.label | escape }}</a>{% else %}<strong>{{ point.label | escape }}</strong>{% endif %}<p>{{ point.note | escape }}</p></li>{% endfor %}</ol></details>{% endif %}
 <article class="content legacy-body">
-{% unless evidence.sections and evidence.sections.size > 0 %}{% if article_html contains 'sponsored' or article_index >= 0 %}<p class="edition-disclaimer">Some links are referrals. I may benefit if you join through them.</p>{% endif %}{% endunless %}
+{% unless evidence.sections and evidence.sections.size > 0 %}{% if article_platforms == nil and article_html contains 'sponsored' %}<p class="edition-disclaimer">Some links are referrals. I may benefit if you join through them.</p>{% endif %}{% endunless %}
 {{ article_html }}
-{% if article_index >= 0 %}
-<section class="article-referrals" id="platform-links" aria-labelledby="platform-links-title">
-<p class="small-label">Links from my videos</p><h2 id="platform-links-title">Platforms in this post</h2>
-<p>My examples aren’t an earnings guarantee.</p>
-<ul class="rows">
-<li><a rel="sponsored nofollow" href="https://rollercoin.com/?r=lr91xa72">RollerCoin ↗</a><small>Mining game, events and the miner marketplace.</small></li>
-{% if article_index != 2 %}<li><a rel="sponsored nofollow" href="https://miningblocks.club/?Referral=112280">MiningBlocks ↗</a><small>Marketplace and the ad tool I tested.</small></li>{% endif %}
-{% if article_index == 0 %}<li><a rel="sponsored nofollow" href="https://faucetpay.io/r/7521825">FaucetPay ↗</a><small>Where I check withdrawal records.</small></li>
-<li><a rel="sponsored nofollow" href="https://mein-ppc.com/register?ref=acorpsek">mein.ppc ↗</a><small>The site I promoted in the one block ad test.</small></li>{% endif %}
-</ul></section>
-{% endif %}
 </article>
 <nav class="edition-paths" aria-label="Where to go next">
 <a href="{{ '/passive-loops.html#loop-map' | relative_url }}"><span>See the steps</span><strong>Follow a loop <span aria-hidden="true">→</span></strong><small>Track a payout or find out what an ad actually did.</small></a>
@@ -125,10 +151,11 @@
 {% for entry in series_entries %}{% unless page.path == entry.path %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>{% endunless %}{% endfor %}
 </ul><p><a href="{{ '/passive-loops.html#one-game-two-loops' | relative_url }}">See the two-loop case study →</a></p>
 {% else %}
-{% for path in paths %}{% unless page.path == path %}{% assign entry = site.pages | where: 'path', path | first %}{% if entry %}<li><a href="{{ entry.url | relative_url }}"{% unless entry.editorial_title %} data-youtube-title="{{ archive_ids[forloop.index0] }}"{% endunless %}>{{ entry.title | escape }}</a></li>{% endif %}{% endunless %}{% endfor %}
+{% for path in paths %}{% unless page.path == path %}{% assign entry = site.pages | where: 'path', path | first %}{% if entry %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>{% endif %}{% endunless %}{% endfor %}
 </ul><p><a href="{{ '/platform-rollercoin.html' | relative_url }}">RollerCoin platform notes →</a></p>
 {% if article_index == 0 %}<p><a href="{{ '/platform-miningblocks.html' | relative_url }}">MiningBlocks notes →</a><br><a href="{{ '/platform-faucetpay.html' | relative_url }}">FaucetPay notes →</a></p>{% endif %}{% endif %}</aside>
 </div>
 {% if evidence.sections and evidence.sections.size > 0 %}</details>{% endif %}
+{% include article-platform-actions.html platforms=article_action_platforms position="end" disclosed=true %}
 {% endif %}
 </main><footer class="foot"><div class="wrap"><p>AllPassive collects my own experiments and what I learn from them. Results shown are snapshots, not promised earnings.</p><a href="{{ '/posts/' | relative_url }}">All articles</a><a href="https://www.youtube.com/@passiveallincome">AllPassive on YouTube ↗</a></div></footer></body></html>
