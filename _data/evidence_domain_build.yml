@@ -1,0 +1,96 @@
+hero:
+  title: "How I built AllPassive on GitHub Pages"
+  label: "Growth / Building the site"
+  image: /assets/growth-prints/domain-stack.svg
+  alt: "The address allpassive.online, Hostinger DNS, and GitHub Pages hosting shown as three separate jobs."
+  note: "I bought the name at Hostinger. GitHub Pages does the hosting."
+intro: >-
+  I wanted somewhere to put the details that move too fast in a video. So I made
+  a site on GitHub Pages, then paid about $1 for the first year of my own domain.
+  The name and the hosting are two separate things.
+sections:
+  - id: publish-first
+    nav: "Publish the site"
+    label: "GitHub / The files"
+    title: "Make the site work before you buy a name."
+    body: >-
+      The GitHub repository holds the blog, its images and the files that make
+      it look the way it does. GitHub Pages publishes them. If you’re starting
+      from nothing, put up one page with one working link and open it on your
+      phone. A GitHub Pages address is enough for that test.
+    details_label: "What kind of site can I start with?"
+    details: >-
+      A blog, portfolio, documentation site or a small browser tool can run as
+      static files. If the project needs to keep private user accounts, store
+      submissions on a server, or run server code, plan for a separate backend.
+      Don’t use a public repository for private material.
+    source_url: https://github.com/passive-income-site/blog
+    source_label: "Open the actual AllPassive repository"
+  - id: connect-the-address
+    nav: "Connect the domain"
+    label: "Hostinger / The address"
+    title: "Point the address at the place that already serves the site."
+    body: >-
+      I bought allpassive.online at Hostinger. To use that name with Pages, first
+      verify it in GitHub and add it in the repository’s Pages settings. Then
+      tell DNS where to send people. A detail that tripped me up: enter
+      allpassive.online in Pages, without https://, a path or a dot at the end.
+      If Hostinger manages the active nameservers,
+      the controls are under Domains → your domain → DNS / Nameservers.
+    image: /assets/growth-prints/hostinger-dns-editor.webp
+    alt: "Hostinger’s official Manage DNS records screen showing the Type, Name, Value, and TTL fields."
+    caption: "From Hostinger’s public DNS editor guide. It shows the form you’ll use, not my account or the values you should enter."
+    callouts:
+      - label: "First year ≠ renewal"
+        text: "The roughly $1 price was what I paid for year one. Check your own offer and renewal terms."
+      - label: "Check HTTPS"
+        text: "Give DNS time to update, then check HTTPS, old links, deep links and images."
+    details_label: "What changes in DNS?"
+    details: >-
+      Use the record values in GitHub’s instructions for your setup. The bare
+      domain and its www address are separate DNS entries. The GitHub verification
+      TXT record proves control; it doesn’t point the website at a host. Leave
+      unrelated email records alone and avoid wildcard records.
+    source_url: https://www.hostinger.com/support/how-to-use-hostingers-dns-zone-editor/
+    source_label: "See Hostinger’s DNS editor walkthrough"
+  - id: make-room-for-projects
+    nav: "Add another project"
+    label: "Site map / One name"
+    title: "You don’t need to buy another domain for every idea."
+    image: /assets/growth-prints/domain-branches.svg
+    alt: "One domain with two illustrative branches: a guide section under a path and a separate tools project on a subdomain."
+    caption: "Two ways to organize future projects. These example addresses are not live projects."
+    body: >-
+      I’d keep a related guide under a path like /guides/. If I wanted a
+      separate tool with its own files and updates, I could put it on a
+      subdomain like tools.allpassive.online and connect it to a different
+      repository or host. The domain gives you the naming space. It doesn’t
+      give every project hosting, a server or an audience.
+    source_url: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages
+    source_label: "See how GitHub Pages handles domains and subdomains"
+  - id: connect-video-and-guide
+    nav: "Connect YouTube and the site"
+    label: "AllPassive / The useful bit"
+    title: "Watch it happen, then look up the detail."
+    image: /assets/evidence/screening-still.webp
+    alt: "Frame from the One Game, Two Loops video where the FaucetPay catalog is shown."
+    caption: "Actual video frame from the FaucetPay part of the walkthrough. This is the catalog, not a withdrawal receipt."
+    body: >-
+      My MiningBlocks video shows where I went and what I was trying.
+      The written guide can slow down at the part you came for: how to
+      compare the coin, amount and reference when a withdrawal lands.
+      The article links back to the video at that point. On YouTube I’d
+      link the matching guide in the full video description, not make
+      you dig through the home page to find it.
+    callouts:
+      - label: "YouTube → Site"
+        text: "Use the exact guide that answers the viewer’s question."
+      - label: "Site → YouTube"
+        text: "Link the moment someone can watch the step in context."
+    details_label: "Watch the part the guide expands"
+    details: >-
+      [Open the video at 1:11](https://youtu.be/dvf2df40z-Q?t=71) to see where I
+      switch to FaucetPay. The time link is useful if you landed on the article
+      first and want to see the steps in context.
+    source_url: /earning/faucetpay-dutchycorp-payout-route.html
+    source_label: "Read the payout guide paired with that footage"
