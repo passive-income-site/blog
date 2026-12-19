@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0c1020">
+<meta name="theme-color" content="#191714">
+<link rel="canonical" href="https://passive-income-site.github.io{{ page.url | relative_url | escape }}">
 <title>{{ page.title | default: "AllPassive" | escape }} | AllPassive</title>
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
 {% if page.cover_image %}<meta property="og:image" content="{{ page.cover_image | absolute_url | escape }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ page.cover_image | absolute_url | escape }}">{% endif %}
@@ -12,6 +13,7 @@
 .archive-picks{padding:0 0 2.3rem}.archive-picks h2{margin-bottom:1rem}.archive-picks .recent-copy{min-height:11rem}.archive-more{padding-bottom:2rem}.archive-more .card{min-height:8rem}.reading{display:grid;grid-template-columns:minmax(0,2fr) minmax(16rem,1fr);gap:clamp(1.25rem,5vw,4rem);align-items:start}.reading .rail{margin:0 0 1.5rem}.reading .rail h2{font-size:2rem}.legacy-body{min-width:0}.legacy-body .post-header,.legacy-body h1{display:none}.legacy-body img{border:1px solid var(--line)}.legacy-body a{overflow-wrap:anywhere}.article-heading{max-width:900px}.article-heading h1{font-size:clamp(2.35rem,5vw,4.75rem)}.crumb{display:inline-block;margin-top:1.1rem;font-size:.9rem;font-weight:bold}.legacy-body blockquote{border-left:3px solid var(--pine);background:var(--panel);padding:.85rem 1.15rem;margin:1.4rem 0}.legacy-body table{display:block;overflow:auto;border-collapse:collapse}.legacy-body th,.legacy-body td{padding:.4em;border:1px solid var(--line)}@media(max-width:760px){.reading{grid-template-columns:1fr}.article-heading{padding-bottom:1.35rem}}
 </style>
 <script defer src="{{ '/youtube-cards.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/editorial.css' | relative_url }}?v=1">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap mast-inner">
@@ -48,7 +50,7 @@
 {% if page.path == 'rollercoin/index.md' and path == 'free-crypto-traffic-loop.md' %}{% continue %}{% endif %}
 {% assign entry = site.pages | where: 'path', path | first %}
 {% if entry %}{% assign id = archive_ids[forloop.index0] %}{% assign label = archive_labels[forloop.index0] %}
-<article class="recent-tile"><a href="{{ entry.url | relative_url }}"><img src="https://i.ytimg.com/vi/{{ id }}/maxresdefault.jpg" data-youtube-thumb="{{ id }}" alt="" width="1280" height="720" loading="lazy"><div class="recent-copy"><p class="small-label">{{ label }}</p><h3 data-youtube-title="{{ id }}">{{ entry.title | escape }}</h3><p>{{ entry.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a>
+<article class="recent-tile"><a href="{{ entry.url | relative_url }}"><img src="https://i.ytimg.com/vi/{{ id }}/maxresdefault.jpg" data-youtube-thumb="{{ id }}" alt="" width="1280" height="720" loading="lazy"><div class="recent-copy"><p class="small-label">{{ label }}</p><h3{% unless entry.editorial_title %} data-youtube-title="{{ id }}"{% endunless %}>{{ entry.title | escape }}</h3><p>{{ entry.description | escape }}</p><span class="recent-read" aria-hidden="true">Read the article →</span></div></a>
 <a class="tile-video" href="https://youtu.be/{{ id }}">Watch the video ↗</a></article>
 {% endif %}{% endfor %}
 </div>
@@ -60,7 +62,7 @@
 {% if video_key %}
 <div class="video-start" aria-label="Article video and platform links">
 <a class="button" href="https://youtu.be/{{ video_key }}">▶ Watch the video on YouTube</a>
-<a class="story-link" href="#platform-links">Platform and referral links ↓</a>
+{% if article_index >= 0 %}<a class="story-link" href="#platform-links">Platform and referral links</a>{% endif %}
 </div>
 {% endif %}
 <div class="reading">
@@ -83,7 +85,7 @@
 {% for entry in series_entries %}{% unless page.path == entry.path %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></li>{% endunless %}{% endfor %}
 </ul><p><a href="{{ '/passive-loops.html#one-game-two-loops' | relative_url }}">See the two-loop case study →</a></p><p><a href="https://youtu.be/dvf2df40z-Q">Watch the video ↗</a></p>
 {% else %}
-{% for path in paths %}{% unless page.path == path %}{% assign entry = site.pages | where: 'path', path | first %}{% if entry %}<li><a href="{{ entry.url | relative_url }}" data-youtube-title="{{ archive_ids[forloop.index0] }}">{{ entry.title | escape }}</a></li>{% endif %}{% endunless %}{% endfor %}
+{% for path in paths %}{% unless page.path == path %}{% assign entry = site.pages | where: 'path', path | first %}{% if entry %}<li><a href="{{ entry.url | relative_url }}"{% unless entry.editorial_title %} data-youtube-title="{{ archive_ids[forloop.index0] }}"{% endunless %}>{{ entry.title | escape }}</a></li>{% endif %}{% endunless %}{% endfor %}
 </ul><p><a href="{{ '/platform-rollercoin.html' | relative_url }}">RollerCoin platform notes →</a></p>
 {% if article_index == 0 %}<p><a href="{{ '/platform-miningblocks.html' | relative_url }}">MiningBlocks notes →</a><br><a href="{{ '/platform-faucetpay.html' | relative_url }}">FaucetPay notes →</a></p>{% endif %}{% endif %}</aside>
 </div>
