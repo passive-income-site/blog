@@ -13,16 +13,16 @@ Browse the complete collection by topic. The homepage highlights new posts; use 
 
 League changes, miner power, season updates and account breakdowns.
 
-[Browse RollerCoin posts](/blog/rollercoin/)
+[Browse RollerCoin posts]({{ "/rollercoin/" | relative_url }})
 
 ## Other income ideas
 
 Experiments and notes on online income platforms, passive-income loops, faucets and advertising.
 
-[Explore income ideas](/blog/earning/)
+[Explore income ideas]({{ "/earning/" | relative_url }})
 
 ## Guides and explainers
 
 Reference posts and topic-organized articles for first-time readers and returning readers.
 
-[Browse all guides](/blog/posts/)
+[Browse all guides]({{ "/posts/" | relative_url }})
