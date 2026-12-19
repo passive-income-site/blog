@@ -13,43 +13,33 @@ loop_notes:
 permalink: /earning/miningblocks-tasks-boxes-marketplace.html
 ---
 
-![Miningblocks article cover]({{ '/assets/two-loops/miningblocks-cover.webp' | relative_url }})
-  
-[Watch this part of the video](https://youtu.be/dvf2df40z-Q?t=366) · [Read the full Two Loops article]({{ '/earning/one-game-two-crypto-loops.html' | relative_url }})
-
-*Some platform links in this article are referrals. I may benefit if you sign up through them.*
-
-When I first open <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks (referral link)</a>, I see my mining power. It can be hard to know what to make of that number when you’re new. Some people have had years to add equipment and build up their accounts. I started by looking at the things I could do right away, including daily tasks and the advertising side.
+Suppose I open a box and a miner drops. My first question isn’t “How much did I earn?” It’s “Do I want this in my rig?” If not, the marketplace gives me another option. [Here's where I return to mining in the video](https://youtu.be/dvf2df40z-Q?t=366).
 
 ## Starting with advertising
 
-I can use the in-game currency, Blocks, to run ads. One price I remember was about 0.2 Blocks for 1,000 views. Check the price and limits shown when you create a campaign. I’ve tried sending visitors to faucet sites, <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC (referral link)</a>, Rotate4All, and <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap (referral link)</a>. I can repeat a campaign if I want to test a page again, and I look at what people do when they get there before deciding.
+I actually tried the ad side of <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> without waiting for my rig to get bigger. The example in my video was about **0.2 Blocks for 1,000 ad views**. I've used those ads for <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>, Rotate4All, faucets and <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap</a>. The point was to put a link in front of people and see what happened, not to call a thousand views a thousand referrals. Look at the price on your own campaign screen before you run it.
 
-When I move a small MiningBlocks payout, I use <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay (referral link)</a>. That gives me a place to receive it and decide where else I might use it. Advertising inside MiningBlocks is a separate decision about what to do with my Blocks.
+I spend Blocks *inside* the game for those ads. When I want to withdraw crypto instead, I check the incoming payment in <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay</a>. [My withdrawal went through. Where do I look?]({{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }})
 
 ## Build the setup over time
 
-I do simple tasks to pick up materials and take my chances with boxes. Sometimes a box gives me a miner worth adding to my setup. I leave the games page open on a side screen sometimes. If a CAPTCHA claim comes up, I complete it myself. I can use some of the materials to finish tasks or list them where the marketplace supports it. Tasks can give me more chances to open boxes and build my mining power.
+I start with the daily tasks. Sometimes I leave the games page on a side screen and make a claim myself when it appears. The materials can go toward a task or, where they're tradable, a listing. Boxes are another chance at a miner, not a miner I can count on getting.
 
-![MiningBlocks boxes]({{ '/assets/two-loops/miningblocks-boxes.webp' | relative_url }})
+![The boxes in my MiningBlocks account, before I know which reward I'll get.]({{ '/assets/two-loops/miningblocks-boxes.webp' | relative_url }})
 
 ## Use the marketplace
 
-![Daily tasks lead to materials and boxes, then a choice to keep a miner or list it.]({{ '/assets/two-loops/miningblocks-graphic.webp' | relative_url }})
+I check a similar miner and read the currency next to its price. A listing in crypto is useful if I'd rather take crypto; a sale in Blocks can give me an ad budget. In both cases, someone still has to buy it. A particularly rare miner might be listed for 30 Blocks or more. That could cover quite a few of my small campaigns *if it sells*. I wouldn't open a box expecting that outcome.
 
-*Tasks, boxes and marketplace choices shown using the original MiningBlocks screens.*
-
-I look through the marketplace to see what miners or materials are available. I can also list something I don’t need and compare asking prices in Blocks or crypto. I wait for an actual buyer before counting a sale.
-
-A particularly rare miner might fetch an asking price around 30 Blocks or more in the kind of example I have in mind. If a buyer actually paid that price, it could cover a couple of months of my own campaigns at some of the rates and budget I’ve used. That depends on getting a sale, the ad rate, and how often I run ads. Most of the time my choices are simpler. I keep an upgrade, list spare materials, or use some Blocks to test another ad.
+For a first try, I'd open one box from a task and look up the reward before doing anything with it. If nobody wants the miner at the price I'd want for it, I can just keep using it.
 
 ## Where the information comes from
 
-Most of these notes come from my [One Game, Two Loops video](https://youtu.be/dvf2df40z-Q), the notes I recorded from, and my own platform screenshots. For the whole route and the difference between moving funds and sending traffic, [read the full companion article]({{ '/earning/one-game-two-crypto-loops.html' | relative_url }}).
+[My AllPassive video](https://youtu.be/dvf2df40z-Q?t=366) shows the tasks, boxes and the marketplace. [Follow both routes in the full story.]({{ '/earning/one-game-two-crypto-loops.html' | relative_url }})
+
+[Explore the routes on the Loops map]({{ '/passive-loops.html' | relative_url }}) · [How I connect the videos, articles and referral links]({{ '/growth-blog.html' | relative_url }})
 
 ## My referral links
-
-These are referral links. I may benefit if you sign up through them.
 
 - <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a>
 - <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>
