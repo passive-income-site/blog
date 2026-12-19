@@ -15,3 +15,7 @@
 .gr-out{margin-top:22px;display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 18px}.gr-out .gr-tag{width:100%;margin:0}.gr-out span{font:normal 1.45rem Georgia,serif}.growth-route :focus-visible{outline:3px solid #9d4319;outline-offset:3px}
 @media(prefers-reduced-motion:no-preference){.gr-card:not([hidden]){animation:gr-in .22s ease-out}@keyframes gr-in{from{opacity:.65;transform:translateY(3px)}to{opacity:1;transform:none}}}
 @media(max-width:720px){.gr-intro,.gr-card{grid-template-columns:minmax(0,1fr)}.gr-intro{gap:7px}.gr-intro h1 br{display:none}.gr-intro>p:last-child{margin-top:5px}.gr-nav a{flex-direction:column;gap:1px;font-size:.86rem;padding:7px 1px}.gr-nav span{font-size:.62rem}.gr-art{padding:12px 16px;gap:8px}.gr-art img{width:100%;max-height:220px}.gr-share .gr-art img,.gr-guide .gr-art img{height:210px}.gr-folio,.gr-caption span{font-size:.62rem}.gr-copy h3{font-size:2.25rem}.gr-out{display:grid}}
+
+/* Printed diagrams fit the available width without screenshot letterboxing. */
+.gr-card .gr-art img{width:100%;height:auto;max-height:none;aspect-ratio:535/304;object-fit:contain}
+.gr-art{border-left:0;background:#1b2926}.gr-folio{border-bottom:1px solid #60706a;padding-bottom:8px}
