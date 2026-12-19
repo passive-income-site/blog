@@ -1,42 +1,35 @@
 (() => {
-  for (const board of document.querySelectorAll('[data-patch-board]')) {
-    const tabs = [...board.querySelectorAll('[data-patch-select]')];
-    const panels = [...board.querySelectorAll('[data-patch-route]')];
-    const activate = (choice, all) => all.forEach(a => a === choice ? a.setAttribute('aria-current','true') : a.removeAttribute('aria-current'));
-    const showPanel = panel => {
-      panels.forEach(p => p.hidden = p !== panel);
-      activate(tabs[panels.indexOf(panel)], tabs);
-    };
-    function group(links, callback) {
-      links.forEach((link,i) => {
-        link.setAttribute('aria-controls', link.hash.slice(1));
-        link.addEventListener('click', e => {
-          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-          e.preventDefault(); callback(i);
-        });
-        link.addEventListener('keydown', e => {
-          const next = {ArrowRight:(i+1)%links.length,ArrowLeft:(i+links.length-1)%links.length,Home:0,End:links.length-1}[e.key];
-          if (next === undefined) return;
-          e.preventDefault(); links[next].focus(); callback(next);
-        });
-      });
+  const root = document.querySelector('[data-walkmap]');
+  if (!root) return;
+  const routes = [...root.querySelectorAll('[data-route]')];
+  const choices = [...root.querySelectorAll('[data-choice]')];
+  if (!routes.length) return;
+  function show(hash, interactive=false) {
+    let target = document.getElementById(hash.slice(1));
+    const route = target?.closest('[data-route]');
+    if (!route && hash && hash !== '#loop-map') return false;
+    const selected = route || routes[0];
+    const active = target?.matches('[data-step]') ? target : selected.querySelector('[data-step]');
+    routes.forEach(r => { r.hidden = r !== selected; });
+    choices.forEach(a => { if(a.dataset.choice === selected.dataset.route) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
+    root.querySelectorAll('[data-step]').forEach(s => { s.hidden = s !== active; });
+    root.querySelectorAll('.walkstrip a').forEach(a => { if(a.hash === '#'+active.id) a.setAttribute('aria-current','step'); else a.removeAttribute('aria-current'); });
+    if (interactive) {
+      const focus = hash === '#loop-map' ? choices[0] : active.querySelector('h4');
+      focus.focus({preventScroll:true});
+      const el = hash === '#loop-map' ? root : selected;
+      const top = el.getBoundingClientRect().top;
+      if(top < 0 || top > innerHeight*.44) el.scrollIntoView({block:'start'});
     }
-    const activeSteps = [];
-    panels.forEach((panel,pi) => {
-      const steps = [...panel.querySelectorAll('[data-stop]')], details = [...panel.querySelectorAll('[data-stop-detail]')];
-      activeSteps[pi] = i => { activate(steps[i], steps); details.forEach((d,j) => d.hidden = j !== i); };
-      group(steps, activeSteps[pi]); activeSteps[pi](0);
-    });
-    group(tabs, i => showPanel(panels[i]));
-    showPanel(panels[0]);
-    function openFragment() {
-      const el = document.getElementById(location.hash.slice(1));
-      const panel = el && el.closest('[data-patch-route]');
-      if (!panels.includes(panel)) return;
-      showPanel(panel);
-      const i = [...panel.querySelectorAll('[data-stop-detail]')].indexOf(el);
-      if (i !== -1) activeSteps[panels.indexOf(panel)](i);
-    }
-    openFragment(); window.addEventListener('hashchange', openFragment);
+    return true;
   }
+  show(''); show(location.hash);
+  root.addEventListener('click', e => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || e.button !== 0 || !show(link.hash,true)) return;
+    e.preventDefault();
+    if(location.hash !== link.hash) history.pushState(null,'',link.hash);
+  });
+  addEventListener('hashchange', () => { show(location.hash); });
+  addEventListener('popstate', () => { show(location.hash); });
 })();

@@ -97,3 +97,29 @@ body.ascii-journal {
 }
 @media(max-width:470px){.ascii-archive-grid{grid-template-columns:1fr}.edition-meta time{margin-left:0}.ascii-article-platforms h2{flex-basis:100%}.edition-heading h1{font-size:clamp(2rem,9.25vw,2.8rem)}}
 @media(prefers-reduced-motion:reduce){html:has(.ascii-journal){scroll-behavior:auto}}
+
+/* Companion articles sit under the paths, rather than repeating the entire roadmap. */
+body.ascii-journal{--paper:#f6f0e5;--cream:#eee4d3;--sub:#51493d;--line:#c4b7a1}
+.ascii-journal .mast,.ascii-journal .foot{background:var(--paper);color:var(--ink);border-color:var(--line)}
+.ascii-journal .mast{border-top:3px solid var(--mark)}
+.ascii-journal .mast a,.ascii-journal .foot a,.ascii-journal .foot p{color:var(--ink)}
+.ascii-journal .mast .logo-icon{color:#fff8e9;background:var(--pine)}
+.edition-header{border-top:1px solid var(--line)}
+.edition-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.8rem,2.5vw,1.7rem);padding:1.1rem 0;margin:2rem 0}
+.ascii-journal .edition-paths>a{
+  display:grid;align-content:start;gap:.35rem;background:#faf5e9;padding:clamp(.9rem,2vw,1.45rem);border:1px solid var(--line);
+  border-radius:12px;color:var(--ink);text-decoration:none;
+}
+.ascii-journal .edition-paths>a:hover{background:#f0e4d1}
+.edition-paths>a>span{font-size:.78rem;color:var(--pine);font-weight:680}
+.edition-paths strong{font:650 clamp(1.5rem,3vw,2rem)/1.15 var(--press-display)}
+.edition-paths small{font-size:.89rem;color:var(--sub)}
+.edition-sheet{border-top:1px solid var(--line)}
+@media(min-width:930px){
+  .edition-has-poster{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);align-items:center;gap:0 clamp(2rem,4vw,4rem);padding-bottom:clamp(1.25rem,3vw,2rem)}
+  .edition-has-poster .edition-meta{grid-column:1/-1;margin-bottom:1.35rem}
+  .edition-has-poster .edition-heading{display:block;padding:1.3rem 0}
+  .edition-has-poster h1{text-wrap:initial;font-size:clamp(2.25rem,4vw,4.25rem)}
+  .edition-has-poster .edition-heading p{margin-top:.7rem}
+}
+@media(max-width:540px){.edition-paths{grid-template-columns:1fr;margin:1.3rem 0;gap:.6rem}}
