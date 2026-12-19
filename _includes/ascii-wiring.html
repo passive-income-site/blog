@@ -1,5 +1,5 @@
-<link rel="stylesheet" href="{{ '/ascii-wiring.css' | relative_url }}?v=walk1">
-<script defer src="{{ '/ascii-wiring.js' | relative_url }}?v=walk1"></script>
+<link rel="stylesheet" href="{{ '/ascii-wiring.css' | relative_url }}?v=walk2">
+<script defer src="{{ '/ascii-wiring.js' | relative_url }}?v=walk2"></script>
 <section class="walkmap" id="loop-map" aria-labelledby="loop-map-heading" data-walkmap>
   <div class="walkhead"><p class="walkkicker">Choose your starting point</p><h2 id="loop-map-heading">What’s in your hands?</h2><p>Pick what you have. I’ll show you where I take it next.</p></div>
   <nav class="walkchoices" aria-label="Choose a path">{% for r in site.data.ascii_routes %}<a href="#patch-route-{{ r.id }}" data-choice="{{ r.id }}"><span class="walknum" aria-hidden="true">0{{ forloop.index }}</span><span><strong>{{ r.choice }}</strong><small>{{ r.path }}</small></span><b aria-hidden="true">↘</b></a>{% endfor %}</nav>
