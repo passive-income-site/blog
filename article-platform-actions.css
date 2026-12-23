@@ -17,3 +17,16 @@
 .ev-platform-link:focus-visible{outline:2px solid #174b38;outline-offset:2px}
 .ev-body a[rel~="sponsored"]{font-weight:700;text-decoration-thickness:.08em;text-underline-offset:.14em}
 @media(max-width:420px){.ev-platform-links{display:grid;grid-template-columns:minmax(0,1fr)}}
+
+/* Quiet contextual links: show one disclosure before the first referral, then integrate names with the notes. */
+.ev-story .ap-entry{display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin:.6rem 0 0}
+.ev-story .ap-entry .ap-disclosure{font-size:.72rem;color:#575b4b;margin:0}
+.ev-story .ap-entry .ap-join{background:transparent;color:#205642;border:0;padding:.15rem 0;min-height:28px;font-size:.83rem;text-decoration:underline;text-underline-offset:.15em;box-shadow:none}
+.ev-story .ap-entry .ap-join-mark{width:20px;height:20px;background:transparent}
+.ev-story .ap-entry .ap-join-mark img{width:17px;height:17px}
+.ev-story .ev-platform-links{margin:.4rem 0 .65rem;gap:.6rem}
+.ev-story .ev-platform-link{background:transparent;border:0;padding:.1rem 0;min-height:32px;color:#205642;text-decoration:underline;text-underline-offset:.15em;font-weight:600}
+.ev-story .ev-platform-link:hover{background:transparent;color:#102d24}
+.ev-notes+.ap-panel{border:0;border-top:1px solid #beb9aa;background:transparent;padding:1rem 0}
+.ev-notes+.ap-panel h2{font-size:1.45rem}.ev-notes+.ap-panel .ap-join{background:transparent;color:#205642;border:1px solid #c0c2b5;font-size:.85rem;padding:.45rem .65rem;min-height:42px}
+@media(max-width:480px){.ev-story .ap-entry .ap-join{width:auto}}
