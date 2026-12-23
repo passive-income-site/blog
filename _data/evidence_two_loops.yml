@@ -84,3 +84,30 @@ sections:
     text: Check visits to the actual article from the chosen source.
   - label: If the goal is a signup
     text: Check the list or referral record, not the ad counter.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Reconcile both routes
+  title: One campaign, two reports and a missing link.
+  body: |-
+    My campaign recorded 6,692 ad views. I can say that because I have the delivery screen. I can’t tell which LeadsLeap visits came from those views without a matching source tag. For the next test I’d use one link for this campaign alone, compare the same dates, then look for a completed signup at the destination.
+
+    [The Real Tracker](https://leadsleap.com/therealtracker/) · [Google traffic policy](https://support.google.com/adsense/answer/1348729).
+  source_label: LeadsLeap tutorials
+  source_url: https://leadsleap.com/members/tutorial.php
+  metric:
+  - label: Delivery
+    value: '6,692'
+    note: Ad views in the archived campaign.
+  - label: Attribution
+    value: Unknown
+    note: A matching campaign tag was not recorded.
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: Wallet test
+  title: Count a payment once, where it lands.
+  body: |-
+    The cash route has a different finish: match a sender, amount and coin in the receiving history. A listing in FaucetPay’s activity directory cannot do that job. Nor does allocating internal Blocks to an ad count as a second payout. Keeping both routes in one notebook is useful precisely because their final columns are different.
+
+    [Current terms](https://miningblocks.club/Misc/TermsOfService).
+  source_label: Live faucet directory
+  source_url: https://faucetpay.io/faucets

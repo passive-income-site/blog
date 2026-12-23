@@ -41,3 +41,18 @@ sections:
     details: "Taking the screenshot, checking the numbers and writing the piece were all work. A later reader can find the same piece while I’m making the next one. That possibility is the part I mean by passive. It isn't a reason to assume every new post will pay."
     source_url: /growth-video-into-a-blog.html
     source_label: "See how I choose what belongs in the article"
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: After publishing
+    title: This is the part of the experiment that stayed online.
+    body: |-
+      The profile screen is more useful to me than a broad claim about passive income: I can point to the questions I already wrote about. Publish0x’s tipping rules explain why the visible posts don’t establish a payment. Similarly, one of my MiningBlocks listings might stay visible without anyone buying it. Work can remain available without producing a return.
+
+      [The author’s public archive](https://www.publish0x.com/why-opportunities-are-leaving-pakistan) · [Current terms](https://miningblocks.club/Misc/TermsOfService).
+    source_label: Tipping explained
+    source_url: https://www.publish0x.com/page/how-it-works
+    image: "/assets/evidence/edition-dec2026-publish0x-archive.webp"
+    alt: Original public Publish0x author profile showing four published articles with
+      titles and dates.
+    caption: Author archive, late November 2026. These published titles are evidence
+      of work completed, not a record of payouts.

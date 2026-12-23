@@ -42,3 +42,27 @@ sections:
     delivery, not where the funding came from.
   source_url: https://youtu.be/dvf2df40z-Q?t=288
   source_label: Watch at 4:48
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Check fees
+  title: An incoming payment and an outgoing transfer have different costs.
+  body: |-
+    FaucetPay’s directory looks back seven days. That makes it useful for finding active senders, not for confirming that a particular transfer reached me. Before moving a received balance again, I compare the withdrawal amount, network and fee at confirmation. The receiving history is the screen I keep for the original payment.
+
+    [Current withdrawal fee table](https://faucetpay.io/fees) · [Withdrawal help](https://faq.faucetpay.io/knowledge-base/how-can-i-withdraw-my-earnings/).
+  source_label: Live faucet directory
+  source_url: https://faucetpay.io/faucets
+  image: "/assets/evidence/incoming-detail.webp"
+  alt: A cropped incoming FaucetPay payment row from Mein.PPC.
+  caption: 'Historic Mein.PPC payment, 0.2844 USDT. The sender matters: this row does
+    not establish a MiningBlocks payout.'
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: Read Blocks
+  title: My Blocks still have a job inside the game.
+  body: |-
+    If I sell a miner for Blocks and spend those Blocks on an ad, nothing has gone missing from my wallet. No wallet transfer happened in the first place. MiningBlocks describes Blocks in its terms as an internal currency. I’d put the sale and the purchase of advertising on a different line from a withdrawal.
+
+    [Current terms](https://miningblocks.club/Misc/TermsOfService).
+  source_label: MiningBlocks introduction
+  source_url: https://miningblocks.club/assets/

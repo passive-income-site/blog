@@ -38,3 +38,23 @@ sections:
       - {label: "15 ZH/s", value: "10.94 USDT/day", note: "Diamond II calculator estimate.", bar: 100}
     source_url: /rollercoin/rollercoin-burning-event-freon.html
     source_label: "See why I waited before spending the race reward"
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Test the threshold
+    title: A bigger current reading does not settle the league question.
+    body: |-
+      RollerCoin’s FAQ bases league placement on maximum power from permanent miners, rack power and bonuses. Temporary boosts can move the current reading without qualifying me for promotion. Check the live league boundary before comparing it with the table in the earlier screenshot.
+
+      [Power types](https://faq.rollercoin.com/rollercoin/f.a.q./homepage/15.-what-types-of-the-power-there-are).
+    source_label: League FAQ
+    source_url: https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues
+  - id: field-check-2
+    label: Research checked · 23 Dec 2026
+    nav: Two deadlines
+    title: The league table isn’t the winter event calendar.
+    body: |-
+      The December 2026 Christmas vote and the shorter Krampus crafting window have different schedules, and neither defines a league threshold. If I’m deciding when to change equipment, I’d check the Forge timer first, then look at which part of my maximum power a trade would actually change.
+
+      [League FAQ](https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues).
+    source_label: Christmas event rules
+    source_url: https://rollercoin.com/blog/meet-krampus-hamster

@@ -97,3 +97,13 @@ sections:
       first and want to see the steps in context.
     source_url: /earning/faucetpay-dutchycorp-payout-route.html
     source_label: "Read the payout guide paired with that footage"
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Before adding ads
+    title: My domain bought me an address, not eligible traffic.
+    body: |-
+      A low first-year domain price was useful because I could put one guide behind a stable link. It doesn’t make me eligible for ad revenue. Before trying an ad network such as Monetag, I’d start with organic visitors, check its traffic rules and look up the payout minimum for the payment method actually available to me. This is not a report of a Monetag payment.
+
+      [Monetag payout minimum](https://help.monetag.com/en/articles/6745946-what-is-the-minimum-payout-at-monetag).
+    source_label: Monetag publisher requirements
+    source_url: https://monetag.com/

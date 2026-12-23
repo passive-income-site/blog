@@ -47,3 +47,13 @@ sections:
         value: "200+ EH"
         bar: 100
         note: "Bar stops at the stated 200 EH reference, not a payout scale."
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Read the winter update
+    title: The return of Freon doesn’t restore every old rate.
+    body: |-
+      RollerCoin’s winter season announcement schedules December 8, 2026 through February 9, 2027 and confirms Freon’s return. The tank in this article is still an archived account screen. Before deciding whether to fill it, I’d read its current capacity, current fill and the resulting temporary bonus separately. Temporary boosts do not count toward automatic league promotion.
+
+      [League FAQ](https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues).
+    source_label: Winter season
+    source_url: https://rollercoin.com/blog/new-season-slope-to-the-top

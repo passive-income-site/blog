@@ -42,3 +42,23 @@ sections:
       connect a result to the campaign, I leave that part unknown.
     source_url: https://youtu.be/hpemT8IXvII?t=500
     source_label: "See the Credit Ads screen at 8:20"
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Choose a destination
+    title: A cheap view can be the wrong visitor.
+    body: |-
+      For an allowed promotion, I’d tag the link by source and decide in advance what a useful result looks like. A person who reads the landing page is different from a request that just hits the URL. Keep paid-to-click or incentivized traffic away from AdSense pages: Google specifically warns against these traffic sources.
+
+      [The Real Tracker](https://leadsleap.com/therealtracker/).
+    source_label: Google traffic policy
+    source_url: https://support.google.com/adsense/answer/1348729
+  - id: field-check-2
+    label: Research checked · 23 Dec 2026
+    nav: Separate the payout
+    title: A second transfer doesn’t double what I earned.
+    body: |-
+      Suppose rewards arrive in FaucetPay and I send some out to fund a permitted campaign. The first credit is my incoming amount. The second movement is a cost or transfer. If the fee makes a tiny transfer uneconomical, waiting may leave more of that balance for the experiment.
+
+      [Withdrawal help](https://faq.faucetpay.io/knowledge-base/how-can-i-withdraw-my-earnings/).
+    source_label: Current withdrawal fee table
+    source_url: https://faucetpay.io/fees
