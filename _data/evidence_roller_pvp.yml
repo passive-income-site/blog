@@ -39,3 +39,23 @@ sections:
       roadmap as proof it shipped.
     source_url: https://youtu.be/i3IF09wijcM?t=99
     source_label: "See the roadmap as presented at 1:39"
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Check what shipped
+    title: An expedition ability is not proof that PvP went live.
+    body: |-
+      The stream footage above shows a PvP demo. By contrast, the later Krampus announcement gives precise rules for an expedition ability: the highest Fast Track tier cuts the next expedition from 30 hours to three in the official example, without raising survival chances. That is evidence for expeditions, not confirmation that a roadmap feature is playable.
+
+      [Winter season](https://rollercoin.com/blog/new-season-slope-to-the-top).
+    source_label: Christmas event rules
+    source_url: https://rollercoin.com/blog/meet-krampus-hamster
+  - id: field-check-2
+    label: Research checked · 23 Dec 2026
+    nav: Read the right stat
+    title: Mining power is not a PvP character stat.
+    body: |-
+      A league question should send me back to the power FAQ, not to the three-character lineup in this stream. Permanent power determines the mining league; the demo shows what was presented about a different mode on that date. There is no basis here to claim a specific PvP win rate or payout.
+
+      [Power types](https://faq.rollercoin.com/rollercoin/f.a.q./homepage/15.-what-types-of-the-power-there-are).
+    source_label: League FAQ
+    source_url: https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues

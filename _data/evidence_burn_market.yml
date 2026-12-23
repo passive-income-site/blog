@@ -41,3 +41,33 @@ sections:
       - {label: "Imperial Treasure", value: "50,000", note: "Event Coins for one crate, on the same scale.", bar: 100}
     source_url: /rollercoin/league-reset-freon-plan.html
     source_label: "See what a temporary power boost was worth on my setup"
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Price the sale
+    title: A 6.2 RLT ask and a 6.2 RLT sale are different records.
+    body: |-
+      The marketplace listing above shows what I asked for Luxe Symphony. Until a copy sells, I have no proceeds to compare with burning. If it does sell, the marketplace currency is RLT; it isn’t a wallet withdrawal. For a burn decision, the price of replacing the card and its contribution to the rig both matter.
+
+      [What is RLT?](https://faq.rollercoin.com/rollercoin/f.a.q./basics/10.-what-is-rlt).
+    source_label: Marketplace currencies
+    source_url: https://faq.rollercoin.com/rollercoin/f.a.q./marketplace/4.-can-i-buy-and-sell-for-other-cryptocurrencies
+  - id: field-check-2
+    label: Research checked · 23 Dec 2026
+    nav: Read the recipe
+    title: Five Silent Night miners didn’t make Krampus free.
+    body: The December 2026 announcement lists recipe discounts for owning three, four
+      or five Silent Night miners. This is a discount on crafting, not a promise to
+      receive a free hamster or earn the cost back. Check the Forge’s remaining price
+      and timer before assuming a scarce miner is worth its asking price.
+    source_label: Christmas event rules
+    source_url: https://rollercoin.com/blog/meet-krampus-hamster
+    metric:
+    - label: 3 miners
+      value: 15%
+      note: Craft discount
+    - label: 4 miners
+      value: 25%
+      note: Craft discount
+    - label: 5 miners
+      value: 40%
+      note: Craft discount

@@ -77,3 +77,6 @@ The homepage player is set in `index.html`. When replacing it, check the channel
 ### Platform links in visual articles
 
 Keep a primary button near the start and the full list at the end. For a new platform introduced in an evidence section, add a contextual row to `_data/evidence_platform_links.yml` under the article’s evidence key and section ID, or add a `platform_links` mapping directly to the section. Use keys from `_data/platform_actions.yml`, with a short action that explains what to do there. A contextual link already present in the section text is not repeated. Use regular links for sources that aren’t referrals, and keep sponsored destinations disclosed.
+
+## Atlas edition
+The root homepage has a Beginner interactive platform map and an Advanced systems view (deep link /#systems). Links load original evidence articles at their existing canonical URLs. The standalone detailed platform guides are platform-*.html with sitemap frontmatter; the field-notes.html index links all older visual essays. Keep the referral destinations as provided, use rel="sponsored nofollow", and disclose once before the first relevant link. A conditional route on the map is not a verified receipt. Keep public images in assets/evidence/; no private account details or unverified earnings claims.

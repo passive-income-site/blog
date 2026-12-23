@@ -24,3 +24,19 @@ hostinger:
   label: Check domain prices at Hostinger
   url: https://www.hostinger.com/domain-name-search
   sponsored: false
+
+subterra:
+  label: Open Subterra
+  url: "https://subterra.run/i/1F5E5D2F"
+
+beefarm:
+  label: Open BeeFarm
+  url: "https://beemining.online/?ref=SKJWH3W8"
+
+zerads:
+  label: Open ZerAds
+  url: "https://zerads.com/?view=join&ref=anasbashir69"
+
+binance:
+  label: Open Binance
+  url: "https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_LHGZS&utm_source=referral_entrance"

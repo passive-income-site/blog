@@ -41,3 +41,24 @@ sections:
       whether I’ve made a sale.
     source_url: https://youtu.be/EdJBgOZufFw?t=225
     source_label: "Look through the marketplace at 3:45"
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Before selling
+    title: Which number changes if I move that miner?
+    body: |-
+      The useful comparison is permanent power before and after the proposed change. The account reading includes more than the individual card, and temporary bonuses can obscure the difference. Separately, a RollerCoin marketplace sale gives me RLT, not coins sent to a wallet. A listed price alone doesn’t even confirm that sale.
+
+      [Marketplace currencies](https://faq.rollercoin.com/rollercoin/f.a.q./marketplace/4.-can-i-buy-and-sell-for-other-cryptocurrencies) · [What is RLT?](https://faq.rollercoin.com/rollercoin/f.a.q./basics/10.-what-is-rlt).
+    source_label: League FAQ
+    source_url: https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues
+  - id: field-check-2
+    label: Research checked · 23 Dec 2026
+    nav: An alternative to compare
+    title: A second mining game needs its own withdrawal check.
+    body: SolFarmer describes a browser mining simulator with game equipment and SOL
+      rewards. That makes it a candidate for comparison, not a verified alternative
+      source of income. Before comparing any starter output with RollerCoin, I’d need
+      the current withdrawal minimum, fees and a matching receiving transaction. No
+      SolFarmer payout was tested here.
+    source_label: SolFarmer’s description of the simulation
+    source_url: https://www.solfarmer.io/solana-mining-game

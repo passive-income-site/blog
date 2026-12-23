@@ -18,7 +18,7 @@ platforms: [rollercoin]
 
 [![Watch the RollerCoin league reset video](images/league-reset/youtube-thumbnail.png)](https://youtu.be/P5H9ZLyt0uQ)
 
-# The League Reset Changed My Freon Plan. Here’s How I’m Rethinking It
+## The League Reset Changed My Freon Plan. Here’s How I’m Rethinking It
 
 I had a plan for this <a href="https://rollercoin.com/?r=lr91xa72" rel="sponsored nofollow">RollerCoin</a> season: save RLT, build around Freon, and use the extra power to improve my share while it lasts. Then the league ranges changed, and I had to stop and look at my account again.
 

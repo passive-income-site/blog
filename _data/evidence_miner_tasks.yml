@@ -56,3 +56,28 @@ sections:
   - label: If I list it
     text: I record proceeds only after a sale. A sale in Blocks could fund an ad without
       a crypto withdrawal.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Check the item
+  title: Don’t price a box as though it has already dropped a miner.
+  body: |-
+    The useful order is task completed, reward received, then decision to keep or sell. The marketplace photo in my published write-up helps because the price has a unit beside it. A Blocks listing and a crypto listing do not give me interchangeable proceeds. I would log the actual sale currency, not a guess made before opening the box.
+
+    [Author’s public article archive](https://www.publish0x.com/why-opportunities-are-leaving-pakistan).
+  source_label: Read MiningBlocks’ terms
+  source_url: https://miningblocks.club/Misc/TermsOfService
+  image: "/assets/evidence/edition-dec2026-publish0x-miningblocks-evidence.webp"
+  alt: Passage from the author’s Publish0x article beside a MiningBlocks marketplace
+    screenshot.
+  caption: Archived article footage, November 2026. The screen shows listings and
+    asking prices rather than completed trades.
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: Compare currencies
+  title: RLT is a different kind of sale again.
+  body: |-
+    The similar looking buy buttons in RollerCoin’s marketplace settle in RLT. Even when a buyer takes a listing, the seller has an in-game balance, not a crypto withdrawal. To compare these games honestly, I write the currency beside the price on both sides and leave unsold listings out of the earnings column.
+
+    [What is RLT?](https://faq.rollercoin.com/rollercoin/f.a.q./basics/10.-what-is-rlt).
+  source_label: Marketplace currencies
+  source_url: https://faq.rollercoin.com/rollercoin/f.a.q./marketplace/4.-can-i-buy-and-sell-for-other-cryptocurrencies

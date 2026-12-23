@@ -75,3 +75,32 @@ sections:
         text: "Write down the coin, amount and any reference for the request."
       - label: "Receiving side"
         text: "Count what you can match in the history. Moving it elsewhere doesn’t earn it twice."
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Compare publishing
+    title: A published title is evidence of work, not of payment.
+    body: |-
+      Here are four titles that can still be found after the games are closed. That is the part of writing that can carry forward. Publish0x describes a platform-funded tipping system, not a fee for each view. To evaluate the writing as income, I would need the tip record as well as the post itself.
+
+      [Author rules](https://www.publish0x.com/page/rules).
+    source_label: Tipping explained
+    source_url: https://www.publish0x.com/page/how-it-works
+    image: "/assets/evidence/edition-dec2026-publish0x-archive.webp"
+    alt: Original public Publish0x author profile showing four published articles with
+      titles and dates.
+    caption: Author archive, late November 2026. These published titles are evidence
+      of work completed, not a record of payouts.
+  - id: field-check-2
+    label: Research checked · 23 Dec 2026
+    nav: Compare receipts
+    title: This is what a received payment looks like.
+    body: |-
+      The cropped row belongs to Mein.PPC. It answers a narrow question: was that payment recorded on the receiving side? I would never reuse it as evidence that another site paid. When comparing microtask platforms, start with the actual currency and method; for instance, JumpTask changed from its old JMPT workflow to platform credits and method-specific minimums. I haven’t tested those current options in Pakistan.
+
+      [JumpTask’s updated payout thresholds](https://support.jumptask.io/hc/en-gb/articles/30686627186076-Withdrawal-thresholds-and-minimums).
+    source_label: Withdrawal help
+    source_url: https://faq.faucetpay.io/knowledge-base/how-can-i-withdraw-my-earnings/
+    image: "/assets/evidence/incoming-detail.webp"
+    alt: A cropped incoming FaucetPay payment row from Mein.PPC.
+    caption: 'Historic Mein.PPC payment, 0.2844 USDT. The sender matters: this row does
+      not establish a MiningBlocks payout.'

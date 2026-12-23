@@ -42,3 +42,33 @@ sections:
       ask them to guess from a poster.
     source_url: https://www.pinterest.com/pin/1139762618236306512/
     source_label: "See the full-video pin I shared"
+  - id: field-check-1
+    label: Research checked · 23 Dec 2026
+    nav: Show the evidence
+    title: Keep the marketplace picture and explain the unit.
+    body: |-
+      In the original write-up, the marketplace screen does a job the narration can’t: a reader can pause over the listed items. The paragraph beside it explains why the price matters. That pairing is more useful than pasting a transcript or reassuring the reader that a listing sold when I don’t have a sale receipt.
+
+      [Author rules](https://www.publish0x.com/page/rules).
+    source_label: Browse the author’s public archive
+    source_url: https://www.publish0x.com/why-opportunities-are-leaving-pakistan
+    image: "/assets/evidence/edition-dec2026-publish0x-miningblocks-evidence.webp"
+    alt: Passage from the author’s Publish0x article beside a MiningBlocks marketplace
+      screenshot.
+    caption: Archived article footage, November 2026. The screen shows listings and
+      asking prices rather than completed trades.
+  - id: field-check-2
+    label: Research checked · 23 Dec 2026
+    nav: Give links a job
+    title: Which link would help someone who just read this?
+    body: |-
+      This footer gives readers a way to find another post or open a platform. It can’t tell me which link they followed. I’d place one descriptive link beside the question it answers. When measuring impact, check actual referral or traffic data. A reader tip on Publish0x is another outcome again, not a fixed payout per view.
+
+      [Author rules](https://www.publish0x.com/page/rules).
+    source_label: Tipping explained
+    source_url: https://www.publish0x.com/page/how-it-works
+    image: "/assets/evidence/edition-dec2026-publish0x-links.webp"
+    alt: Article footer from the archive with links to RollerCoin posts, a homepage
+      and MiningBlocks.
+    caption: The original link footer. A visible link is not an attributed visit, referral
+      signup or payout.

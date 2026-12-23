@@ -46,3 +46,23 @@ sections:
   - label: One ad
     value: '2,446'
     note: Real Visits reported for this row.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Attribute a visit
+  title: One tagged link is a better test than two impressive counters.
+  body: |-
+    Give each campaign its own tracker link. LeadsLeap uses surfing activity to distinguish a visit from a raw hit and measures active time. Compare the tracker’s result with signups recorded at the destination during that same period. A click, a measured visit and a signup can be three different numbers.
+
+    [The Real Tracker](https://leadsleap.com/therealtracker/) · [Google traffic policy](https://support.google.com/adsense/answer/1348729).
+  source_label: LeadsLeap tutorials
+  source_url: https://leadsleap.com/members/tutorial.php
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: Older advertising notes
+  title: Scale Up’s promotion coins aren’t its cash balance.
+  body: |-
+    My older Scale Up article covered the advertising tools. Scalelup’s help distinguishes promotion Coins from referral cash and places conditions on affiliate activation and withdrawals. I haven’t verified a current payment. For a traffic comparison I’d measure real visits per campaign, not treat a promotion balance as cash.
+
+    [The original September 2025 article](https://www.publish0x.com/why-opportunities-are-leaving-pakistan/scale-up-your-leadsleap-alternative-for-easy-advertising-and-xeoreko) · [Affiliate qualification](https://help.scalelup.com/en/articles/10435916-introduction-to-the-affiliate-program-on-scalelup).
+  source_label: Read Scalelup’s withdrawal rules
+  source_url: https://help.scalelup.com/en/articles/10544866-how-to-withdraw-money-from-scalelup
