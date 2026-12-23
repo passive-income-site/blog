@@ -1,0 +1,27 @@
+{% comment %}Shared navigation only: links are ordinary URLs, never dependent on browser history. {% endcomment %}
+{% case include.part %}
+{% when 'return' %}
+<div class="ap-route-return" role="navigation" aria-label="Leave this route"><span>Change direction</span><a href="/#map">← Beginner atlas</a><a href="/#systems">Advanced systems →</a></div>
+{% when 'foot' %}
+<div class="ap-footer" role="navigation" aria-label="Continue exploring"><div class="ap-footer-inner"><div><span class="ap-eyebrow">AllPassive / field atlas</span><p>Where to next?</p></div><div class="ap-footer-links"><a href="/">← Back to home</a><a href="/#map">Beginner atlas</a><a href="/#systems">Advanced systems</a><a href="/field-notes.html">All field notes</a></div></div></div>
+{% else %}
+<div class="ap-shell" role="banner"><div class="ap-shell-inner">
+<a class="ap-marka" href="/" aria-label="AllPassive home"><img src="/allpassive-mark.svg" width="31" height="31" alt=""><span>AllPassive<i>.</i></span></a>
+<div class="ap-nav" role="navigation" aria-label="Site navigation">
+<a class="ap-home" href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+<a class="ap-map" href="/#map">Beginner atlas</a>
+<a class="ap-systems" href="/#systems">Advanced systems</a>
+<a class="ap-notes" href="/field-notes.html"{% if page.url == '/field-notes.html' %} aria-current="page"{% endif %}>Field notes</a>
+<details class="ap-more"><summary>Browse <span aria-hidden="true">▾</span></summary><div class="ap-flyout">
+<span class="ap-eyebrow">Around the atlas</span>
+<a href="/passive-loops.html"{% if page.url == '/passive-loops.html' %} aria-current="page"{% endif %}>Passive loops</a>
+<a href="/growth-blog.html"{% if page.url == '/growth-blog.html' %} aria-current="page"{% endif %}>Growth blog</a>
+<a href="/earning-guides.html"{% if page.url == '/earning-guides.html' %} aria-current="page"{% endif %}>Earning guides</a>
+<a href="/platforms.html"{% if page.url == '/platforms.html' %} aria-current="page"{% endif %}>Platform directory</a>
+<a href="/posts/"{% if page.url == '/posts/' %} aria-current="page"{% endif %}>Article archive</a>
+<a href="https://www.youtube.com/@passiveallincome">AllPassive on YouTube ↗</a>
+</div></details></div></div></div>
+{% endcase %}
+{% if include.part == 'foot' %}<script>
+(()=>{const menu=document.querySelector('.ap-more');if(!menu)return;document.addEventListener('click',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false});menu.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}})})();
+</script>{% endif %}
