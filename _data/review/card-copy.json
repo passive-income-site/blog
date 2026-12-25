@@ -1,0 +1,253 @@
+{
+  "platforms": [
+    {
+      "id": "miningblocks",
+      "name": "MiningBlocks",
+      "type": "MINING GAME",
+      "accent": "#72e8df",
+      "hook": "Can a box contain a miner?",
+      "summary": "Mine with hardware, complete tasks and trade in-game items.",
+      "mark": "/assets/platform-marks/miningblocks.png"
+    },
+    {
+      "id": "rollercoin",
+      "name": "RollerCoin",
+      "type": "MINING GAME",
+      "accent": "#fbd34c",
+      "hook": "Play for mining power.",
+      "summary": "Win mini-games, add miners and split power across coin pools.",
+      "mark": "/assets/platform-marks/rollercoin.png"
+    },
+    {
+      "id": "subterra",
+      "name": "Subterra",
+      "type": "MINING GAME",
+      "accent": "#ffbf8f",
+      "hook": "Your first miner starts in game currency.",
+      "summary": "Finish the starter tasks, then change to a supported crypto pool.",
+      "mark": ""
+    },
+    {
+      "id": "beefarm",
+      "name": "BeeFarm",
+      "type": "IDLE GAME",
+      "accent": "#fbc64f",
+      "hook": "Build a hive. Collect honey.",
+      "summary": "Place bees on shelves, then convert eligible honey to USDT.",
+      "mark": ""
+    },
+    {
+      "id": "faucetpay",
+      "name": "FaucetPay",
+      "type": "MICRO WALLET",
+      "accent": "#79caff",
+      "hook": "Where do small crypto payments go?",
+      "summary": "Receive supported crypto, check the sender and use Earn tools.",
+      "mark": "/assets/platform-marks/faucetpay.png"
+    },
+    {
+      "id": "dutchycorp",
+      "name": "DutchyCorp",
+      "type": "FAUCET + TASKS",
+      "accent": "#a9a2ff",
+      "hook": "Claims, games and offerwalls.",
+      "summary": "Explore the different tasks inside its earning dashboard.",
+      "mark": ""
+    },
+    {
+      "id": "mein-ppc",
+      "name": "Mein.PPC",
+      "type": "AD NETWORK",
+      "accent": "#78ccff",
+      "hook": "Does the advertiser or publisher earn?",
+      "summary": "Choose the correct role before spending or collecting earnings.",
+      "mark": "/assets/platform-marks/mein-ppc.png"
+    },
+    {
+      "id": "publish0x",
+      "name": "Publish0x",
+      "type": "BLOGGING",
+      "accent": "#7bd6ff",
+      "hook": "A tip can reward both of us.",
+      "summary": "Read an article, decide the tip split, or publish original work.",
+      "mark": "/assets/platform-marks/publish0x.png"
+    },
+    {
+      "id": "satoflow",
+      "name": "SatoFlow",
+      "type": "PAID TO PROMOTE",
+      "accent": "#87b9ff",
+      "hook": "One eligible visit is not one impression.",
+      "summary": "A visitor waits 8 seconds. The link owner may earn credits.",
+      "mark": ""
+    },
+    {
+      "id": "zerads",
+      "name": "ZerAds",
+      "type": "AD NETWORK",
+      "accent": "#83e8bc",
+      "hook": "Buy ad delivery or publish ads.",
+      "summary": "Advertiser delivery and publisher ZER balances are different.",
+      "mark": ""
+    },
+    {
+      "id": "leadsleap",
+      "name": "LeadsLeap",
+      "type": "TRAFFIC + WEB TOOLS",
+      "accent": "#a3d6ff",
+      "hook": "What happened after the click?",
+      "summary": "Build pages, use ad credits and study eligible visits.",
+      "mark": "/assets/platform-marks/leadsleap.png"
+    },
+    {
+      "id": "binance",
+      "name": "Binance",
+      "type": "CRYPTO + LEARNING",
+      "accent": "#fad54d",
+      "hook": "Same coin. Same network.",
+      "summary": "Learn about rewards and sending supported assets without trading.",
+      "mark": ""
+    },
+    {
+      "id": "hive",
+      "name": "Hive / Ecency",
+      "type": "BLOGGING",
+      "accent": "#d3b9ff",
+      "hook": "What happens after publishing?",
+      "summary": "Find a community, post, vote and understand pending rewards.",
+      "mark": ""
+    },
+    {
+      "id": "steem",
+      "name": "Steem / Steemit",
+      "type": "BLOGGING",
+      "accent": "#8ce1c2",
+      "hook": "Where do posts and votes go?",
+      "summary": "Join a community and understand its potential token rewards.",
+      "mark": ""
+    },
+    {
+      "id": "ptp-history",
+      "name": "PTP explained",
+      "type": "TRAFFIC BASICS",
+      "accent": "#80b4ff",
+      "hook": "When does a visit qualify?",
+      "summary": "Learn why impressions, eligible visits and signups differ.",
+      "mark": ""
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-miningboxes",
+      "path": "/earning/miningblocks-tasks-boxes-marketplace.html",
+      "type": "MININGBLOCKS",
+      "accent": "#69e9d9",
+      "title": "What can a MiningBlocks box contain?",
+      "summary": "How I use daily tasks, open boxes and decide whether to keep or list what I get."
+    },
+    {
+      "id": "story-wallet",
+      "path": "/earning/faucetpay-dutchycorp-payout-route.html",
+      "type": "FAUCETPAY",
+      "accent": "#79caff",
+      "title": "Who sent my 0.2844 USDT?",
+      "summary": "The actual sender in my receiving history and why it matters."
+    },
+    {
+      "id": "story-freon",
+      "path": "/rollercoin/freon-season-and-burning-events.html",
+      "type": "ROLLERCOIN",
+      "accent": "#ffbf73",
+      "title": "Freon or the furnace?",
+      "summary": "My decision about unused miners ahead of a longer season."
+    },
+    {
+      "id": "story-leadsleap",
+      "path": "/earning/leadsleap-ppc-traffic.html",
+      "type": "LEADSLEAP",
+      "accent": "#9bc9ff",
+      "title": "What came after the click?",
+      "summary": "I examine my Credit Ads and separate visits from signups."
+    },
+    {
+      "id": "story-league",
+      "path": "/rollercoin/league-reset-freon-plan.html",
+      "type": "ROLLERCOIN",
+      "accent": "#f9d66b",
+      "title": "The league cap moved. Now what?",
+      "summary": "How the new range changed my original Freon plan."
+    },
+    {
+      "id": "story-two-loops",
+      "path": "/earning/one-game-two-crypto-loops.html",
+      "type": "MININGBLOCKS",
+      "accent": "#77e9cf",
+      "title": "One game, two different routes.",
+      "summary": "The difference between a withdrawal route and an ad-credit route."
+    },
+    {
+      "id": "story-passive",
+      "path": "/earning/what-is-passive-income.html",
+      "type": "GET STARTED",
+      "accent": "#c4e3bb",
+      "title": "If I close my laptop, what keeps earning?",
+      "summary": "How I separate ongoing work from something that can run in the background."
+    },
+    {
+      "id": "story-free-traffic",
+      "path": "/earning/free-crypto-traffic-loop.html",
+      "type": "MININGBLOCKS",
+      "accent": "#7de3dc",
+      "title": "Can one game fund an ad test?",
+      "summary": "From the marketplace to a small experiment with ad credits."
+    },
+    {
+      "id": "story-domain",
+      "path": "/growth-github-pages-custom-domain.html",
+      "type": "CREATOR TOOLS",
+      "accent": "#bfddff",
+      "title": "I built AllPassive on GitHub Pages.",
+      "summary": "What I did to use my own domain and connect videos with articles."
+    },
+    {
+      "id": "story-video",
+      "path": "/growth-video-into-a-blog.html",
+      "type": "CREATOR TOOLS",
+      "accent": "#f4aad2",
+      "title": "One video. More than one post.",
+      "summary": "How I use a paused video frame to explain an exact action in writing."
+    },
+    {
+      "id": "story-setup",
+      "path": "/rollercoin/my-free-to-play-setup.html",
+      "type": "ROLLERCOIN",
+      "accent": "#fcd067",
+      "title": "My free-to-play mining setup.",
+      "summary": "Why I was mining XRP and which readings I use to assess it."
+    },
+    {
+      "id": "story-experiments",
+      "path": "/rollercoin/passive-income-experiments.html",
+      "type": "EXPERIMENT NOTES",
+      "accent": "#a6edb7",
+      "title": "What keeps earning after I log off?",
+      "summary": "My mining, writing and video experiments in one place."
+    },
+    {
+      "id": "story-pvp",
+      "path": "/rollercoin/pvp-and-24-hour-stream.html",
+      "type": "ROLLERCOIN",
+      "accent": "#ffa39a",
+      "title": "What RollerCoin revealed about PvP.",
+      "summary": "The player characters and game plans shown in the Black Friday stream."
+    },
+    {
+      "id": "story-burning",
+      "path": "/rollercoin/rollercoin-burning-event-freon.html",
+      "type": "ROLLERCOIN",
+      "accent": "#eabd8c",
+      "title": "Why I waited for Freon after 50 RLT.",
+      "summary": "A marketplace listing is not a sale. Here\u2019s what I did with my race rewards."
+    }
+  ]
+}

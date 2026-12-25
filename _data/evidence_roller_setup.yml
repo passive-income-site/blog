@@ -1,64 +1,66 @@
 hero:
-  title: "The calculator said one thing. I mined XRP."
-  label: "RollerCoin / My free-to-play setup"
+  title: The calculator said one thing. I mined XRP.
+  label: RollerCoin / My free-to-play setup
   image: /archive-setup-91.webp
-  alt: "RollerCoin screen next to a mining calculator with estimated payouts by coin."
-  note: "From my original setup walkthrough. This is an estimate screen, not payment history."
+  alt: RollerCoin screen next to a mining calculator with estimated payouts by coin.
+  note: From my original setup walkthrough. This is an estimate screen, not payment history.
   video_url: https://youtu.be/EdJBgOZufFw
-intro: >-
-  The highest estimate didn’t settle what I wanted to mine. I was looking at
-  my own power, the league I was sharing rewards in, and whether I could
-  actually get the reward out.
+intro: The highest estimate didn’t settle what I wanted to mine. I was looking at my own power, the league
+  I was sharing rewards in, and whether I could actually get the reward out.
 sections:
-  - id: compare-the-coins
-    label: "The calculator / At 1:31"
-    title: "An estimate helps me compare, not count earnings."
-    image: /archive-setup-91.webp
-    alt: "The creator's game power and a calculator with several coin estimates side by side."
-    caption: "LTC looked higher in this comparison. I was using XRP because of my withdrawal experience."
-    body: >-
-      I entered my account’s power and compared the coins before choosing.
-      LTC looked higher in that example, but XRP withdrawals had been quick
-      for me. If I’m checking what I made later, I want the actual receipt.
-      I don’t multiply the good-looking number on a calculator and call it a month's payout.
-    source_url: https://youtu.be/EdJBgOZufFw?t=91
-    source_label: "Pause on the inputs and estimates at 1:31"
-    callouts:
-      - label: "Same snapshot"
-        text: "Compare options based on the same power and conditions."
-      - label: "Different record"
-        text: "Wallet history is where you check what came out."
-  - id: read-the-market
-    label: "The market / At 3:45"
-    title: "The price is what someone’s asking."
-    image: /archive-setup-225.webp
-    alt: "RollerCoin marketplace grid with miners and listed asking prices."
-    caption: "Marketplace prices at the time of this recording; no completed trades are shown."
-    body: >-
-      I like checking which miners might be a good fit for the room. For one
-      I’m not using, I can keep it, try to sell it, or see what a burn event
-      offers. The market grid gives me prices to compare. It can’t tell me
-      whether I’ve made a sale.
-    source_url: https://youtu.be/EdJBgOZufFw?t=225
-    source_label: "Look through the marketplace at 3:45"
-  - id: field-check-1
-    label: Research checked · 23 Dec 2026
-    nav: Before selling
-    title: Which number changes if I move that miner?
-    body: |-
-      The useful comparison is permanent power before and after the proposed change. The account reading includes more than the individual card, and temporary bonuses can obscure the difference. Separately, a RollerCoin marketplace sale gives me RLT, not coins sent to a wallet. A listed price alone doesn’t even confirm that sale.
+- id: compare-the-coins
+  label: The calculator / At 1:31
+  title: An estimate helps me compare, not count earnings.
+  image: /archive-setup-91.webp
+  alt: The creator's game power and a calculator with several coin estimates side by side.
+  caption: LTC looked higher in this comparison. I was using XRP because of my withdrawal experience.
+  body: I entered my account’s power and compared the coins before choosing. LTC looked higher in that
+    example, but XRP withdrawals had been quick for me. If I’m checking what I made later, I want the
+    actual receipt. I don’t multiply the good-looking number on a calculator and call it a month's payout.
+  source_url: https://youtu.be/EdJBgOZufFw?t=91
+  source_label: Pause on the inputs and estimates at 1:31
+  callouts:
+  - label: Same snapshot
+    text: Compare options based on the same power and conditions.
+  - label: Different record
+    text: Wallet history is where you check what came out.
+- id: read-the-market
+  label: The market / At 3:45
+  title: The price is what someone’s asking.
+  image: /archive-setup-225.webp
+  alt: RollerCoin marketplace grid with miners and listed asking prices.
+  caption: Marketplace prices at the time of this recording; no completed trades are shown.
+  body: I like checking which miners might be a good fit for the room. For one I’m not using, I can keep
+    it, try to sell it, or see what a burn event offers. The market grid gives me prices to compare. It
+    can’t tell me whether I’ve made a sale.
+  source_url: https://youtu.be/EdJBgOZufFw?t=225
+  source_label: Look through the marketplace at 3:45
+  callouts:
+  - label: Miner price
+    text: Read the currency and listed price for each item.
+  - label: Power choice
+    text: Compare the effect on the rig before purchasing; a list price is an asking price.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Before selling
+  title: Which number changes if I move that miner?
+  body: 'The useful comparison is permanent power before and after the proposed change. The account reading
+    includes more than the individual card, and temporary bonuses can obscure the difference. Separately,
+    a RollerCoin marketplace sale gives me RLT, not coins sent to a wallet. A listed price alone doesn’t
+    even confirm that sale.
 
-      [Marketplace currencies](https://faq.rollercoin.com/rollercoin/f.a.q./marketplace/4.-can-i-buy-and-sell-for-other-cryptocurrencies) · [What is RLT?](https://faq.rollercoin.com/rollercoin/f.a.q./basics/10.-what-is-rlt).
-    source_label: League FAQ
-    source_url: https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues
-  - id: field-check-2
-    label: Research checked · 23 Dec 2026
-    nav: An alternative to compare
-    title: A second mining game needs its own withdrawal check.
-    body: SolFarmer describes a browser mining simulator with game equipment and SOL
-      rewards. That makes it a candidate for comparison, not a verified alternative
-      source of income. Before comparing any starter output with RollerCoin, I’d need
-      the current withdrawal minimum, fees and a matching receiving transaction. No
-      SolFarmer payout was tested here.
-    source_label: SolFarmer’s description of the simulation
-    source_url: https://www.solfarmer.io/solana-mining-game
+
+    [Marketplace currencies](https://faq.rollercoin.com/rollercoin/f.a.q./marketplace/4.-can-i-buy-and-sell-for-other-cryptocurrencies)
+    · [What is RLT?](https://faq.rollercoin.com/rollercoin/f.a.q./basics/10.-what-is-rlt).'
+  source_label: League FAQ
+  source_url: https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: An alternative to compare
+  title: A second mining game needs its own withdrawal check.
+  body: SolFarmer describes a browser mining simulator with game equipment and SOL rewards. That makes
+    it a candidate for comparison, not a verified alternative source of income. Before comparing any starter
+    output with RollerCoin, I’d need the current withdrawal minimum, fees and a matching receiving transaction.
+    No SolFarmer payout was tested here.
+  source_label: SolFarmer’s description of the simulation
+  source_url: https://www.solfarmer.io/solana-mining-game

@@ -46,9 +46,9 @@
   steps:
     - title: My budget
       heading: "Where do I want people to go?"
-      detail: "I can spend Blocks on an ad instead of another miner. I’ve promoted Mein PPC, Rotate4All and LeadsLeap. I pick one destination so I know where to look after the ad runs."
+      detail: "I can spend Blocks on an ad instead of another miner. I’ve promoted Mein PPC and LeadsLeap. I pick one destination so I know where to look after the ad runs."
       image: /assets/loop-diagrams/budget.svg
-      alt: "An ad budget in Blocks points to a single chosen destination, such as Mein PPC, Rotate4All or LeadsLeap."
+      alt: "An ad budget in Blocks points to a single chosen destination, such as Mein PPC or LeadsLeap."
       caption: "One campaign, one destination. That way I know where to check."
       url: /earning/one-game-two-crypto-loops.html#the-miningblocks-ad-test
       action: Read about the ad I ran

@@ -2,7 +2,7 @@
 layout: default
 evidence: traffic_test
 title: "LeadsLeap Credit Ads: how I check where visits come from"
-description: "How I use LeadsLeap Credit Ads, Mein PPC and Rotate4All and keep ad views separate from visits and signups."
+description: "How I use LeadsLeap Credit Ads, Mein PPC and keep ad views separate from visits and signups."
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops
@@ -23,13 +23,13 @@ I use <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">Lead
 
 ![My LeadsLeap dashboard with the advertising and email tools in the same account.]({{ '/assets/two-loops/leadsleap-dashboard.webp' | relative_url }})
 
-For traffic, I've used ads on <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> and paid to click walls like <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet</a>. I've also tried <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a> and Rotate4All. With a paid link, eligible visits can count toward earnings without a visitor signing up. A qualifying referral is a different outcome. I check what the destination permits before spending credits on either.
+For traffic, I've used ads on <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> and paid to click walls like <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet</a>. I've also tried <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>. With a paid link, eligible visits can count toward earnings without a visitor signing up. A qualifying referral is a different outcome. I check what the destination permits before spending credits on either.
 
 ### Pick the destination before the ad
 
 There are two reasons I'd send someone to a page. If it's one of my own guides, I want a person who has the question that guide answers. For instance, I'd send someone who wants to check a MiningBlocks payout to the withdrawal guide, not to a homepage where they have to look for it. If I ask them to join an email list, that's optional and I count that separately. LeadsLeap fits here because the page and email tools matter to me, not just the traffic.
 
-If I'm testing a paid link, I want to know whether the destination counts any of those visits for payment. That's how I think about a Mein PPC or Rotate4All test. Before using a traffic source, I check that the destination actually allows it. An ad being cheap doesn't make the traffic eligible, and credits for another ad are not the same as money I can withdraw.
+If I'm testing a paid link, I want to know whether the destination counts any of those visits for payment. That's how I think about a paid-to-promote test. Before using a traffic source, I check that the destination actually allows it. An ad being cheap doesn't make the traffic eligible, and credits for another ad are not the same as money I can withdraw.
 
 ## What I count
 

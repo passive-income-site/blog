@@ -1,83 +1,95 @@
----
 hero:
-  image: "/assets/evidence/film-393.webp"
-  alt: Actual walkthrough frame showing the MiningBlocks box selection.
-  label: MiningBlocks · 6:33
-  note: Different boxes on the same screen. Picking one isn’t the same as knowing
-    what’s inside.
-  video_url: https://youtu.be/dvf2df40z-Q?t=393
-intro: 'When I open the game, I’d rather start with something I can actually do than
-  compare my setup with a player who’s had years to build theirs. Here’s the order
-  I use: read one task, check the reward, then decide whether I even want to sell.'
+  image: /assets/evidence/review-miningblocks-owner-2026-miningblocks-dashboard.webp
+  alt: Original MiningBlocks dashboard showing mining power, coin balances and internal Blocks
+  label: MiningBlocks · 17 Nov 2026
+  note: My dashboard as published on 17 Nov 2026. A coin balance is not a received payout.
+  video_url: https://youtu.be/dvf2df40z-Q?t=386
+intro: 'When I open the game, I’d rather start with something I can actually do than compare my setup
+  with a player who’s had years to build theirs. Here’s the order I use: read one task, check the reward,
+  then decide whether I even want to sell.'
 sections:
 - id: task-before-box
   label: 01 / Pick one task
   title: The target and the reward are different columns.
-  body: The first task in this <a href="https://miningblocks.club/?Referral=112280"
-    rel="sponsored nofollow">MiningBlocks</a> capture asks for five faucet claims.
-    Its progress reads 0/5. That tells me what to do, not that I’ve earned what’s
-    in the reward column. I look for a task I already want to do before chasing a
-    box. Manual claims still need my time, even if my rig is running while I’m elsewhere.
-  image: "/assets/evidence/tasks.webp"
+  body: The first task in this <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a>
+    capture asks for five faucet claims. Its progress reads 0/5. That tells me what to do, not that I’ve
+    earned what’s in the reward column. I look for a task I already want to do before chasing a box. Manual
+    claims still need my time, even if my rig is running while I’m elsewhere.
+  image: /assets/evidence/tasks.webp
   alt: Task rows show required actions, rewards, progress and Not Completed Yet.
-  caption: 'Read the first task left to right: claim five times → listed reward →
-    0/5 → not completed.'
+  caption: 'Read the first task left to right: claim five times → listed reward → 0/5 → not completed.'
   source_url: https://youtu.be/dvf2df40z-Q?t=386
   source_label: Watch at 6:26
+  callouts:
+  - label: 1 / Task
+    text: Five faucet claims; the other rows show offerwalls and crafting.
+  - label: 2 / Reward
+    text: Read the listed reward and possible box chance.
+  - label: 3 / Progress
+    text: '0/5 and Not Completed Yet: no completed claim on the shown row.'
 - id: box-odds
   label: 02 / Open the box
-  title: "“View chances” comes before “open.”"
-  body: The box cards offer a way to view chances. That’s useful when I’m comparing
-    boxes, but I still wait to see what actually drops. A material might be more useful
-    for another task than for sale; a miner might be worth keeping if it improves
-    the rig. Those are decisions I can only make with the item in hand.
-  image: "/assets/evidence/boxes.webp"
-  alt: MiningBlocks grid of different box types with Open and View Chances buttons.
+  title: Read “View Rewards” before buying a box.
+  body: The archived box cards show BUY and VIEW REWARDS. Inspect the possible rewards before deciding
+    whether to buy. That’s useful when I’m comparing boxes, but I still wait to see what actually drops.
+    A material might be more useful for another task than for sale; a miner might be worth keeping if
+    it improves the rig. Those are decisions I can only make with the item in hand.
+  image: /assets/evidence/boxes.webp
+  alt: MiningBlocks grid of different box types with BUY and VIEW REWARDS buttons.
   caption: A menu of possible boxes, not a record of what dropped from one.
   source_url: https://youtu.be/dvf2df40z-Q?t=393
   source_label: Watch at 6:33
+  callouts:
+  - label: BUY
+    text: A box has a purchase cost.
+  - label: VIEW REWARDS
+    text: Read the possible contents before choosing whether to buy.
 - id: read-currency
   label: 03 / Compare like with like
   title: Same marketplace. Different currency.
-  body: When I look up a similar item, I read the unit beside “Buy for.” This individual
-    listing in the video uses a crypto icon. Other listings use Blocks. I wouldn’t
-    take a large looking number in one currency as a better offer in the other. And
-    the price on either button still needs a buyer.
-  image: "/assets/evidence/solana.webp"
-  alt: One marketplace row with stats, required level, card power bonus and a buy
-    price in crypto.
-  caption: A listing close-up from the crypto chapter. There is no completed sale
-    in the image.
+  body: When I look up a similar item, I read the unit beside “Buy for.” This individual listing in the
+    video uses a crypto icon. Other listings use Blocks. I wouldn’t take a large looking number in one
+    currency as a better offer in the other. And the price on either button still needs a buyer.
+  image: /assets/evidence/solana.webp
+  alt: One marketplace row with stats, required level, card power bonus and a buy price in crypto.
+  caption: A listing close-up from the crypto chapter. There is no completed sale in the image.
   source_url: https://youtu.be/dvf2df40z-Q?t=374
   source_label: Watch at 6:14
   callouts:
   - label: If I keep it
     text: I can use the miner in my setup.
   - label: If I list it
-    text: I record proceeds only after a sale. A sale in Blocks could fund an ad without
-      a crypto withdrawal.
+    text: I record proceeds only after a sale. A sale in Blocks could fund an ad without a crypto withdrawal.
 - id: field-check-1
   label: Research checked · 23 Dec 2026
   nav: Check the item
-  title: Don’t price a box as though it has already dropped a miner.
-  body: |-
-    The useful order is task completed, reward received, then decision to keep or sell. The marketplace photo in my published write-up helps because the price has a unit beside it. A Blocks listing and a crypto listing do not give me interchangeable proceeds. I would log the actual sale currency, not a guess made before opening the box.
-
-    [Author’s public article archive](https://www.publish0x.com/why-opportunities-are-leaving-pakistan).
-  source_label: Read MiningBlocks’ terms
-  source_url: https://miningblocks.club/Misc/TermsOfService
-  image: "/assets/evidence/edition-dec2026-publish0x-miningblocks-evidence.webp"
-  alt: Passage from the author’s Publish0x article beside a MiningBlocks marketplace
-    screenshot.
-  caption: Archived article footage, November 2026. The screen shows listings and
-    asking prices rather than completed trades.
+  title: What the three values in my dashboard do.
+  body: Power belongs to the rig. The ETH tile displays its own supported coin balance, and the Blocks
+    tile offers the market / store. Only an eligible completed coin withdrawal belongs in the receiving
+    wallet.
+  source_label: My original 17 Nov 2026 article
+  source_url: https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog
+  image: /assets/evidence/review-miningblocks-owner-2026-mining-power-blocks-wallet.webp
+  alt: 'Three distinct dashboard entries: mining power, ETH balance, Blocks balance'
+  caption: 'Owner’s historical dashboard row: 59.5276 GH/s, 0.00000325 ETH, 22.50584731 Blocks. Not three
+    types of wallet money.'
+  callouts:
+  - label: Power
+    text: Mining capacity.
+  - label: Eligible coin balance
+    text: Separate coin tile with its withdrawal controls.
+  - label: Blocks
+    text: Internal balance with Market Place and Store buttons.
 - id: field-check-2
   label: Research checked · 23 Dec 2026
   nav: Compare currencies
   title: RLT is a different kind of sale again.
-  body: |-
-    The similar looking buy buttons in RollerCoin’s marketplace settle in RLT. Even when a buyer takes a listing, the seller has an in-game balance, not a crypto withdrawal. To compare these games honestly, I write the currency beside the price on both sides and leave unsold listings out of the earnings column.
+  body: 'The similar looking buy buttons in RollerCoin’s marketplace settle in RLT. Even when a buyer
+    takes a listing, the seller has an in-game balance, not a crypto withdrawal. To compare these games
+    honestly, I write the currency beside the price on both sides and leave unsold listings out of the
+    earnings column.
 
-    [What is RLT?](https://faq.rollercoin.com/rollercoin/f.a.q./basics/10.-what-is-rlt).
+
+    [What is RLT?](https://faq.rollercoin.com/rollercoin/f.a.q./basics/10.-what-is-rlt).'
   source_label: Marketplace currencies
   source_url: https://faq.rollercoin.com/rollercoin/f.a.q./marketplace/4.-can-i-buy-and-sell-for-other-cryptocurrencies

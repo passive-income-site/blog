@@ -1,106 +1,112 @@
 hero:
-  title: "What keeps earning when I log off?"
-  label: "Start here / The work and the reward"
+  title: What keeps earning when I log off?
+  label: Start here / The work and the reward
   image: /beginner-passive-poster.svg
-  alt: "Editorial illustration comparing an upfront setup with a reward that could arrive later, next to a separate payout check."
-  note: "Write it or build it first. The part that can carry on comes later."
-intro: >-
-  When I say passive income, I mean something I already made or set up can earn
-  while I’m doing something else. I still have to write the guide, build the rig
-  or check the payout. Here’s how I tell which part is which, using the things I
-  actually work on.
+  alt: Editorial illustration comparing an upfront setup with a reward that could arrive later, next to
+    a separate payout check.
+  note: Write it or build it first. The part that can carry on comes later.
+intro: When I say passive income, I mean something I already made or set up can earn while I’m doing something
+  else. I still have to write the guide, build the rig or check the payout. Here’s how I tell which part
+  is which, using the things I actually work on.
 sections:
-  - id: pick-writing
-    label: "Writing / Publish0x"
-    nav: "Write once"
-    title: "The post can keep finding readers."
-    body: >-
-      This is a post I wrote to explain what I was looking at in RollerCoin. A
-      reader can find it after I’ve moved on to the next video and might leave a
-      tip. I don't need to write a new version for that reader. The work I did
-      before I published it is still work, and the screenshot doesn’t say the
-      post earned anything.
-    image: /assets/evidence/published-note.webp
-    alt: "Capture of the creator’s article, showing the introduction and the My RollerCoin Freon setup section."
-    caption: "The written companion seen in my platform footage. It shows what I published, not any payout."
-    source_url: /rollercoin/passive-income-experiments.html
-    source_label: "Read the companion article"
-    callouts:
-      - label: "Start with one detail"
-        text: "What would you pause the video to look at? Explain that instead of writing a second script."
-      - label: "Keep the result separate"
-        text: "A published article is proof you made something, not proof it earned."
-    details_label: "Try it on your own"
-    details: >-
-      Pick something you did this week. Write down the first question you had and
-      how you answered it. Add a screenshot only if it helps somebody check the
-      same thing. [See my notes on making a guide from a
-      video](../growth-video-into-a-blog.html).
-  - id: pick-game
-    label: "Games / MiningBlocks"
-    nav: "Try one task"
-    title: "The rig can run. The trade still needs me."
-    body: >-
-      I can let a setup I’ve already built collect game rewards in the
-      background. But opening a box and deciding what to do with the reward are
-      things I still have to sit down and do. The box screen shows options, not
-      a promise that the next one gives me a valuable miner.
-    image: /assets/two-loops/miningblocks-boxes.webp
-    alt: "MiningBlocks box screen with a grid of different reward boxes."
-    caption: "An account screenshot of available boxes. The contents aren't known from this screen."
-    source_url: /earning/miningblocks-tasks-boxes-marketplace.html
-    source_label: "See what I do after a box opens"
-    callouts:
-      - label: "One task first"
-        text: "See what you actually get before thinking about upgrades."
-      - label: "A listing isn't a sale"
-        text: "If you get a miner, check what it adds to your rig before comparing asking prices."
-  - id: pick-wallet
-    label: "Payment / FaucetPay"
-    nav: "Check a payout"
-    title: "A wallet receipt answers a different question."
-    body: >-
-      When I have a withdrawal to check, I go to the receiving history, not the
-      FaucetPay catalog. The catalog lists faucets I can visit. It's useful for
-      finding a faucet, but it doesn’t show what I received from MiningBlocks.
-      Matching my withdrawal to the amount and coin received tells me whether I
-      can count that payout toward another project.
-    image: /assets/two-loops/faucetpay-catalog.webp
-    alt: "FaucetPay faucet catalog with rows of services and outbound controls, not a wallet receipt."
-    caption: "The catalog from my walkthrough. These listings are not my incoming payments."
-    source_url: /earning/faucetpay-dutchycorp-payout-route.html
-    source_label: "Follow the actual withdrawal checks"
-    callouts:
-      - label: "Sending side"
-        text: "Write down the coin, amount and any reference for the request."
-      - label: "Receiving side"
-        text: "Count what you can match in the history. Moving it elsewhere doesn’t earn it twice."
-  - id: field-check-1
-    label: Research checked · 23 Dec 2026
-    nav: Compare publishing
-    title: A published title is evidence of work, not of payment.
-    body: |-
-      Here are four titles that can still be found after the games are closed. That is the part of writing that can carry forward. Publish0x describes a platform-funded tipping system, not a fee for each view. To evaluate the writing as income, I would need the tip record as well as the post itself.
+- id: pick-writing
+  label: Writing / Publish0x
+  nav: Write once
+  title: The post can keep finding readers.
+  body: This is a post I wrote to explain what I was looking at in RollerCoin. A reader can find it after
+    I’ve moved on to the next video and might leave a tip. I don't need to write a new version for that
+    reader. The work I did before I published it is still work, and the screenshot doesn’t say the post
+    earned anything.
+  image: /assets/evidence/published-note.webp
+  alt: Capture of the creator’s article, showing the introduction and the My RollerCoin Freon setup section.
+  caption: The written companion seen in my platform footage. It shows what I published, not any payout.
+  source_url: /rollercoin/passive-income-experiments.html
+  source_label: Read the companion article
+  callouts:
+  - label: Start with one detail
+    text: What would you pause the video to look at? Explain that instead of writing a second script.
+  - label: Keep the result separate
+    text: A published article is proof you made something, not proof it earned.
+  details_label: Try it on your own
+  details: Pick something you did this week. Write down the first question you had and how you answered
+    it. Add a screenshot only if it helps somebody check the same thing. [See my notes on making a guide
+    from a video](../growth-video-into-a-blog.html).
+- id: pick-game
+  label: Games / MiningBlocks
+  nav: Try one task
+  title: The rig can run. The trade still needs me.
+  body: I can let a setup I’ve already built collect game rewards in the background. But opening a box
+    and deciding what to do with the reward are things I still have to sit down and do. The box screen
+    shows options, not a promise that the next one gives me a valuable miner.
+  image: /assets/two-loops/miningblocks-boxes.webp
+  alt: MiningBlocks box screen with a grid of different reward boxes.
+  caption: An account screenshot of available boxes. The contents aren't known from this screen.
+  source_url: /earning/miningblocks-tasks-boxes-marketplace.html
+  source_label: See what I do after a box opens
+  callouts:
+  - label: One task first
+    text: See what you actually get before thinking about upgrades.
+  - label: A listing isn't a sale
+    text: If you get a miner, check what it adds to your rig before comparing asking prices.
+- id: pick-wallet
+  label: Payment / FaucetPay
+  nav: Check a payout
+  title: A wallet receipt answers a different question.
+  body: When I have a withdrawal to check, I go to the receiving history, not the FaucetPay catalog. The
+    catalog lists faucets I can visit. It's useful for finding a faucet, but it doesn’t show what I received
+    from MiningBlocks. Matching my withdrawal to the amount and coin received tells me whether I can count
+    that payout toward another project.
+  image: /assets/two-loops/faucetpay-catalog.webp
+  alt: FaucetPay faucet catalog with rows of services and outbound controls, not a wallet receipt.
+  caption: The catalog from my walkthrough. These listings are not my incoming payments.
+  source_url: /earning/faucetpay-dutchycorp-payout-route.html
+  source_label: Follow the actual withdrawal checks
+  callouts:
+  - label: Sending side
+    text: Write down the coin, amount and any reference for the request.
+  - label: Receiving side
+    text: Count what you can match in the history. Moving it elsewhere doesn’t earn it twice.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Compare publishing
+  title: A published title is evidence of work, not of payment.
+  body: 'Here are four titles that can still be found after the games are closed. That is the part of
+    writing that can carry forward. Publish0x describes a platform-funded tipping system, not a fee for
+    each view. To evaluate the writing as income, I would need the tip record as well as the post itself.
 
-      [Author rules](https://www.publish0x.com/page/rules).
-    source_label: Tipping explained
-    source_url: https://www.publish0x.com/page/how-it-works
-    image: "/assets/evidence/edition-dec2026-publish0x-archive.webp"
-    alt: Original public Publish0x author profile showing four published articles with
-      titles and dates.
-    caption: Author archive, late November 2026. These published titles are evidence
-      of work completed, not a record of payouts.
-  - id: field-check-2
-    label: Research checked · 23 Dec 2026
-    nav: Compare receipts
-    title: This is what a received payment looks like.
-    body: |-
-      The cropped row belongs to Mein.PPC. It answers a narrow question: was that payment recorded on the receiving side? I would never reuse it as evidence that another site paid. When comparing microtask platforms, start with the actual currency and method; for instance, JumpTask changed from its old JMPT workflow to platform credits and method-specific minimums. I haven’t tested those current options in Pakistan.
 
-      [JumpTask’s updated payout thresholds](https://support.jumptask.io/hc/en-gb/articles/30686627186076-Withdrawal-thresholds-and-minimums).
-    source_label: Withdrawal help
-    source_url: https://faq.faucetpay.io/knowledge-base/how-can-i-withdraw-my-earnings/
-    image: "/assets/evidence/incoming-detail.webp"
-    alt: A cropped incoming FaucetPay payment row from Mein.PPC.
-    caption: 'Historic Mein.PPC payment, 0.2844 USDT. The sender matters: this row does
-      not establish a MiningBlocks payout.'
+    [Author rules](https://www.publish0x.com/page/rules).'
+  source_label: Tipping explained
+  source_url: https://www.publish0x.com/page/how-it-works
+  image: /assets/evidence/edition-dec2026-publish0x-archive.webp
+  alt: Original public Publish0x author profile showing four published articles with titles and dates.
+  caption: Author archive, late November 2026. These published titles are evidence of work completed,
+    not a record of payouts.
+  callouts:
+  - label: Published work
+    text: A useful article can remain discoverable after writing.
+  - label: Contribution
+    text: The effort is in the useful post before any reward.
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: Compare receipts
+  title: This is what a received payment looks like.
+  body: 'The cropped row belongs to Mein.PPC. It answers a narrow question: was that payment recorded
+    on the receiving side? I would never reuse it as evidence that another site paid. When comparing microtask
+    platforms, start with the actual currency and method; for instance, JumpTask changed from its old
+    JMPT workflow to platform credits and method-specific minimums. I haven’t tested those current options
+    in Pakistan.
+
+
+    [JumpTask’s updated payout thresholds](https://support.jumptask.io/hc/en-gb/articles/30686627186076-Withdrawal-thresholds-and-minimums).'
+  source_label: Withdrawal help
+  source_url: https://faq.faucetpay.io/knowledge-base/how-can-i-withdraw-my-earnings/
+  image: /assets/evidence/incoming-detail.webp
+  alt: A cropped incoming FaucetPay payment row from Mein.PPC.
+  caption: 'Historic Mein.PPC payment, 0.2844 USDT. The sender matters: this row does not establish a
+    MiningBlocks payout.'
+  callouts:
+  - label: Named sender
+    text: The receiving record shows Mein.PPC.
+  - label: Wallet credit
+    text: 0.2844 USDT in this archived example.

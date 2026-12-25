@@ -19,9 +19,9 @@ Suppose I open a box and a miner drops. My first question isn’t “How much di
 
 ## Starting with advertising
 
-I actually tried the ad side of <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> without waiting for my rig to get bigger. The example in my video was about **0.2 Blocks for 1,000 ad views**. I've used those ads for <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>, Rotate4All, faucets and <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap</a>. The point was to put a link in front of people and see what happened, not to call a thousand views a thousand referrals. Look at the price on your own campaign screen before you run it.
+I actually tried the ad side of <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> without waiting for my rig to get bigger. The example in my video was about **0.2 Blocks for 1,000 ad views**. I've used those ads for <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>, faucets and <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap</a>. The point was to put a link in front of people and see what happened, not to call a thousand views a thousand referrals. Look at the price on your own campaign screen before you run it.
 
-I spend Blocks *inside* the game for those ads. When I want to withdraw crypto instead, I check the incoming payment in <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay</a>. [My withdrawal went through. Where do I look?]({{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }})
+I spend Blocks *inside* the game for those ads. When I want to withdraw crypto instead, I check the incoming payment in <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay</a>. [Checking a withdrawal? Match the sender and amount.]({{ '/earning/faucetpay-dutchycorp-payout-route.html' | relative_url }})
 
 ## Build the setup over time
 

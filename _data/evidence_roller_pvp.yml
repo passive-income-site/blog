@@ -1,61 +1,67 @@
 hero:
-  title: "Three characters on one battlefield."
-  label: "RollerCoin / PvP first look"
+  title: Three characters on one battlefield.
+  label: RollerCoin / PvP first look
   image: /archive-pvp-84.webp
-  alt: "Three characters shown together in the Roller PvP demonstration."
-  note: "The team's Black Friday stream footage as shown in my recap."
+  alt: Three characters shown together in the Roller PvP demonstration.
+  note: The team's Black Friday stream footage as shown in my recap.
   video_url: https://youtu.be/i3IF09wijcM
-intro: >-
-  I normally talk about the mining side. The PvP demo was the part of the 24
-  hour stream that made me stop and see what else the team was trying.
+intro: I normally talk about the mining side. The PvP demo was the part of the 24 hour stream that made
+  me stop and see what else the team was trying.
 sections:
-  - id: read-the-demo
-    label: "The demo / At 1:24"
-    title: "Watch the three characters, not the mining power."
-    image: /archive-pvp-84.webp
-    alt: "Character lineup from the PvP demo."
-    caption: "The lineup is what the footage shows; this isn’t a report of how a match played on my account."
-    body: >-
-      Seeing three characters lined up made the mode easier to understand than
-      a list of planned features. The thing I wanted to try was how it felt
-      to manage all three, not whether I could raise my mining power again.
-    source_url: https://youtu.be/i3IF09wijcM?t=84
-    source_label: "Watch that part of the demo at 1:24"
-    callouts:
-      - label: "Shown"
-        text: "Three characters in the stream's lineup."
-      - label: "Still open"
-        text: "How the controls and decisions feel in a match."
-  - id: read-the-roadmap
-    label: "The roadmap / At 1:39"
-    title: "A roadmap tells you what they wanted to add."
-    image: /archive-pvp-99.webp
-    alt: "Roadmap slide displayed during the RollerCoin Black Friday livestream."
-    caption: "The team’s slide from the stream, not a list of features tested for this article."
-    body: >-
-      I keep the slide next to the demo so it’s clear which part I saw in action
-      and which part was still a plan. If I’m checking on one feature later,
-      I look for it in the game or a release update instead of using the old
-      roadmap as proof it shipped.
-    source_url: https://youtu.be/i3IF09wijcM?t=99
-    source_label: "See the roadmap as presented at 1:39"
-  - id: field-check-1
-    label: Research checked · 23 Dec 2026
-    nav: Check what shipped
-    title: An expedition ability is not proof that PvP went live.
-    body: |-
-      The stream footage above shows a PvP demo. By contrast, the later Krampus announcement gives precise rules for an expedition ability: the highest Fast Track tier cuts the next expedition from 30 hours to three in the official example, without raising survival chances. That is evidence for expeditions, not confirmation that a roadmap feature is playable.
+- id: read-the-demo
+  label: The demo / At 1:24
+  title: Watch the three characters, not the mining power.
+  image: /archive-pvp-84.webp
+  alt: Character lineup from the PvP demo.
+  caption: The lineup is what the footage shows; this isn’t a report of how a match played on my account.
+  body: Seeing three characters lined up made the mode easier to understand than a list of planned features.
+    The thing I wanted to try was how it felt to manage all three, not whether I could raise my mining
+    power again.
+  source_url: https://youtu.be/i3IF09wijcM?t=84
+  source_label: Watch that part of the demo at 1:24
+  callouts:
+  - label: Shown
+    text: Three characters in the stream's lineup.
+  - label: Still open
+    text: How the controls and decisions feel in a match.
+- id: read-the-roadmap
+  label: The roadmap / At 1:39
+  title: A roadmap tells you what they wanted to add.
+  image: /archive-pvp-99.webp
+  alt: Roadmap slide displayed during the RollerCoin Black Friday livestream.
+  caption: The team’s slide from the stream, not a list of features tested for this article.
+  body: I keep the slide next to the demo so it’s clear which part I saw in action and which part was
+    still a plan. If I’m checking on one feature later, I look for it in the game or a release update
+    instead of using the old roadmap as proof it shipped.
+  source_url: https://youtu.be/i3IF09wijcM?t=99
+  source_label: See the roadmap as presented at 1:39
+  callouts:
+  - label: Announcement
+    text: The team presentation describes intended features.
+  - label: Playable feature
+    text: Check the current game before promising an announced feature already works.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Check what shipped
+  title: An expedition ability is not proof that PvP went live.
+  body: 'The stream footage above shows a PvP demo. By contrast, the later Krampus announcement gives
+    precise rules for an expedition ability: the highest Fast Track tier cuts the next expedition from
+    30 hours to three in the official example, without raising survival chances. That is evidence for
+    expeditions, not confirmation that a roadmap feature is playable.
 
-      [Winter season](https://rollercoin.com/blog/new-season-slope-to-the-top).
-    source_label: Christmas event rules
-    source_url: https://rollercoin.com/blog/meet-krampus-hamster
-  - id: field-check-2
-    label: Research checked · 23 Dec 2026
-    nav: Read the right stat
-    title: Mining power is not a PvP character stat.
-    body: |-
-      A league question should send me back to the power FAQ, not to the three-character lineup in this stream. Permanent power determines the mining league; the demo shows what was presented about a different mode on that date. There is no basis here to claim a specific PvP win rate or payout.
 
-      [Power types](https://faq.rollercoin.com/rollercoin/f.a.q./homepage/15.-what-types-of-the-power-there-are).
-    source_label: League FAQ
-    source_url: https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues
+    [Winter season](https://rollercoin.com/blog/new-season-slope-to-the-top).'
+  source_label: Christmas event rules
+  source_url: https://rollercoin.com/blog/meet-krampus-hamster
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: Read the right stat
+  title: Mining power is not a PvP character stat.
+  body: 'A league question should send me back to the power FAQ, not to the three-character lineup in
+    this stream. Permanent power determines the mining league; the demo shows what was presented about
+    a different mode on that date. There is no basis here to claim a specific PvP win rate or payout.
+
+
+    [Power types](https://faq.rollercoin.com/rollercoin/f.a.q./homepage/15.-what-types-of-the-power-there-are).'
+  source_label: League FAQ
+  source_url: https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues
