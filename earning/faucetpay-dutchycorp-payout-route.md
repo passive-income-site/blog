@@ -1,8 +1,8 @@
 ---
 layout: default
 evidence: payout_route
-title: "MiningBlocks withdrawal to FaucetPay: how I check what arrived"
-description: "How I check a MiningBlocks withdrawal to FaucetPay before deciding whether to fund a DutchyCorp faucet campaign."
+title: "Who sent my FaucetPay payment? A Mein.PPC receipt and the MiningBlocks route"
+description: "How I read my historical Mein.PPC receipt in FaucetPay, and what records I would need to confirm a MiningBlocks withdrawal."
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops

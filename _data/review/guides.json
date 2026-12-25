@@ -1,0 +1,2187 @@
+[
+  {
+    "id": "miningblocks",
+    "name": "MiningBlocks",
+    "group": "games",
+    "type": "Virtual mining",
+    "accent": "#ffce65",
+    "mark": "/assets/platform-marks/miningblocks.png",
+    "cover": "review-miningblocks-owner-2026-miningblocks-dashboard.webp",
+    "hook": "Task to miner. Then what?",
+    "title": "MiningBlocks: from the first task to your first miner",
+    "intro": "MiningBlocks is a simulated browser mining game with a player market. Start by activating space, a power supply and a miner, then join a mining pool. You can also complete tasks to collect resources or items and trade them with other players. The game simulates mining; your laptop is not mining cryptocurrency for it.",
+    "start": "Starter miner and power supply are advertised. Activate space, supply and miner, then choose a pool. Daily tasks and offerwalls take active work.",
+    "earned": "Items, mining power, internal Blocks and separately supported crypto",
+    "route": [
+      "Activate the rig and join a pool",
+      "Do optional tasks or obtain gear",
+      "Keep it or list it",
+      "If sold: Blocks or supported crypto"
+    ],
+    "facts": [
+      [
+        "Withdrawable",
+        "Supported crypto only; Blocks are internal game currency."
+      ],
+      [
+        "Published pool coin icons",
+        "TRX, XTZ, ETH, ADA, LTC, DOGE, SOL and POL at the public introduction. Check each asset’s withdrawal availability separately."
+      ],
+      [
+        "Threshold",
+        "The official terms require a minimum and account level. Exact amount and level not stated there."
+      ],
+      [
+        "Destination / fee",
+        "Check the current coin, destination and net amount in the withdrawal panel; no current account quote available."
+      ],
+      [
+        "Last checked",
+        "Walkthrough images are archived; public withdrawal terms checked 25 Dec 2026."
+      ]
+    ],
+    "story": [
+      [
+        "Set up the miner and choose a pool",
+        "The official introduction explains the first four steps: activate space, a power supply and a miner, then choose a pool. Pools compete for a block every 30 minutes; the winner splits rewards by member contribution. This is different from daily tasks and third-party offers. You choose a coin pool; not every mineable coin necessarily supports withdrawals.",
+        "review-miningblocks-owner-2026-miningblocks-dashboard.webp",
+        "My earlier MiningBlocks dashboard, 17 Nov 2026. Shows types of balances, not the actual first rig or pool selector.",
+        [
+          "59.5276 GH/s: mining power; Inventory button",
+          "Separate coin balances: Withdraw or Exchange controls when available",
+          "22.50584731 Blocks: Market Place and Store controls"
+        ]
+      ],
+      [
+        "Read three different kinds of value",
+        "The same dashboard shows my mining power (59.5276 GH/s), 0.00000325 ETH on the platform and 22.50584731 Blocks. The ETH tile has a Withdraw button; the Blocks tile points to Market Place / Store. An eligible coin withdrawal is different from buying game items with Blocks. These are the recorded values on 17 November 2026, not today’s income.",
+        "review-miningblocks-owner-2026-mining-power-blocks-wallet.webp",
+        "Focused original dashboard row from my 17 Nov 2026 Publish0x article",
+        [
+          "Mining power: 59.5276 GH/s",
+          "ETH: 0.00000325, WITHDRAW / EXCHANGE",
+          "Internal Blocks: 22.50584731, MARKET PLACE / STORE"
+        ],
+        [
+          [
+            "1",
+            0,
+            0,
+            31,
+            100
+          ],
+          [
+            "2",
+            34,
+            0,
+            31,
+            100
+          ],
+          [
+            "3",
+            67,
+            0,
+            32,
+            100
+          ]
+        ]
+      ],
+      [
+        "Read a task before doing it",
+        "Look across the daily task row. Five faucet claims is the target; 0/5 means none completed. The other rows ask for 30 offerwall offers and crafting one miner. An offerwall is a provider’s list of offers. Completing one can result in a credit if the provider confirms it; a reversed or rejected credit is possible under the terms.",
+        "tasks.webp",
+        "Actual daily-task screenshot, archived walkthrough",
+        [
+          "TASK: what you do",
+          "REWARD: 0.00035 cube icon, 3 coin icon, 5.40% gift chance. Units require the current account.",
+          "PROGRESS: 0/5. Nothing completed in this row."
+        ],
+        [
+          [
+            "1",
+            1,
+            0,
+            34,
+            30
+          ],
+          [
+            "2",
+            35,
+            0,
+            24,
+            30
+          ],
+          [
+            "3",
+            60,
+            0,
+            39,
+            30
+          ]
+        ]
+      ],
+      [
+        "A box and its rewards",
+        "A box is a possible route to an item. Tap View Rewards to inspect the possible contents before buying. If it drops a miner, decide whether to keep it in your rig or list it.",
+        "boxes.webp",
+        "Actual box menu; not a completed drop",
+        [
+          "BUY: shown with a cost",
+          "VIEW REWARDS: inspect possible contents first"
+        ]
+      ],
+      [
+        "Choose what happens to a miner",
+        "Keeping the miner may add game power. Listing it is an offer to sell, not a completed sale. I check the currency, space/power requirements and any minimum before making a choice.",
+        "market.webp",
+        "Actual historical marketplace",
+        [
+          "Miner + stats",
+          "Requirements",
+          "Buy price and sale currency"
+        ]
+      ],
+      [
+        "What can Blocks pay for?",
+        "Blocks are useful inside the platform: I used them for ads. My older walkthrough quoted roughly 0.2 Blocks per 1,000 ad views for that example. The ad counter records delivery, not signup or earnings.",
+        "ad.webp",
+        "Historical ad campaign panel",
+        [
+          "Budget / views delivered",
+          "Destination visits and conversions require separate records"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "Official MiningBlocks introduction",
+        "https://miningblocks.club/assets/"
+      ],
+      [
+        "My 17 Nov 2026 original platform article",
+        "https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog"
+      ],
+      [
+        "MiningBlocks terms",
+        "https://miningblocks.club/Misc/TermsOfService"
+      ],
+      [
+        "Task, box and marketplace walkthrough",
+        "/earning/miningblocks-tasks-boxes-marketplace.html"
+      ],
+      [
+        "One Game, Two Loops",
+        "/earning/one-game-two-crypto-loops.html"
+      ]
+    ],
+    "next": [
+      "/platform-faucetpay.html",
+      "How to read a receiving record"
+    ],
+    "card_intro": "Activate a rig, join a pool and trade game items.",
+    "card_reward": "Items, Blocks or supported coins",
+    "hero_image": "review-miningblocks-owner-2026-miningblocks-dashboard.webp",
+    "hero_caption": "My 17 Nov 2026 MiningBlocks dashboard as published on Publish0x. Mining power, internal Blocks and cryptocurrency balances are shown separately."
+  },
+  {
+    "id": "rollercoin",
+    "name": "RollerCoin",
+    "group": "games",
+    "type": "Virtual mining",
+    "accent": "#fa985a",
+    "mark": "/assets/platform-marks/rollercoin.png",
+    "cover": "review-rollercoin-flappy-rocket.webp",
+    "hook": "Power, pools and the payout",
+    "title": "RollerCoin: how playing games becomes mining power",
+    "intro": "RollerCoin mixes casual minigames, miners and mining pools. I use it because the rig can contribute power after the play session, and I can decide which coin to mine. A beginner should understand power and pools before chasing a league or a limited-time miner.",
+    "start": "Create an account; casual gameplay and rewards take active time. Miners, upgrades and event costs can differ.",
+    "earned": "Temporary play power, miner power, bonus percentage, RLT or supported coin rewards",
+    "route": [
+      "Play / obtain a miner",
+      "Increase power",
+      "Allocate power to a pool",
+      "Accumulate a supported coin"
+    ],
+    "facts": [
+      [
+        "Withdrawable",
+        "Eligible cryptocurrency balance, not hashpower or a miner's list price."
+      ],
+      [
+        "Threshold",
+        "Coin-specific. Open the live withdrawal panel for the chosen asset."
+      ],
+      [
+        "Payment options",
+        "Wallet → coin → Withdraw. Use the supported address and network, and include XRP memo when required. Some coins may be mine/deposit-only. Check the actual withdrawal panel and email confirmation."
+      ],
+      [
+        "Last checked",
+        "Archived gameplay and calculator examples; current event details may change."
+      ]
+    ],
+    "story": [
+      [
+        "Play an actual round",
+        "Flappy Rocket is one of the official arcade games: guide the rocket through gaps in the obstacles. Playing can add temporary power. That is the starting point, before placing a miner or setting up a pool.",
+        "review-rollercoin-flappy-rocket.webp",
+        "Official game catalog gameplay: Flappy Rocket (obstacle dodger)",
+        [
+          "Rocket",
+          "Opening between red and green obstacles",
+          "Temporary gameplay power; actual round reward depends on the game"
+        ]
+      ],
+      [
+        "What you might get for winning",
+        "The official reward legend distinguishes eligible crypto, game currency, temporary power for 24 hours, battery and parts. Read the reward as its actual unit before comparing value. Availability depends on the round and game rules.",
+        "review-rollercoin-official-game-reward-legend.webp",
+        "Operator’s example list of possible win rewards",
+        [
+          "Possible crypto and game currency",
+          "GH/s for 24 hours, battery, parts"
+        ]
+      ],
+      [
+        "Place a permanent miner",
+        "A separate miner adds power while installed. The official Radiant Core shop card shows 60.000 PH/s, +8%, a 56.99 RLT list price and BUY. Compare power, bonus and asking price before deciding whether to buy. Those are official illustrated example values, not my current offer.",
+        "review-rollercoin-miner-card.webp",
+        "Official RollerCoin miner-card example, not owner purchase",
+        [
+          "60.000 PH/s example miner power",
+          "+8% example bonus",
+          "56.99 RLT example list price; BUY is not sale history"
+        ]
+      ],
+      [
+        "Choose which coin to mine",
+        "In My Power, use Edit My Power to redistribute shares among available coins. The official help describes a 12-hour wait before another redistribution. The pie chart allocates power; the percentage is not a payout.",
+        "review-rollercoin-power-split.webp",
+        "Official My Total Power and Edit My Power interface",
+        [
+          "Total power pie",
+          "Available coin shares",
+          "Edit My Power; reallocation cooldown"
+        ]
+      ],
+      [
+        "The pool and estimated reward",
+        "The calculator compares hypothetical daily rewards for different powers and coins. Pick a pool rather than assume every amount is the same asset. Record the coin that actually reaches your balance.",
+        "calculator-rows.webp",
+        "Historical calculator scenarios (not wallet history)",
+        [
+          "Each row compares a scenario and currency",
+          "An estimate is not a payment"
+        ]
+      ],
+      [
+        "Decide whether to upgrade",
+        "Before buying or burning miners I consider power left afterwards, marketplace price and the event window. Freon and league bonuses can change the comparison.",
+        "burn-market-frame.webp",
+        "Historical event decision",
+        [
+          "Find the miner and the asking price",
+          "Check any event time and upgrade cost"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "RollerCoin free-to-play setup",
+        "/rollercoin/my-free-to-play-setup.html"
+      ],
+      [
+        "Freon and league reset",
+        "/rollercoin/league-reset-freon-plan.html"
+      ],
+      [
+        "Before spending RLT",
+        "/guide-rollercoin-rlt.html"
+      ],
+      [
+        "Official website",
+        "https://rollercoin.com/"
+      ],
+      [
+        "Official arcade game catalog",
+        "https://rollercoin.com/bitcoin-games"
+      ],
+      [
+        "Official power allocation FAQ",
+        "https://faq.rollercoin.com/rollercoin/f.a.q./homepage/6.-how-to-mine-a-different-token-coin"
+      ],
+      [
+        "Official miner power FAQ",
+        "https://faq.rollercoin.com/rollercoin/f.a.q./homepage/10.-how-to-get-more-power"
+      ]
+    ],
+    "next": [
+      "/platform-miningblocks.html",
+      "Compare a different mining game"
+    ],
+    "card_intro": "Play minigames and allocate virtual miner power.",
+    "card_reward": "Pool rewards and in-game RLT",
+    "hero_image": "review-rollercoin-flappy-rocket.webp",
+    "hero_caption": "RollerCoin official Flappy Rocket gameplay example. Dodge the obstacles to play a round."
+  },
+  {
+    "id": "subterra",
+    "name": "Subterra",
+    "group": "games",
+    "type": "Virtual mining",
+    "accent": "#68e8dd",
+    "mark": "/assets/evidence/field-8d4ea041f9fe81cc.jpg",
+    "cover": "review-2026-12-25-subterra-first-day-official-guide.webp",
+    "hook": "Your starter miner runs in SUBT",
+    "title": "Subterra: get a starter miner and choose a coin pool",
+    "intro": "Subterra has a crystal-lit mine, minigames, quests and an idle miner. The first free Copper Miner begins in the SUBT pool. SUBT buys tools and other in-game items. If I want a withdrawable coin, I need to change which pool my miner uses.",
+    "start": "One account. Starter quest: hit rocks 15 times, claim the faucet once, win 3 minigames, watch 3 ads.",
+    "earned": "SUBT, ore and resources, or eligible cryptocurrency from supported coin pools",
+    "route": [
+      "Finish starter quest",
+      "Copper Miner starts in SUBT",
+      "Open Mining Room and select pool",
+      "Coin balance → withdrawal"
+    ],
+    "facts": [
+      [
+        "Crypto pools",
+        "LTC, SOL, XRP, DOGE and TRX."
+      ],
+      [
+        "FaucetPay",
+        "Minimum approximately US$0.02 equivalent for all five pools."
+      ],
+      [
+        "Direct wallet",
+        "Approximately US$1 equivalent (LTC, SOL, XRP, DOGE); XRP at least 1.5 XRP. Manual and 2% fee per FAQ."
+      ],
+      [
+        "Source / date",
+        "Public game guide and FAQ checked 25 Dec 2026; no AllPassive personal payment asserted."
+      ]
+    ],
+    "story": [
+      [
+        "Four tasks for the first Copper Miner",
+        "The official Your First Day panel lists four actions: hit rocks 15 times, claim the game currency (SUBT) once, win three minigames and watch three ads. After all four the guide says a free Copper Miner is placed automatically and starts in the SUBT pool. These are the published conditions, not our completed quest.",
+        "review-2026-12-25-subterra-first-day-official-guide.webp",
+        "Official Your First Day chapter, 25 Dec 2026.",
+        [
+          "15 rock hits / one SUBT claim",
+          "Three minigame wins / three ads",
+          "Free Copper Miner starts in SUBT pool."
+        ]
+      ],
+      [
+        "The game gives you a Copper Miner",
+        "The starter reward is the Copper Miner. It begins running in SUBT, where the share is a game resource. Use the Mining Room and change the pool if you want to build a supported coin balance. Additional miners come through the Forge and must be placed.",
+        "review-subterra-starter-miner.webp",
+        "Official starter-miner art from Subterra game guide",
+        [
+          "Copper Miner",
+          "First miner starts in SUBT",
+          "Choose a coin pool afterward"
+        ]
+      ],
+      [
+        "Pick what the miner actually mines",
+        "The official pools chapter shows five coin options: LTC, SOL, XRP, DOGE and TRX. SUBT is separate and bought/earned for the game economy. The guide describes simulated, ad-funded mining, rather than your own hardware performing blockchain mining. Choose a supported pool after checking your actual Miner/Mining Room screen.",
+        "review-2026-12-25-subterra-five-coin-pools-official-guide.webp",
+        "Official illustrated pool chapter, 25 Dec 2026. No signed-in active rig.",
+        [
+          "Five coin pool icons: LTC, SOL, XRP, DOGE, TRX.",
+          "Internal SUBT is separate from the coin balance.",
+          "Simulated mining: contribution and pool reward depend on operator rules."
+        ]
+      ],
+      [
+        "Build further mining equipment",
+        "The Forge preview shows where miners can be made. Mining materials are resources, while a different feature selects the pool your miner joins. Added miners need to be placed before they contribute.",
+        "review-subterra-forge-miner.webp",
+        "Official Forge interface from Subterra game guide",
+        [
+          "Forge ingredients",
+          "Miner available to place afterward"
+        ]
+      ],
+      [
+        "Choose FaucetPay or the direct wallet route",
+        "The official Getting Paid chapter says Wallet withdrawals to FaucetPay begin around US$0.02 equivalent for five coins. The direct route starts around US$1 with at least 1.5 XRP for XRP, a 2% direct fee and manual processing. The separate FAQ details supported direct coins. Use current account-side coin/network instructions before a request.",
+        "review-2026-12-25-subterra-payment-options-official-guide.webp",
+        "Official Getting Paid chapter, 25 Dec 2026. Published route and thresholds; not measured owner payout.",
+        [
+          "FaucetPay: approximately $0.02 equivalent floor.",
+          "Direct wallet: approximately $1, separate XRP 1.5 XRP threshold, 2% fee and manual review.",
+          "Public ledger is the operator’s report; a personal receiving record is separate."
+        ]
+      ],
+      [
+        "Follow the coin balance",
+        "The public payout feed names coins, amounts, dates and destinations. It is useful for seeing which channels the operator reports. Check your own sending and receiving records if you request a withdrawal.",
+        "field-earn-subterra-public-feed.webp",
+        "Operator's public payout history (not owner payment)",
+        [
+          "Coin and amount",
+          "Method and date"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "Official game guide",
+        "https://subterra.run/how-it-works"
+      ],
+      [
+        "Official FAQ",
+        "https://subterra.run/faq"
+      ],
+      [
+        "Public payout feed",
+        "https://subterra.run/payouts"
+      ],
+      [
+        "Official terms",
+        "https://subterra.run/terms"
+      ],
+      [
+        "Official starter-miner illustration",
+        "https://subterra.run/landing/copper-miner-lit.webp"
+      ],
+      [
+        "Official Forge preview",
+        "https://subterra.run/guide/how-miner.webp"
+      ],
+      [
+        "Official coin pool illustration",
+        "https://subterra.run/guide/how-coins.webp"
+      ],
+      [
+        "Official first-day tasks",
+        "https://subterra.run/how-it-works#start"
+      ],
+      [
+        "Official coin pools",
+        "https://subterra.run/how-it-works#pools"
+      ],
+      [
+        "Official payment options",
+        "https://subterra.run/how-it-works#paid"
+      ]
+    ],
+    "next": [
+      "/platform-faucetpay.html",
+      "Check the receiving wallet"
+    ],
+    "card_intro": "Do starter quests and mine in a chosen pool.",
+    "card_reward": "SUBT or supported crypto",
+    "hero_image": "review-2026-12-25-subterra-first-day-official-guide.webp",
+    "hero_caption": "Actual official Subterra Your First Day chapter, 25 Dec 2026. Four tasks and a free Copper Miner first placed in the SUBT pool; public illustrations, not owner gameplay.",
+    "custom_cover": true
+  },
+  {
+    "id": "beefarm",
+    "name": "BeeFarm",
+    "group": "games",
+    "type": "Idle mining game",
+    "accent": "#ffbd48",
+    "mark": "/assets/evidence/field-915260c3341d646c.jpg",
+    "cover": "review-2026-12-25-beefarm-hive-room-guest.webp",
+    "hook": "From bee to honey to USDT.",
+    "title": "BeeFarm: put bees to work and convert honey in the Bank",
+    "intro": "BeeFarm is a pixel-art idle game. A bee needs a shelf slot, then its honey can be collected and used to expand the hive. You can also win honey in minigames or do provider tasks. The useful distinction is from honey (a game resource) to the Bank’s separate USDT balance.",
+    "start": "Tour the guest hive first. The example room shows one active bee; the guest inventory is empty. Check actual starting equipment on your signed-in account, not the demo.",
+    "earned": "Honey from bees, minigames or confirmed offerwall tasks. Convert eligible honey to a separate USDT balance and check the Bank withdrawal conditions.",
+    "route": [
+      "Place a bee in a shelf slot",
+      "Produce / earn game honey",
+      "Convert at Bank: Honey → USDT",
+      "Bank: Take Down → FaucetPay"
+    ],
+    "facts": [
+      [
+        "Published rate",
+        "293,000 honey = 1 USDT (official Help)."
+      ],
+      [
+        "Guest production example",
+        "2,100 honey/day from one demo Worker, shelves/boosters/beekeeper +0. At that displayed rate, 2,100 ÷ 293,000 ≈ 0.00717 USDT worth of honey/day, assuming it actually accrues. Not income paid out."
+      ],
+      [
+        "Conversion minimum",
+        "5,000 honey ≈ 0.01706 USDT at posted rate. That would take about 2.38 days at the guest example’s displayed base rate, if continuous and not spent elsewhere."
+      ],
+      [
+        "Withdrawal minimum",
+        "Bank → Take Down: 0.01 USDT via FaucetPay email or username. Guest form shows no personal transaction."
+      ],
+      [
+        "Shop examples",
+        "Worker 199,240 honey / 0.68 USDT; Level 1 shelf 146,500 honey / 0.50 USDT. Prices are listed offers. The demo does not establish what a new signed-in account already owns."
+      ],
+      [
+        "Account condition",
+        "One separate publisher reported a 0.05 USDT free cap and 0.5 USDT deposit request. Not confirmed as a universal condition; we did not sign in, deposit or request money."
+      ],
+      [
+        "Evidence date",
+        "Public guest room, taskwall, shop, minigames and Bank captured 25 Dec 2026."
+      ]
+    ],
+    "story": [
+      [
+        "The hive is a room, not a bank account",
+        "The actual guest room shows a demo bee placed in a wall shelf. Edit changes shelf placement. Under the room are separate shelves, bees and boosters inventories, which are empty in this guest preview. Before buying anything, check which assets your real account begins with.",
+        "review-2026-12-25-beefarm-hive-room-guest.webp",
+        "Guest My Hive room, 25 Dec 2026. Demo scene and empty guest inventories.",
+        [
+          "Demo bee is in the wall shelf.",
+          "EDIT: add, move or remove shelves.",
+          "Your Shelves / Your Bees / Your Boosters: real starting inventory requires sign-in."
+        ],
+        [
+          [
+            "1",
+            37,
+            14,
+            25,
+            9
+          ],
+          [
+            "2",
+            2,
+            50,
+            96,
+            5
+          ],
+          [
+            "3",
+            1,
+            58,
+            98,
+            41
+          ]
+        ]
+      ],
+      [
+        "Read what one bee actually produces",
+        "The guest My Hive panel separates its balance, one active demo bee and the displayed 2,100 honey/day base production. Shelf, booster and beekeeper contributions are shown independently. At 293,000 honey per USDT, that displayed base is about 0.00717 USDT worth of honey per day if it actually accrues. It is not a received payment.",
+        "review-2026-12-25-beefarm-hive-production-guest.webp",
+        "Guest My Hive production panel, 25 Dec 2026; no personal measured earnings.",
+        [
+          "1 active demo bee",
+          "Honey Balance: zero; Convert is a separate action.",
+          "Daily production 2,100 honey/day; all guest bonuses show +0."
+        ],
+        [
+          [
+            "1",
+            62,
+            5,
+            35,
+            12
+          ],
+          [
+            "2",
+            7,
+            19,
+            91,
+            31
+          ],
+          [
+            "3",
+            7,
+            54,
+            91,
+            40
+          ]
+        ]
+      ],
+      [
+        "Choose a bee: compare listed production and price",
+        "Shop → Bees shows Worker (2,100 honey/day; 199,240 honey or 0.68 USDT) beside Pollen (4,200 honey/day; 395,550 honey or 1.35 USDT). Those are listed item prices and displayed base outputs. I would check the actual hive, shelf capacity and inventory before spending.",
+        "review-2026-12-25-beefarm-bee-shop-worker-pollen.webp",
+        "Guest Shop → Bees, 25 Dec 2026. No purchase or production test.",
+        [
+          "Worker: listed +2,100 honey/day, 199,240 honey or 0.68 USDT.",
+          "Pollen: listed +4,200 honey/day, 395,550 honey or 1.35 USDT.",
+          "Shop prices and output labels are not wallet receipts."
+        ],
+        [
+          [
+            "1",
+            2,
+            22,
+            47,
+            57
+          ],
+          [
+            "2",
+            50,
+            22,
+            48,
+            57
+          ]
+        ]
+      ],
+      [
+        "A shelf tells you how many bees can work",
+        "Shop → Shelves lists a Level 1 shelf with one bee slot at 146,500 honey / 0.50 USDT and a Level 2 shelf with two slots at 879,000 honey / 3 USDT. If both a Worker and Level 1 shelf had to be bought at these posted prices, they total 345,740 honey (1.18 USDT at posted rate). That is a comparison, not a required starting purchase.",
+        "review-2026-12-25-beefarm-shelf-shop-level1-level2.webp",
+        "Guest Shop → Shelves, 25 Dec 2026. Public slot capacities and asking prices.",
+        [
+          "Level 1: one slot, 146,500 honey / 0.50 USDT.",
+          "Level 2: two slots, 879,000 honey / 3 USDT."
+        ],
+        [
+          [
+            "1",
+            2,
+            22,
+            47,
+            54
+          ],
+          [
+            "2",
+            50,
+            22,
+            48,
+            54
+          ]
+        ]
+      ],
+      [
+        "Earn honey actively in minigames",
+        "BeeFarm lists Honey Orbit and Flappy Bee. The guest menu shows 30–120 and 20–120 honey per won round respectively. These are posted possible rewards in honey, not an automatic reward for opening a game or a completed win.",
+        "review-2026-12-25-beefarm-minigames-honey-rewards.webp",
+        "Guest Honey Orbit and Flappy Bee menu, 25 Dec 2026; no round played.",
+        [
+          "Honey Orbit: 30–120 honey per won round.",
+          "Flappy Bee: 20–120 honey per won round.",
+          "The Play button opens the game; credit depends on a won round."
+        ],
+        [
+          [
+            "1",
+            0,
+            0,
+            50,
+            100
+          ],
+          [
+            "2",
+            50,
+            0,
+            50,
+            100
+          ]
+        ]
+      ],
+      [
+        "Tasks and offers credit honey separately",
+        "The Tasks and Offers page exposes provider tabs such as TimeWall, BitcoTasks, Offerwall.gg and CPX Research. It says successful provider confirmation credits honey. Individual offers are behind sign-in and can vary by account/device, so this screenshot shows the choice of providers, not a completed offer.",
+        "review-2026-12-25-beefarm-taskwall-providers-guest.webp",
+        "Guest Tasks and Offers page, 25 Dec 2026. Individual tasks require sign-in.",
+        [
+          "Provider tabs: choose the wall.",
+          "Read the provider’s conditions and wait for confirmation.",
+          "Honey is credited only under its own task rules."
+        ]
+      ],
+      [
+        "Bank: switch Honey → USDT",
+        "The Bank shows honey and USDT in separate panels. The Honey → USDT tab lets you type the amount; the interface states a minimum 5,000 honey per conversion. Dividing 5,000 by 293,000 gives approximately 0.01706 USDT at the posted rate, before account-specific conditions.",
+        "review-2026-12-25-beefarm-bank-conversion-guest.webp",
+        "Guest Bank → Honey to USDT, 25 Dec 2026. No conversion submitted.",
+        [
+          "Select Honey → USDT.",
+          "Honey and USDT balances are separate.",
+          "Minimum 5,000 honey per conversion."
+        ],
+        [
+          [
+            "1",
+            50,
+            11,
+            23,
+            12
+          ],
+          [
+            "2",
+            1,
+            23,
+            98,
+            16
+          ],
+          [
+            "3",
+            4,
+            79,
+            92,
+            8
+          ]
+        ]
+      ],
+      [
+        "Bank: Take Down is the withdrawal tab",
+        "The Take Down tab explicitly says to send your USDT to a FaucetPay account and shows a minimum withdrawal of 0.01 USDT. This uses the separate USDT balance, not raw honey. The guest account shows zero, so the displayed minimum is not evidence of a successful request.",
+        "review-2026-12-25-beefarm-bank-withdrawal-guest.webp",
+        "Guest Bank → Take Down, 25 Dec 2026. No withdrawal submitted.",
+        [
+          "Take Down tab",
+          "Published minimum: 0.01 USDT to FaucetPay.",
+          "Amount and available balance."
+        ],
+        [
+          [
+            "1",
+            25,
+            11,
+            24,
+            13
+          ],
+          [
+            "2",
+            3,
+            43,
+            94,
+            14
+          ],
+          [
+            "3",
+            3,
+            58,
+            93,
+            21
+          ]
+        ]
+      ],
+      [
+        "Which payment details does it ask for?",
+        "The lower public form asks for a FaucetPay email or username, not a blockchain address. It also lists a maximum of three distinct destination accounts per game account. We have not submitted the form or confirmed an account-specific payout limit.",
+        "review-2026-12-25-beefarm-bank-faucetpay-form-guest.webp",
+        "Public guest withdrawal form, 25 Dec 2026; blank details and no request.",
+        [
+          "FaucetPay email or username field.",
+          "Request Withdrawal button.",
+          "Published three-destination limit is different from the minimum amount."
+        ]
+      ],
+      [
+        "Is there an extra account limit?",
+        "A separate publisher reported receiving 0.05 USDT and then being asked to deposit 0.5 USDT to continue. This is one person’s historical account report, not a condition established for every BeeFarm account. The guest Bank confirms the ordinary amount thresholds but does not resolve that reported cap. I would not deposit solely to test a withdrawal.",
+        "field-earn-beefarm-publisher-receipt.webp",
+        "Other publisher’s reported payment, not AllPassive proof.",
+        [
+          "Reported payment is separate from the reported later unlock condition."
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "Public Hive and official site",
+        "https://beemining.online/"
+      ],
+      [
+        "Official Shop",
+        "https://beemining.online/shop"
+      ],
+      [
+        "Public minigames menu",
+        "https://beemining.online/minigames"
+      ],
+      [
+        "Public Tasks and Offers",
+        "https://beemining.online/offerwall"
+      ],
+      [
+        "Official Bank",
+        "https://beemining.online/bank"
+      ],
+      [
+        "Official Help and conversion rate",
+        "https://beemining.online/help"
+      ],
+      [
+        "Separate publisher’s account report",
+        "https://zoxialcryptopicks.com/sites/beefarm/"
+      ],
+      [
+        "Check a withdrawal",
+        "/guide-check-a-withdrawal.html"
+      ]
+    ],
+    "next": [
+      "/platform-subterra.html",
+      "Compare idle miner and coin pools"
+    ],
+    "card_intro": "Place bees on shelves and collect honey.",
+    "card_reward": "Honey → Bank → USDT",
+    "hero_image": "review-2026-12-25-beefarm-hive-production-guest.webp",
+    "hero_caption": "Actual BeeFarm guest My Hive preview (25 Dec 2026). One example Worker and zero honey; the displayed 2,100 honey/day is base production, not owner earnings.",
+    "custom_cover": true
+  },
+  {
+    "id": "dutchycorp",
+    "name": "DutchyCorp",
+    "group": "tasks",
+    "type": "Autofaucet and tasks",
+    "accent": "#86a8ff",
+    "cover": "field-traffic-dutchycorp-ptc-overview.webp",
+    "hook": "The faucet is only one part",
+    "title": "DutchyCorp / Final Autoclaim: faucets, surveys, offers and clicks",
+    "intro": "Final Autoclaim lists several ways to build a small balance: claims, offerwalls, surveys and the PTC wall. The autofaucet is a separate step that uses the credits or conditions it requires. The point is to learn which action generates which balance, before selecting a coin.",
+    "start": "Account access; individual task availability differs by location and device.",
+    "earned": "Task credits or coins according to their current activity rules",
+    "route": [
+      "Pick a claim, offer or timed ad",
+      "Complete the published conditions",
+      "Check credited balance",
+      "Select supported coin and withdrawal option"
+    ],
+    "facts": [
+      [
+        "Payment options",
+        "Official site is listed in FaucetPay directory. Exact account-side coins/destinations need current sign-in verification."
+      ],
+      [
+        "Minimum / fee",
+        "Current withdrawal threshold and fee unavailable from the earlier verification screen."
+      ],
+      [
+        "Access",
+        "PTC screenshots are historical; live site previously presented verification."
+      ],
+      [
+        "Traffic compatibility",
+        "An old campaign route may no longer be allowed. Check both the source rules and destination’s current accepted traffic before buying any delivery."
+      ]
+    ],
+    "story": [
+      [
+        "Find the task",
+        "The PTC wall is one screen to start with. Instead of a mining rig, the work involves reading ad conditions and checking the credit when the action is accepted. Offerwalls and surveys have separate eligibility and completion rules.",
+        "field-traffic-dutchycorp-ptc-overview.webp",
+        "Archived DutchyCorp PTC Wall",
+        [
+          "PTC activity and experience",
+          "Available ads can change"
+        ]
+      ],
+      [
+        "Claims, rolls, shortlinks and offerwalls are not one thing",
+        "The archived activity table gives separate columns for claims, rolls, shortlinks, games and offerwalls. Each activity has its own action and credit rules. The names were removed from this earlier public screenshot; this table does not establish my own balance or payout.",
+        "review-dutchycorp-owner-2026-claims-rolls-offerwalls.webp",
+        "Earlier public DutchyCorp activity table with account names removed",
+        [
+          "Total claims",
+          "Rolls and shortlinks",
+          "Games and offerwall activity"
+        ]
+      ],
+      [
+        "The advertising side has another purpose",
+        "The historical campaign view is what an advertiser sees after allocating views. It is not a task reward screen. Do not mix completed campaign counts with your own claim balance.",
+        "field-a6ab1572ec31a702.webp",
+        "Archived DutchyCorp campaign table",
+        [
+          "Campaign status",
+          "Views / allocation"
+        ]
+      ],
+      [
+        "Choose a coin and verify the request",
+        "The platform describes a multi-coin autoclaim system. Check the selected coin and current balance, then its withdrawal settings. Public directory listing alone doesn't establish what will arrive. A current signed-in selector and request capture are still needed.",
+        "catalog.webp",
+        "FaucetPay catalog from my older walkthrough; separate service",
+        [
+          "Use the directory to identify a platform",
+          "Check the actual sender and receipt separately"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "Final Autoclaim official website",
+        "https://autofaucet.dutchycorp.space/"
+      ],
+      [
+        "FaucetPay platform guide",
+        "/platform-faucetpay.html"
+      ],
+      [
+        "Free crypto traffic experiment",
+        "/earning/free-crypto-traffic-loop.html"
+      ],
+      [
+        "My 17 Nov 2026 original platform article",
+        "https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog"
+      ]
+    ],
+    "next": [
+      "/platform-mein-ppc.html",
+      "Explore the paid-click role"
+    ],
+    "card_intro": "Use claims, offerwalls, surveys or paid clicks.",
+    "card_reward": "Credits / supported coin"
+  },
+  {
+    "id": "mein-ppc",
+    "name": "Mein.PPC",
+    "group": "tasks",
+    "type": "PPC / publisher / advertiser",
+    "accent": "#ffa755",
+    "mark": "/assets/platform-marks/mein-ppc.png",
+    "cover": "field-earn-mein-ppc-platform-roles.webp",
+    "hook": "Which activity actually pays?",
+    "title": "Mein.PPC: paid tasks, publishers, and a real wallet receipt",
+    "intro": "Mein.PPC has distinct roles for advertisers, publishers and participants. Someone pays to show an ad; credit for a qualifying action or visit belongs to the account that earned it. I used the platform in a traffic experiment and have a historical receiving record from it.",
+    "start": "Select your role and look at its current task or promotion rules.",
+    "earned": "Published-account credits or payment under the role's rules",
+    "route": [
+      "Pick role",
+      "Complete eligible action or deliver traffic",
+      "Check account balance",
+      "Request payout and check receipt"
+    ],
+    "facts": [
+      [
+        "Known receiving method",
+        "Historical FaucetPay entry: +0.2844 USDT from mein-PPC.com."
+      ],
+      [
+        "Publisher cash-out",
+        "Official FAQ: $5 minimum ($25 SEPA in the EU), account at least 7 days old, traffic quality good. USDT via FaucetPay, BTC via NOWPayments. Check eligibility/current values."
+      ],
+      [
+        "Advertiser deposit",
+        "The FAQ lists $1 minimum FaucetPay deposit; this is an advertiser expense, not a withdrawal minimum."
+      ],
+      [
+        "Advertising",
+        "Campaign delivery is an expense or credit spent; no signup proof without destination data."
+      ],
+      [
+        "Date",
+        "Historical owner experiment, not a daily earning estimate."
+      ]
+    ],
+    "story": [
+      [
+        "Choose the role first",
+        "The product page offers separate advertiser, publisher and API/PTC integration roles. Pick the one matching what you want to do rather than assuming everyone gets paid for the same action.",
+        "field-earn-mein-ppc-platform-roles.webp",
+        "Archived platform roles",
+        [
+          "Advertiser spends",
+          "Publisher earns under eligibility rules",
+          "API/PTC is an integration"
+        ]
+      ],
+      [
+        "Open the relevant dashboard",
+        "The older dashboard reports visits and an amount within that account's window. It is not a rate for everybody. Check eligible visits, timestamp and credited amount before estimating any earnings.",
+        "field-earn-ptp-archived-reported-visits.webp",
+        "Historical account report",
+        [
+          "Visit counter",
+          "Displayed balance"
+        ]
+      ],
+      [
+        "Read the actual receipt",
+        "My FaucetPay history shows a positive 0.2844 USDT entry naming mein-PPC.com. This is the observed receiving-side evidence, not a MiningBlocks transfer.",
+        "incoming-detail.webp",
+        "Archived personal receiving record, redacted",
+        [
+          "Sender: mein-PPC.com",
+          "Amount received: +0.2844 USDT"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "Mein.PPC public site",
+        "https://mein-ppc.com/"
+      ],
+      [
+        "Official FAQ",
+        "https://mein-ppc.com/faq"
+      ],
+      [
+        "Receiving-record field note",
+        "/earning/faucetpay-dutchycorp-payout-route.html"
+      ],
+      [
+        "FaucetPay withdrawal fee table",
+        "https://faucetpay.io/fees"
+      ]
+    ],
+    "next": [
+      "/platform-faucetpay.html",
+      "Follow the payment to your micro wallet"
+    ],
+    "card_intro": "Choose paid tasks, traffic or an ad role.",
+    "card_reward": "Historic 0.2844 USDT receipt"
+  },
+  {
+    "id": "satoflow",
+    "name": "SatoFlow",
+    "group": "traffic",
+    "type": "Paid to promote",
+    "accent": "#63d9ff",
+    "mark": "/assets/evidence/field-17f535d10da5cc36.webp",
+    "cover": "review-2026-12-25-satoflow-platform-rules-guest.webp",
+    "hook": "One eligible visit, not one impression",
+    "title": "SatoFlow: how an eligible PTP visit becomes satoshis",
+    "intro": "SatoFlow is a paid-to-promote service from Clicks Hits, where an eligible visit to a link can reward the link owner. A signup is not required for that specific reward. The site also lists a faucet, paid clicks and BitcoTask, but I would test them separately from the PTP route.",
+    "start": "Use the neutral platform home to read the rules. The supplied visit link rewards eligible visits, not registrations.",
+    "earned": "Credits that convert to BTC satoshis for eligible visits",
+    "route": [
+      "Share permitted direct link",
+      "One eligible human visit",
+      "Credit → satoshis",
+      "FaucetPay payout"
+    ],
+    "facts": [
+      [
+        "Visit validation",
+        "One eligible human visit per IP every 24 hours; stay at least 8 seconds."
+      ],
+      [
+        "Published snapshot at 12:27 PKT (25 Dec 2026)",
+        "0.50 coin per validated visit; 1,000 coins = $0.100000; the panel quotes approximately $0.049700 or 99.9012 satoshis per 1,000 validated visits. Earlier the same day, it showed about $0.049580 / 99.7386 sats. The displayed rate changes."
+      ],
+      [
+        "Withdrawal",
+        "100 satoshis minimum to FaucetPay email. At the capture’s approximate rate, 1,000 qualifying visits still leave about 0.0988 sat short. Roughly 1,001 could cross the floor if the rate and rounding were unchanged; not guaranteed."
+      ],
+      [
+        "Allowed vs prohibited sources",
+        "Published rules allow PTC, traffic exchanges, social networks and blogs; no autosurf, bots, Blogspot domains, tracklinks, rotators or iframes. Plain traceable link only. Check both source/destination rules."
+      ],
+      [
+        "Evidence",
+        "Public rules and public advertising statistics directly captured 25 Dec 2026. No eligible owner visit or received payment verified."
+      ]
+    ],
+    "story": [
+      [
+        "What counts as one eligible visit?",
+        "The public rules put visit validation next to the earning rate: a human visitor stays eight seconds and counts once per IP every 24 hours. The link owner gets eligible credit, not a signup commission for that particular action. Use the permitted direct link, not an iframe or automated traffic system.",
+        "review-2026-12-25-satoflow-platform-rules-guest.webp",
+        "Actual SatoFlow Platform Rules, 25 Dec 2026. Public rate and requirements.",
+        [
+          "Earnings per visit: current dynamic quote.",
+          "Visit validation: 1 per IP every 24 hours / wait 8s.",
+          "Withdrawals: 100 satoshis via FaucetPay email."
+        ],
+        [
+          [
+            "1",
+            0,
+            5,
+            31,
+            23
+          ],
+          [
+            "2",
+            33,
+            5,
+            32,
+            23
+          ],
+          [
+            "3",
+            66,
+            29,
+            34,
+            35
+          ]
+        ]
+      ],
+      [
+        "Read an impression, unique visit and click separately",
+        "The actual public Advertising Statistics panel shows sitewide impressions, visits and ad clicks. Its note explains repeated visits within 24 hours can register as impressions without another validated visit. A display, a unique eligible visit, and a signup on a destination are separate actions.",
+        "review-2026-12-25-satoflow-statistics-guest.webp",
+        "Actual public Advertising Statistics and explanatory note, 25 Dec 2026. Network totals only.",
+        [
+          "Separate total visits and impressions.",
+          "Ad clicks have their own counter.",
+          "Repeated visits inside 24h are impressions, not another eligible visit."
+        ]
+      ],
+      [
+        "What happens to 1,000 valid visits?",
+        "At about 12:27 PKT on 25 Dec the public panel quoted 99.9012 satoshis for 1,000 valid visits. The floor is 100 satoshis. That is about 0.0988 sat short at that moment. Earlier the same day it quoted 99.7386 satoshis, so recheck the rate and actual credited balance instead of multiplying a stale value.",
+        "review-2026-12-25-satoflow-platform-rules-guest.webp",
+        "Public rate snapshot, 25 Dec 2026; no real account credit.",
+        [
+          "99.9012 sats for 1,000 visits in this example.",
+          "100 sats minimum means the example is just below the floor.",
+          "Dynamic rate: check current panel before a test."
+        ]
+      ],
+      [
+        "Request and verify the payout",
+        "When the accepted balance reaches the required minimum, use the platform’s current withdrawal form for the FaucetPay email. The public site says it sends directly to FaucetPay, but we have not obtained a matched personal payout. A public withdrawal list is the operator’s record, not our wallet proof.",
+        null,
+        "Sign-in needed for personal eligible-visit balance, withdrawal screen and receiving record.",
+        []
+      ]
+    ],
+    "links": [
+      [
+        "Neutral public rules",
+        "https://www.clicks-hits.com/faucet/index.php"
+      ],
+      [
+        "Official advertising statistics",
+        "https://www.clicks-hits.com/faucet/statistics.php"
+      ],
+      [
+        "How to check a withdrawal",
+        "/guide-check-a-withdrawal.html"
+      ]
+    ],
+    "next": [
+      "/platform-zerads.html",
+      "See the advertiser / publisher split"
+    ],
+    "card_intro": "Use an eligible visit link, not a signup link.",
+    "card_reward": "Eligible credits → BTC sats",
+    "hero_image": "review-2026-12-25-satoflow-statistics-guest.webp",
+    "hero_caption": "Actual SatoFlow public advertising statistics, 25 Dec 2026. Network-wide counters, not a personal income report.",
+    "custom_cover": true
+  },
+  {
+    "id": "zerads",
+    "name": "ZerAds",
+    "group": "traffic",
+    "type": "Ad network and PTP traffic",
+    "accent": "#70e4ac",
+    "cover": "review-2026-12-25-zerads-public-ad-format-choices.webp",
+    "hook": "Buying visits is not a publisher payout",
+    "title": "ZerAds: where the advertiser spends and the publisher earns",
+    "intro": "I used ZerAds as part of a PTP traffic test, buying ad delivery to a permitted destination. ZerAds also has a publisher revenue system. Those two roles are completely different: one spends money or credits, the other earns a share subject to the site's terms.",
+    "start": "Pick advertiser or publisher, check allowed destinations, keep a record of the campaign.",
+    "earned": "Publisher ZER balance if eligible; advertisers receive delivery, not automatic income",
+    "route": [
+      "Place ads as publisher",
+      "Revenue pending 48h",
+      "Collect eligible site balance",
+      "Account Balance → ads or Zero wallet"
+    ],
+    "facts": [
+      [
+        "Advertising formats",
+        "Guest catalogue shows banner Pay per Day, CPM and CPC, plus traffic Popup and PTC. The available delivery purchase is distinct from publisher earnings."
+      ],
+      [
+        "Example minimum bid",
+        "Network Bids row displayed 0.0001 ZER for 728×90, 300×250 and 468×60. This is a dated catalogue listing, not a total campaign price or profit guarantee."
+      ],
+      [
+        "Publisher balance flow",
+        "Official FAQ: network pool ad revenue pending for 48 hours; funds released to site balance, then collected to Account Balance for advertising or withdrawal."
+      ],
+      [
+        "Publisher minimum",
+        "FAQ says minimum 0.001 ZER; separate terms say above 0.001 ZER. Check the live account’s exact floor."
+      ],
+      [
+        "Destination",
+        "The FAQ describes a Zero wallet address for eligible publisher payout and automatic delivery within five minutes of request; this is an operator statement, not measured owner processing. No personal payout tested."
+      ]
+    ],
+    "story": [
+      [
+        "Choose what kind of exposure you are buying",
+        "The actual guest Browse Websites menu lists banner Pay per Day, CPM and CPC; traffic Popup and PTC. Pay per Day buys time, CPM refers to impressions per thousand, CPC to clicks. PTC is a paid-to-click format. Check the chosen format’s specific rules and approved destination before a campaign.",
+        "review-2026-12-25-zerads-public-ad-format-choices.webp",
+        "Actual ZerAds Browse Websites format menu, 25 Dec 2026. No format selected or bought.",
+        [
+          "Banner formats: Pay per Day, CPM, CPC.",
+          "Traffic formats: Popup, PTC.",
+          "Use destination-side tracking to see what happened afterwards."
+        ]
+      ],
+      [
+        "Read the ad catalogue across, not as earnings",
+        "The captured Network Bids row shows 9,050,588 daily impressions and 126,879 daily clicks. Separate boxes show monthly values. The three banner sizes show 0.0001 ZER minimum bids and the row displayed 856.4405 ZER total bids. These are public network-wide counters and bids, not our results or an offer to earn that total.",
+        "review-2026-12-25-zerads-network-bids-catalogue.webp",
+        "Actual Network Bids row, 25 Dec 2026; operator-wide figures.",
+        [
+          "Impressions: displays; daily and monthly separate.",
+          "Clicks: separate network count.",
+          "Minimum Bid: size and ZER value.",
+          "Total Bids is network bids, not your balance."
+        ],
+        [
+          [
+            "1",
+            34,
+            28,
+            17,
+            67
+          ],
+          [
+            "2",
+            58,
+            28,
+            14,
+            67
+          ],
+          [
+            "3",
+            72,
+            17,
+            15,
+            82
+          ],
+          [
+            "4",
+            87,
+            22,
+            12,
+            56
+          ]
+        ]
+      ],
+      [
+        "The advertiser puts a budget into delivery",
+        "The official FAQ explains funding an advertiser account, arranging network ads or selecting a particular publisher/format. Start with one permitted destination and a small measured test rather than treating delivered clicks as a payout.",
+        "review-2026-12-25-zerads-advertiser-flow-faq.webp",
+        "Public ZerAds Advertisers FAQ, 25 Dec 2026. Read only; no campaign made.",
+        [
+          "Fund advertiser balance if you choose to advertise.",
+          "Select a network format or targeted publisher.",
+          "Budget spent on delivery is not publisher revenue."
+        ]
+      ],
+      [
+        "The publisher has a different balance and withdrawal route",
+        "The same FAQ says the network ad pool’s earnings sit in Pending for 48 hours before becoming site balance. At the stated minimum, eligible site funds can be collected into Account Balance, used for advertising or sent to a Zero wallet. The FAQ states 0.001 ZER; terms say greater than 0.001. Check the exact live boundary first.",
+        "review-2026-12-25-zerads-pending-and-payout-faq.webp",
+        "Public publisher Pending Balance / How Publishers Are Paid FAQ, 25 Dec 2026. Operator process only.",
+        [
+          "Pending: network revenue waits 48 hours.",
+          "Site Balance → Account Balance: collect eligible funds.",
+          "Account Balance can fund ads or a Zero-wallet withdrawal; no actual receipt shown."
+        ],
+        [
+          [
+            "1",
+            0,
+            0,
+            100,
+            36
+          ],
+          [
+            "2",
+            0,
+            41,
+            100,
+            33
+          ],
+          [
+            "3",
+            0,
+            73,
+            100,
+            27
+          ]
+        ]
+      ],
+      [
+        "Follow an actual payment if you use the publisher route",
+        "A completed withdrawal would need the sending record with ZER amount, status and time, plus the matching Zero-wallet receiving record. The site’s public terms are useful for the mechanism, not proof that our account received funds.",
+        null,
+        "Account-only publisher balance, request and Zero-wallet receipt not available.",
+        []
+      ]
+    ],
+    "links": [
+      [
+        "Official public ad catalogue",
+        "https://zerads.com/index.php?view=sites"
+      ],
+      [
+        "Official FAQ for each role",
+        "https://zerads.com/index.php?view=faq"
+      ],
+      [
+        "Official terms and threshold wording",
+        "https://www.zerads.com/index.php?view=terms"
+      ],
+      [
+        "Traffic measurement guide",
+        "/guide-measure-traffic-test.html"
+      ]
+    ],
+    "next": [
+      "/platform-satoflow.html",
+      "Compare pay-per-eligible-visit routes"
+    ],
+    "card_intro": "Buy ad delivery or earn as a publisher.",
+    "card_reward": "Publisher ZER balance",
+    "hero_image": "review-2026-12-25-zerads-network-bids-catalogue.webp",
+    "hero_caption": "ZerAds public Browse Websites → Network Bids row, 25 Dec 2026. Operator-wide impressions, clicks, bid costs and total bids (not a personal return).",
+    "custom_cover": true
+  },
+  {
+    "id": "leadsleap",
+    "name": "LeadsLeap",
+    "group": "traffic",
+    "type": "Advertising and web tools",
+    "accent": "#85bdff",
+    "mark": "/assets/platform-marks/leadsleap.png",
+    "cover": "review-leadsleap-owner-2025-coop-clicks.webp",
+    "hook": "What did one ad actually bring in?",
+    "title": "LeadsLeap: build a page, use credit ads, and track visits",
+    "intro": "LeadsLeap combines advertising, tracking links, landing pages and tools for email lists. I like it as a way to test a page or link without having to build an entire site first. The Traffic Co-op is a separate feature, not the same thing as buying one ad.",
+    "start": "Choose a specific page with a permitted purpose; then pick the advertising or creation tool.",
+    "earned": "Ad credits or eligible cash under their distinct rules; advertising itself delivers exposure",
+    "route": [
+      "Create or choose page",
+      "Use one traffic source",
+      "Check campaign delivery",
+      "Compare destination visits and outcomes"
+    ],
+    "facts": [
+      [
+        "Credits",
+        "Internal ad budget; not automatically cash."
+      ],
+      [
+        "Traffic Co-op",
+        "Separate traffic-link program; check its current qualifying criteria."
+      ],
+      [
+        "Cash route",
+        "Official tutorial: $10 of Total Available, PayPal or Wise; pending commissions are held for 60 days. No claim that both payment methods are available in every country."
+      ],
+      [
+        "Evidence",
+        "Historic account counts and the original official Co-op tutorial."
+      ]
+    ],
+    "story": [
+      [
+        "Choose one purpose",
+        "A landing page's job could be joining a mailing list or sending a reader to a relevant guide. The tracking link's job is to report the actual visit. Before spending credits, write down which destination and which action you care about. The tutorial describes credit ads as using one credit per measured visit; opt-ins have a separate record.",
+        "credits.webp",
+        "Historical LeadsLeap credit/campaign dashboard",
+        [
+          "Ad delivery",
+          "Account totals are different from a single campaign"
+        ]
+      ],
+      [
+        "Where the Traffic Co-op fits",
+        "The original tutorial screenshot shows the Co-op settings as a different activity. Confirm eligibility and terms for this specific route; don't treat an ad credit balance as a completed cash withdrawal.",
+        "field-traffic-leadsleap-coop-settings.webp",
+        "Official archived Traffic Co-op settings",
+        [
+          "Co-op configuration",
+          "Its own qualification rules"
+        ]
+      ],
+      [
+        "Compare Co-op activity with a payable account column",
+        "In my older LeadsLeap capture, the Co-op line reported 1,293 Co-op clicks while Personal/PPC showed zero. Another account view showed $15.78 as both Payable Co-op and Total Co-op Earnings. A payable total is not evidence that it reached my bank or wallet.",
+        "review-leadsleap-owner-2025-coop-clicks.webp",
+        "My earlier public Co-op click report • Original AllPassive Publish0x article, 16 Nov 2025.",
+        [
+          "Co-op clicks",
+          "Personal / PPC clicks",
+          "Check the dates and conversion record independently"
+        ]
+      ],
+      [
+        "What would I actually request?",
+        "The old view shows the payable and total amounts as $15.78. The official income tutorial currently distinguishes Total Available and pending commissions. The payment method and destination need current eligibility.",
+        "review-leadsleap-owner-2025-coop-payable.webp",
+        "Historical report showing payable and total, not a completed withdrawal • Original AllPassive Publish0x article, 16 Nov 2025.",
+        [
+          "Payable Co-op earnings",
+          "Total Co-op earnings"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "Official LeadsLeap website",
+        "https://leadsleap.com/"
+      ],
+      [
+        "Official income and withdrawal tutorial",
+        "https://leadsleap.com/members/tutorial.php"
+      ],
+      [
+        "Original traffic experiment",
+        "/earning/leadsleap-ppc-traffic.html"
+      ],
+      [
+        "Measuring a traffic test",
+        "/guide-measure-traffic-test.html"
+      ]
+    ],
+    "next": [
+      "/platform-mein-ppc.html",
+      "Compare a direct paid-click platform"
+    ],
+    "card_intro": "Create a page and use credit ads or tracking.",
+    "card_reward": "Traffic, credits or eligible cash",
+    "hero_image": "review-leadsleap-owner-2025-coop-clicks.webp",
+    "hero_caption": "My historical Co-op ad-click report, 2025. Results belong to the report dates, not a guaranteed rate."
+  },
+  {
+    "id": "ptp-history",
+    "name": "PTP explained",
+    "group": "traffic",
+    "type": "Paid-to-promote basics",
+    "accent": "#8f9aab",
+    "cover": "review-2026-12-25-satoflow-statistics-guest.webp",
+    "hook": "Impression, valid visit or reward?",
+    "title": "Paid to promote: how a visit can become a credit",
+    "intro": "PTP stands for paid to promote. A link owner can earn a credit when another person opens an eligible direct link under the service’s rules. An advertiser buying exposure, a person joining a site and a link receiving an eligible visit are different things. Start by learning how each activity gets counted.",
+    "start": "Read both services’ current terms; use a permitted direct link with human visits only.",
+    "earned": "A qualifying visit may credit the link owner; impressions and signups are separate measures.",
+    "route": [
+      "Give the link a permitted source",
+      "Human opens the direct link",
+      "Service validates the visit",
+      "Check credit and destination"
+    ],
+    "facts": [
+      [
+        "SatoFlow",
+        "Published rules: one human/IP per 24 hours, 8-second minimum; 100 sat minimum to FaucetPay. Rate changes. No owner payout verified."
+      ],
+      [
+        "ZerAds publisher route",
+        "Publisher FAQ says 0.001 ZER minimum, terms say above 0.001. Eligible site balance collects to account balance; Zero wallet or advertising."
+      ],
+      [
+        "Advertising",
+        "A counted impression is a display. A validated visit and a signup require separate records."
+      ],
+      [
+        "Payment status",
+        "Use current account-side terms and matched receipt; a public statistic is not a personal payment."
+      ]
+    ],
+    "story": [
+      [
+        "Read the public traffic counters",
+        "The SatoFlow statistics panel separates impressions, unique visits and ad clicks. An impression means something was displayed; a unique visit is a separate measure. A signup is another destination-side action.",
+        "review-2026-12-25-satoflow-statistics-guest.webp",
+        "Actual guest Advertising Statistics, 25 Dec 2026.",
+        [
+          "Impressions",
+          "Unique visits",
+          "Ad clicks"
+        ]
+      ],
+      [
+        "What makes a visit eligible?",
+        "SatoFlow’s current rules specify a human visit of at least eight seconds and at most one per IP every 24 hours. A link can earn without a signup. Check the source rules before sharing it and never automate a visit.",
+        "review-2026-12-25-satoflow-platform-rules-guest.webp",
+        "Current public Platform Rules capture, 25 Dec 2026 (no personal accepted credit).",
+        [
+          "Allowed direct link",
+          "Human visit meets conditions",
+          "Accepted credit"
+        ]
+      ],
+      [
+        "An advertiser and publisher have different balances",
+        "The ZerAds FAQ describes paying for ad delivery separately from earnings for eligible publishers. The publisher route is a ZER balance that can have collection and withdrawal conditions. Compare destination-side measurements before attributing a result.",
+        "review-2026-12-25-zerads-pending-and-payout-faq.webp",
+        "Actual public ZerAds Pending Balance and publisher payout FAQ, 25 Dec 2026.",
+        [
+          "Advertising expense",
+          "Publisher revenue",
+          "Account balance → eligible payout"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "SatoFlow public rules",
+        "https://www.clicks-hits.com/faucet/index.php"
+      ],
+      [
+        "SatoFlow guide",
+        "/platform-satoflow.html"
+      ],
+      [
+        "ZerAds official FAQ",
+        "https://zerads.com/index.php?view=faq"
+      ],
+      [
+        "ZerAds guide",
+        "/platform-zerads.html"
+      ],
+      [
+        "Measure a traffic test",
+        "/guide-measure-traffic-test.html"
+      ]
+    ],
+    "next": [
+      "/platform-satoflow.html",
+      "Open an actual paid-to-promote guide"
+    ],
+    "card_intro": "Understand how a PTP link or ad network counts visits.",
+    "card_reward": "Delivery → eligible visit → possible credit",
+    "hero_image": "review-2026-12-25-satoflow-statistics-guest.webp",
+    "hero_caption": "Actual SatoFlow guest Advertising Statistics, 25 Dec 2026. Network-wide impressions, visits and ad clicks."
+  },
+  {
+    "id": "faucetpay",
+    "name": "FaucetPay",
+    "group": "wallets",
+    "type": "Micro wallet / earning hub",
+    "accent": "#5aa9ff",
+    "mark": "/assets/platform-marks/faucetpay.png",
+    "cover": "incoming-detail.webp",
+    "hook": "Who sent your crypto?",
+    "title": "FaucetPay: receive tiny crypto payments and check the fee",
+    "intro": "FaucetPay receives small supported crypto payments from external earning sites and can hold them until a supported outgoing transfer. It also has a separate Earn section: faucets, PTC, offerwalls, Creator and Bounties. Each requires its own approved action; receiving an existing balance is not earning it again.",
+    "start": "Account and supported receiving route; use the required email/address and exact coin instructions.",
+    "earned": "Incoming supported cryptocurrency, separate from any eligible Earn activity",
+    "route": [
+      "Confirm platform supports FaucetPay",
+      "Request on sender's side",
+      "Read receiving history",
+      "Choose coin/network for next withdrawal"
+    ],
+    "facts": [
+      [
+        "Example",
+        "Archived Mein.PPC receipt: +0.2844 USDT (receiving-side record)."
+      ],
+      [
+        "Payment options",
+        "Coin/network-specific external crypto withdrawal, not direct fiat/bank. Deposit address/receiving route differs from linked external sending address. Normal and priority fees may differ."
+      ],
+      [
+        "Minimum / fee",
+        "Varies by coin and network. Read the current fee table and withdrawal preview before sending."
+      ],
+      [
+        "Earn menu",
+        "Public redesigned EARN includes Faucets, PTC, Offerwall, Creator and Bounties. Individual offer and program eligibility varies."
+      ],
+      [
+        "PTC eligibility",
+        "Official dedicated PTC FAQ: receive at least 25 payments from five network faucets to unlock ads. This is not a deposit or receiving/withdrawal threshold."
+      ],
+      [
+        "Creator example",
+        "Public chart for a selected short YouTube full review shows quality-based base rewards and conditional view bonuses; approval and seven-day measurement required. Original human-reviewed content only, payout/country eligibility not proven."
+      ],
+      [
+        "Bounties",
+        "USDT for an eligible task or a legitimate referral that completes the task; individual bounties set terms and review requirements. No specific offer or personal bounty payment tested."
+      ]
+    ],
+    "story": [
+      [
+        "Check which platforms send here",
+        "The directory can help you discover a faucet or service. It reports listed senders, not your account's personal earnings. Open one platform's own instructions to verify how it pays.",
+        "catalog.webp",
+        "Historical FaucetPay faucet directory",
+        [
+          "Platform name",
+          "Reported supported payments"
+        ]
+      ],
+      [
+        "Open receiving history first",
+        "The older entry identifies the source as mein-PPC.com and the amount as 0.2844 USDT. The sender matters as much as the amount. A different platform's payout needs its own matched record.",
+        "incoming-detail.webp",
+        "Archived redacted receiving record",
+        [
+          "Sender: mein-PPC.com",
+          "Value: +0.2844 USDT"
+        ]
+      ],
+      [
+        "Choose the network and see how much leaves",
+        "FaucetPay publishes withdrawal minimums and fees by supported coin/network, with normal and priority options. The archived table shows the kind of decision; use the live table and actual preview for today's amount.",
+        "field-earn-faucetpay-public-fees.webp",
+        "Public withdrawal fee table from 23 Dec 2026",
+        [
+          "Coin and network",
+          "Normal fee and minimum",
+          "Priority fee and minimum"
+        ]
+      ],
+      [
+        "What else can I do there?",
+        "The redesigned public Earn menu separates faucets, PTC, offerwalls, Creator and Bounties. Each feature has a different job. The official dedicated PTC FAQ says to receive at least 25 network faucet payments from five faucets before ads unlock. This only applies to PTC ad access; not to receiving or withdrawing crypto.",
+        "field-earn-faucetpay-earn-menu.webp",
+        "Historical Earn menu from my project",
+        [
+          "Faucet list",
+          "Offerwall / surveys / PTC",
+          "Creator and bounty categories"
+        ]
+      ],
+      [
+        "Creator: turn an original explanation into an eligible submission",
+        "The Creator page is a specific quality-and-review program, not a faucet. Choose the real content type, duration and platform. In the public example selected (YouTube, full review, under three minutes), the quality scale begins at 20+ with $0.10 and displays 35+ $0.50, 50+ $1.50, 65+ $4, 80+ $7, and 90+ $10. Below 20 there is no base reward. The example requires at least 100 views at the check seven days after approval. These are posted conditional amounts, not a promised earning rate.",
+        "review-2026-12-25-faucetpay-creator-quality-tiers-guest.jpg",
+        "Actual public Creator chart, 25 Dec 2026. Selected example: YouTube full review under three minutes. No owner submission or reward.",
+        [
+          "Choose the format, duration and platform: values differ.",
+          "Quality rating: 20+ to 90+ shown base amounts; under 20 no reward.",
+          "View bonus only for quality 65+: advertised eligible tiers begin at 5,000 views. Only the excess over base reward is added, so amounts cannot simply be stacked."
+        ],
+        [
+          [
+            "1",
+            0,
+            11,
+            100,
+            22
+          ],
+          [
+            "2",
+            1,
+            34,
+            98,
+            30
+          ],
+          [
+            "3",
+            1,
+            66,
+            98,
+            27
+          ]
+        ]
+      ],
+      [
+        "Creator: the review and audience rules matter",
+        "The program says original, human-reviewed content is required; reuploads and predominantly auto-generated videos are rejected. Bought/bot/exchanged views are forbidden. Disclosed official paid promotion counts at 25% of the measured views toward minima and bonus views. There are round/daily/weekly caps. A seven-day check and account eligibility determine whether anything is credited. We have not submitted an owner video or verified country/account eligibility.",
+        "review-2026-12-25-faucetpay-creator-quality-tiers-guest.jpg",
+        "Actual public quality and view-check example. Consult the current Creator page for complete conditions.",
+        [
+          "Manual review before an approved post qualifies.",
+          "7-day view check after approval; no promised reward.",
+          "No artificial or exchanged audience; program-specific restrictions apply."
+        ]
+      ],
+      [
+        "Bounties: pick a task or share its permitted link",
+        "The public Bounties panel says each card specifies the qualifying action and reward. You can complete an eligible task yourself or legitimately refer another person who completes it. Eligible USDT rewards move into the FaucetPay balance, sometimes after review. A bounty is its own workflow, not an ordinary PTC action. We did not select, share or complete any bounty.",
+        "review-2026-12-25-faucetpay-bounty-how-it-works-guest.jpg",
+        "Actual public Bounties workflow, 25 Dec 2026. No offer selected or completed.",
+        [
+          "Pick a bounty and read its exact conditions.",
+          "Do it yourself or share only a permitted referral link.",
+          "Eligible USDT reward arrives after any required review."
+        ],
+        [
+          [
+            "1",
+            0,
+            18,
+            100,
+            21
+          ],
+          [
+            "2",
+            0,
+            44,
+            100,
+            22
+          ],
+          [
+            "3",
+            0,
+            70,
+            100,
+            25
+          ]
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "Live withdrawal fees",
+        "https://faucetpay.io/fees"
+      ],
+      [
+        "Official help",
+        "https://faq.faucetpay.io/knowledge-base/what-is-faucetpay/"
+      ],
+      [
+        "Older receiving-side example",
+        "/earning/faucetpay-dutchycorp-payout-route.html"
+      ],
+      [
+        "Official PTC eligibility help",
+        "https://faq.faucetpay.io/knowledge-base/i-dont-find-any-paid-to-click-ptc-ads-to-click/"
+      ],
+      [
+        "FaucetPay public Creator program",
+        "https://faucetpay.io/earn/creator"
+      ],
+      [
+        "FaucetPay public Bounties",
+        "https://faucetpay.io/earn/bounties"
+      ]
+    ],
+    "next": [
+      "/platform-binance.html",
+      "Learn how to match a destination coin and network"
+    ],
+    "card_intro": "Receive small crypto payments and compare fees.",
+    "card_reward": "Supported coin balance",
+    "hero_image": "incoming-detail.webp",
+    "hero_caption": "Historical receiving-side proof, redacted. Sender: Mein.PPC, +0.2844 USDT."
+  },
+  {
+    "id": "binance",
+    "name": "Binance",
+    "group": "wallets",
+    "type": "Crypto receiving and learning",
+    "accent": "#f4cf4a",
+    "cover": "field-earn-binance-coin-selector.webp",
+    "hook": "Same coin. Same network.",
+    "title": "Binance without trading: wallet transfers, education and rewards",
+    "intro": "I see Binance as a possible place to learn about crypto, receive an existing asset or send one onward. A transfer from a game or a micro wallet is not a new earning by itself. The right route depends on your coin, matching network and account eligibility.",
+    "start": "Check account availability, verification requirements and supported networks in your region.",
+    "earned": "No automatic earning from a deposit. Some learning or reward programs may offer conditional rewards.",
+    "route": [
+      "Check supported coin and network",
+      "Get own receiving details",
+      "Review fee and net",
+      "Confirm received transaction"
+    ],
+    "facts": [
+      [
+        "External crypto transfer",
+        "Select the same network, destination minimum and memo/tag if required. Network fees vary."
+      ],
+      [
+        "Internal transfers",
+        "Binance documents fee-free internal transfers between eligible Binance accounts. Separate from external transfers."
+      ],
+      [
+        "Learn / rewards",
+        "Program and country eligibility can change; no guaranteed bonus."
+      ],
+      [
+        "Example status",
+        "Official support illustrations, not a personal completed deposit."
+      ]
+    ],
+    "story": [
+      [
+        "Find a matching destination",
+        "Start from Deposit Crypto and choose the same coin and network as the sending service. Verify receiving details and any memo. No address is necessary in the guide.",
+        "field-earn-binance-coin-selector.webp",
+        "Official Binance support example",
+        [
+          "Coin picker",
+          "Then select matching network"
+        ]
+      ],
+      [
+        "Compare the route before sending",
+        "External withdrawal needs a blockchain network and fee. Internal transfer stays within Binance where supported. Do not treat a red packet or a reward as a way to withdraw an existing crypto balance.",
+        "review-binance-network-selector.jpeg",
+        "Official Binance help screenshot of available networks, no personal deposit",
+        [
+          "Selected cryptocurrency",
+          "Choose the matching network from the list",
+          "Check status/availability and fees before sending"
+        ]
+      ],
+      [
+        "Learn without trading",
+        "Binance Academy offers learning material. Learn and Earn and Rewards Hub may have particular eligibility, inventory and conditions. Read them as optional education/reward features rather than a guaranteed income loop.",
+        "review-binance-rewards-hub.png",
+        "Official Rewards Hub interface example, not eligibility proof",
+        [
+          "Rewards Hub navigation",
+          "Each program has individual conditions"
+        ]
+      ],
+      [
+        "What a voucher actually is",
+        "Rewards Hub can show an eligible token voucher with terms, expiry and a Use button. The operator example includes a historical expiry. Check the account’s actual eligibility and expiry rather than counting the screenshot as a current voucher.",
+        "review-binance-voucher-detail.png",
+        "Official historical token voucher illustration; not active promotion or owner reward",
+        [
+          "Voucher type and terms",
+          "Expiry",
+          "Use only when eligible"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "Official Deposit Crypto help",
+        "https://www.binance.com/en/support/faq/detail/85a1c394ac1d489fb0bfac0ef2fceafd"
+      ],
+      [
+        "Internal transfers",
+        "https://www.binance.com/en/support/faq/detail/360037037312"
+      ],
+      [
+        "Binance Academy",
+        "https://www.binance.com/en/academy/learn-and-earn"
+      ],
+      [
+        "Rewards Hub",
+        "https://www.binance.com/en/support/faq/detail/77a713e1af1b41bd9651b9da57c8ffcb"
+      ],
+      [
+        "Pakistan regulator",
+        "https://www.pvara.gov.pk/"
+      ],
+      [
+        "Official network-selector illustration",
+        "https://public.bnbstatic.com/image/cms/content/body/202603/057c7060278c85f67a23be8f3d36cefb.jpeg"
+      ],
+      [
+        "Official Rewards Hub example",
+        "https://public.bnbstatic.com/image/cms/content/body/202604/f81793563042f8124afbe35fd9b903d0.png"
+      ],
+      [
+        "Official voucher example",
+        "https://public.bnbstatic.com/image/cms/content/body/202304/08274d688fc463958e0e38be1960fce5.png"
+      ]
+    ],
+    "next": [
+      "/platform-faucetpay.html",
+      "Begin with a source and receiving record"
+    ],
+    "card_intro": "Match networks, receive crypto or learn.",
+    "card_reward": "Existing crypto / optional rewards"
+  },
+  {
+    "id": "publish0x",
+    "name": "Publish0x",
+    "group": "writing",
+    "type": "Crypto blogging",
+    "accent": "#88beff",
+    "mark": "/assets/platform-marks/publish0x.png",
+    "cover": "field-blog-publish0x-tip.webp",
+    "hook": "A tip can reward both readers and writers",
+    "title": "Publish0x: write an article, discover readers and share a tip",
+    "intro": "I use Publish0x to turn a walkthrough or a question into an article people can discover. Readers can browse and tip; a tip widget can divide its displayed reward between the article author and the reader. Writing a useful article is the work rather than mining or clicking ads.",
+    "start": "Browse posts; author application and publishing rules apply. Readers can learn before creating their own blog.",
+    "earned": "Eligible platform tip rewards in supported asset balances",
+    "route": [
+      "Write an original article",
+      "Reader discovers and reads",
+      "Tip widget shares reward",
+      "Eligible balance → withdrawal"
+    ],
+    "facts": [
+      [
+        "Tip example",
+        "Historical slider shows 80% to author and 20% to reader; it's a chosen split, not a universal fixed rate."
+      ],
+      [
+        "Withdrawal method",
+        "Official withdrawal help: native USDC (not USDC.e) on OP Mainnet, smart-contract-compatible receiving destination; $0.50 minimum; Sunday 18:00 UTC deadline for the weekly target. Recheck live help before a request."
+      ],
+      [
+        "Rules",
+        "Publish0x requires following current original-content and authorship rules; do not post automated AI-written articles there."
+      ],
+      [
+        "Evidence",
+        "My public posts and historical tip widget; no personal current withdrawal established here."
+      ],
+      [
+        "Additional offerwalls",
+        "Official FAQ describes offerwall credits that can be reversed even after review. These are separate from author and reader tips."
+      ]
+    ],
+    "story": [
+      [
+        "Find an article worth reading",
+        "A first visit is a feed of posts organized around topics. Select a subject you already care about. For writing, explain the question a person might genuinely have rather than rewriting a platform's advertising.",
+        "field-01c96d68ceb4a474.webp",
+        "My earlier Publish0x profile and article catalog",
+        [
+          "Titles and topic choices",
+          "Open one original article"
+        ]
+      ],
+      [
+        "See how a tip works",
+        "The actual widget has a slider and a Claim Reward button. The example shows 80% for the author and 20% for the reader, with the platform funding the displayed reward. Available tips and rules can change.",
+        "field-blog-publish0x-tip.webp",
+        "Tip widget on a public article",
+        [
+          "Choose a split",
+          "Read the displayed reward",
+          "Claim when eligible"
+        ]
+      ],
+      [
+        "Make the article useful",
+        "My mining article shows an actual marketplace screen and explains the price rather than relying on a payout promise. Follow the author rules and use the original content to help a reader make a decision.",
+        "field-9eb498c2cf6c233b.webp",
+        "Historical article with real marketplace evidence",
+        [
+          "Original screenshot inside the article",
+          "Links are relevant to the story"
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "How Publish0x works",
+        "https://www.publish0x.com/page/how-it-works"
+      ],
+      [
+        "Platform authorship rules",
+        "https://www.publish0x.com/page/rules"
+      ],
+      [
+        "My public archive",
+        "https://www.publish0x.com/why-opportunities-are-leaving-pakistan"
+      ],
+      [
+        "Turn a video into a blog",
+        "/growth-video-into-a-blog.html"
+      ],
+      [
+        "Official withdrawal help",
+        "https://www.publish0x.com/page/withdraw-help"
+      ],
+      [
+        "Official offerwall FAQ",
+        "https://www.publish0x.com/page/frequently-asked-questions"
+      ]
+    ],
+    "next": [
+      "/platform-hive.html",
+      "Discover another writing community"
+    ],
+    "card_intro": "Read and write posts, then share a tip.",
+    "card_reward": "Author and reader rewards"
+  },
+  {
+    "id": "hive",
+    "name": "Hive / Ecency",
+    "group": "writing",
+    "type": "Blockchain blogging",
+    "accent": "#fd7589",
+    "cover": "field-blog-hive-post.webp",
+    "hook": "What happens after you publish?",
+    "title": "Hive and Ecency: find a community, post, and understand the reward",
+    "intro": "Hive is a social blockchain with frontends such as Ecency. A community gives a writer a relevant group of readers; votes can influence post rewards. Ecency points, pending rewards and liquid or powered-up balances should not be treated as the same asset.",
+    "start": "Read a public community and the posting rules before opening an account.",
+    "earned": "Eligible post/curation rewards in Hive-related token balances; points are separate",
+    "route": [
+      "Choose a community",
+      "Publish original content",
+      "Reader votes / pending reward",
+      "Credited balances → supported transfer"
+    ],
+    "facts": [
+      [
+        "Token balances",
+        "HIVE and HBD can have liquid balances; Hive Power (HP) is staked. Ecency Points are in-app, not cashable."
+      ],
+      [
+        "Voting and rewards",
+        "Ecency docs describe a seven-day weighted upvote window. Pending reward is an estimate; claim in Wallet. 50% of payout pool to curators and 50% author absent beneficiaries."
+      ],
+      [
+        "Cash-out",
+        "Current supported asset, liquid status, destination and fees need account-specific verification."
+      ],
+      [
+        "Evidence",
+        "Existing public posts and community screenshots; no owner payout implied from visible counters."
+      ]
+    ],
+    "story": [
+      [
+        "Choose a place people will read the post",
+        "The community search helps find a group around the subject. Learn its rules and what belongs there; the topic and active readers are the main reason to publish on this route.",
+        "field-blog-hive-communities.webp",
+        "Public Ecency community search",
+        [
+          "Search for a subject",
+          "Read the community rules"
+        ]
+      ],
+      [
+        "Open the actual post editor",
+        "The signed-out Ecency composer is a blank editor: enter a title, choose tags (its first tag is the main category), write the story, then preview the layout. This is where a beginner writes a post. You need an eligible signed-in account before publishing; nothing was submitted in this example.",
+        "review-2026-12-25-ecency-blank-editor-guest.jpg",
+        "Actual signed-out Ecency composer, 25 Dec 2026. No draft, publication or payout.",
+        [
+          "TITLE and first category/tag.",
+          "Story area and formatting tools.",
+          "Preview, word count and Login."
+        ],
+        [
+          [
+            "1",
+            1,
+            18,
+            98,
+            18
+          ],
+          [
+            "2",
+            1,
+            36,
+            98,
+            16
+          ],
+          [
+            "3",
+            1,
+            55,
+            98,
+            39
+          ]
+        ]
+      ],
+      [
+        "Publish and understand the visible votes",
+        "My public Ecency post has the title, byline and visible counters. The displayed reward can change; it is not the final liquid token amount.",
+        "field-blog-hive-post.webp",
+        "My existing published Ecency post",
+        [
+          "Post headline and author",
+          "Displayed reward and vote/activity counts"
+        ]
+      ],
+      [
+        "What becomes available to transfer?",
+        "Read the reward history and token balances after a reward is credited. Pending amounts, powered-up tokens and liquid tokens have distinct rules. Account screenshots verifying the current available reward/cash-out are still needed.",
+        null,
+        "Owner reward and wallet capture needed",
+        []
+      ]
+    ],
+    "links": [
+      [
+        "Ecency public editor",
+        "https://ecency.com/submit"
+      ],
+      [
+        "Ecency public site",
+        "https://ecency.com/"
+      ],
+      [
+        "Hive official site",
+        "https://hive.io/"
+      ],
+      [
+        "Publishing workflow",
+        "/growth-video-into-a-blog.html"
+      ],
+      [
+        "Ecency earning guide",
+        "https://docs.ecency.com/get-started/earning/"
+      ]
+    ],
+    "next": [
+      "/platform-steem.html",
+      "Compare another blockchain publishing model"
+    ],
+    "card_intro": "Find communities and publish original posts.",
+    "card_reward": "Eligible post or curation rewards"
+  },
+  {
+    "id": "steem",
+    "name": "Steem / Steemit",
+    "group": "writing",
+    "type": "Blockchain blogging",
+    "accent": "#60dcba",
+    "cover": "field-blog-steem-team-post.webp",
+    "hook": "A post starts with a community",
+    "title": "Steem: from a topic and community to eligible post rewards",
+    "intro": "Steem is a blockchain used by apps such as Steemit. I would start with a community or writing challenge that already matches the subject I want to write. Contributions and curation may receive rewards from the reward pool; a displayed post dollar figure is not guaranteed cash.",
+    "start": "Find a community or topic, understand the posting rules and publish original words.",
+    "earned": "Potential author and curation rewards in Steem-related token balances",
+    "route": [
+      "Choose a topic / community",
+      "Publish a post",
+      "Votes influence reward",
+      "Check credited and liquid balances"
+    ],
+    "facts": [
+      [
+        "Balances",
+        "Liquid STEEM or SBD versus staked Steem Power (SP), with different transfer rules."
+      ],
+      [
+        "Payment",
+        "Liquid balance and supported destination/network must be confirmed; current fee and minimum not captured."
+      ],
+      [
+        "Example status",
+        "Public Steemit Team challenge post, not my author payment."
+      ]
+    ],
+    "story": [
+      [
+        "What should you write about?",
+        "The actual Steemit Team challenge announcement is an example of an organized writing event. Open its instructions to see the theme and eligibility. Choose a topic you can contribute to.",
+        "field-blog-steem-team-post.webp",
+        "Public Steemit Team challenge announcement, 21 Dec 2026",
+        [
+          "Author and post title",
+          "Community theme",
+          "Read the challenge rules"
+        ]
+      ],
+      [
+        "What does a vote and reward display show?",
+        "The post footer has a visible reward figure and vote count. These belong to the Team's post. Reward calculation and status matter before interpreting what will become transferable.",
+        "field-blog-steem-post-footer.webp",
+        "Same public post footer; not the owner's wallet",
+        [
+          "Visible post reward",
+          "Vote count is not cash withdrawn"
+        ]
+      ],
+      [
+        "Check the credited balance",
+        "See which reward units were credited and which are available to send. Do not use the public example as your own withdrawal proof.",
+        null,
+        "Current account reward and wallet capture needed",
+        []
+      ]
+    ],
+    "links": [
+      [
+        "Steem official FAQ",
+        "https://steem.com/faq"
+      ],
+      [
+        "Steemit public site",
+        "https://steemit.com/"
+      ],
+      [
+        "Writing on Hive and Ecency",
+        "/platform-hive.html"
+      ]
+    ],
+    "next": [
+      "/platform-publish0x.html",
+      "Compare tipping rather than voting"
+    ],
+    "card_intro": "Join a community, write and receive votes.",
+    "card_reward": "Possible post or curation rewards"
+  }
+]

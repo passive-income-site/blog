@@ -56,7 +56,7 @@ If you like writing, explain one thing you already tried. Write the question at 
 
 I wouldn't start by signing up everywhere. I'd write down three things after that first session: **what I did, how long it took, and what happened after I stopped**. “Nothing yet” is a useful answer. It tells me what I still need to learn before I decide to do it again.
 
-<span id="ap-route" class="sf-anchor"></span><span id="leadsleap-meinppc-and-rotate4all-testing-traffic" class="sf-anchor"></span>
+<span id="ap-route" class="sf-anchor"></span><span id="leadsleap-meinppc-testing-traffic" class="sf-anchor"></span>
 ## Ready to follow the money?
 {: #where-the-rewards-go}
 

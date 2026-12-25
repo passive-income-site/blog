@@ -56,7 +56,7 @@
 <link rel="stylesheet" href="{{ '/screening-room.css' | relative_url }}?v=article-cut">
 <script defer src="{{ '/screening-room.js' | relative_url }}?v=article-cut"></script>
 {% endif %}
-<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>.mast .logo img.brand-mark{width:25px;height:25px;vertical-align:middle;margin-right:5px;object-fit:contain}</style><link rel="stylesheet" href="/atlas-shell.css?v=1"></head>
+<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>.mast .logo img.brand-mark{width:25px;height:25px;vertical-align:middle;margin-right:5px;object-fit:contain}</style><link rel="stylesheet" href="/atlas-shell.css?v=1"><link rel="stylesheet" href="/ap-dark-review.css?v=20261225"></head>
 <body class="ap-edition ascii-journal"><a class="skip" href="#main">Skip to content</a>
 {% include atlas-shell.html part='head' %}
 <main id="main" class="wrap{% if page.path == introduction %} start-here-article{% endif %}">
@@ -153,6 +153,6 @@
 {% if article_index == 0 %}<p><a href="{{ '/platform-miningblocks.html' | relative_url }}">MiningBlocks notes →</a><br><a href="{{ '/platform-faucetpay.html' | relative_url }}">FaucetPay notes →</a></p>{% endif %}{% endif %}</aside>
 </div>
 {% if evidence.sections and evidence.sections.size > 0 %}</details>{% endif %}
-{% include article-platform-actions.html platforms=article_action_platforms position="end" disclosed=true %}
+{% comment %}Platform actions already appear once near the beginning of the story.{% endcomment %}
 {% endif %}
 </main><footer class="foot"><div class="wrap"><p>AllPassive collects my own experiments and what I learn from them. Results shown are snapshots, not promised earnings.</p><a href="{{ '/posts/' | relative_url }}">All articles</a><a href="https://www.youtube.com/@passiveallincome">AllPassive on YouTube ↗</a></div></footer>{% include atlas-shell.html part='foot' %}</body></html>

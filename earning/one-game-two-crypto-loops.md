@@ -49,7 +49,7 @@ I don’t have to sit and claim from every faucet I promote. One way I use <a hr
 
 ## LeadsLeap: after someone sees the ad
 
-Sometimes it’s my own work I want people to find. <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap</a> gives me ad credits and tools for pages and email lists. That’s why I treat it differently from a paid link like the ones I test with Mein PPC and Rotate4All. If I’m testing a paid link, I look for qualifying activity there. If I’m sending readers to my site, I want to see visits to that article. Those are different reasons to run the same size ad.
+Sometimes it’s my own work I want people to find. <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap</a> gives me ad credits and tools for pages and email lists. That’s why I treat it differently from a paid link like the ones I test with Mein PPC. If I’m testing a paid link, I look for qualifying activity there. If I’m sending readers to my site, I want to see visits to that article. Those are different reasons to run the same size ad.
 
 ## Back to mining: tasks, boxes, and the marketplace
 

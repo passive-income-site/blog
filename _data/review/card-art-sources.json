@@ -1,0 +1,316 @@
+{
+  "miningblocks": {
+    "sources": [
+      "boxes.webp",
+      "market.webp"
+    ],
+    "treatment": "Two actual box reward panels and native marketplace miner sprites, enlarged independently; not joined into a fictitious interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "rollercoin": {
+    "sources": [
+      "review-rollercoin-miner-card.webp",
+      "review-rollercoin-flappy-rocket.webp"
+    ],
+    "treatment": "Enlarged genuine miner card art and a separate actual mini-game frame.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "subterra": {
+    "sources": [
+      "review-subterra-shared-mine.webp",
+      "review-subterra-starter-miner.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "beefarm": {
+    "sources": [
+      "review-2026-12-25-beefarm-hive-room-guest.webp",
+      "review-2026-12-25-beefarm-bee-shop-worker-pollen.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "faucetpay": {
+    "sources": [
+      "/assets/platform-marks/faucetpay.png",
+      "field-earn-faucetpay-earn-menu.webp",
+      "incoming-detail.webp"
+    ],
+    "treatment": "Actual brand, earning-menu excerpt, enlarged sender and amount sections from the same historical named receiving-record row; no reconstructed amount.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "dutchycorp": {
+    "sources": [
+      "field-traffic-dutchycorp-ptc-overview.webp",
+      "review-dutchycorp-owner-2026-claims-rolls-offerwalls.webp"
+    ],
+    "treatment": "Two native visual excerpts.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "mein-ppc": {
+    "sources": [
+      "/assets/platform-marks/mein-ppc.png",
+      "field-earn-mein-ppc-platform-roles.webp",
+      "incoming-detail.webp"
+    ],
+    "treatment": "Brand and real advertiser/publisher overview; historical receiving entry shown separately.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "satoflow": {
+    "sources": [
+      "review-2026-12-25-satoflow-platform-rules-guest.webp"
+    ],
+    "treatment": "Native guest rules excerpts: eligible-visit rate, timed IP validation and withdrawal. Actual source values and labels preserved.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "zerads": {
+    "sources": [
+      "review-2026-12-25-zerads-public-ad-format-choices.webp",
+      "review-2026-12-25-zerads-network-bids-catalogue.webp"
+    ],
+    "treatment": "Two actual operator page excerpts: ad choices and network-bids table, not a personal account.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "leadsleap": {
+    "sources": [
+      "/assets/platform-marks/leadsleap.png",
+      "field-traffic-leadsleap-coop-settings.webp",
+      "review-leadsleap-owner-2025-coop-clicks.webp"
+    ],
+    "treatment": "Brand, real link configuration excerpt and historic Co-op chart.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "publish0x": {
+    "sources": [
+      "field-blog-publish0x-tip.webp"
+    ],
+    "treatment": "Native tip splitter enlarged; the amount belongs to the platform example.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "hive": {
+    "sources": [
+      "field-blog-hive-communities.webp",
+      "field-blog-hive-post.webp"
+    ],
+    "treatment": "Ecency actual community directory and one author post context; no private claimed payout.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "steem": {
+    "sources": [
+      "field-blog-steem-team-post.webp",
+      "field-blog-steem-post-footer.webp"
+    ],
+    "treatment": "Real operator community article and its original vote/payout-estimate footer, not an owner income claim.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "binance": {
+    "sources": [
+      "review-binance-voucher-detail.png",
+      "review-binance-network-selector.jpeg"
+    ],
+    "treatment": "Historical voucher example, with a separate actual official asset/network selection crop.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "ptp-history": {
+    "sources": [
+      "review-2026-12-25-satoflow-statistics-guest.webp",
+      "review-2026-12-25-satoflow-platform-rules-guest.webp"
+    ],
+    "treatment": "Actual public traffic counters and one-per-IP validation excerpt.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-miningboxes": {
+    "sources": [
+      "boxes.webp",
+      "market.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-wallet": {
+    "sources": [
+      "incoming-detail.webp",
+      "/assets/platform-marks/faucetpay.png",
+      "/assets/platform-marks/mein-ppc.png"
+    ],
+    "treatment": "Historical receiving entry alongside named operator marks; screenshot crop includes original source row.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-leadsleap": {
+    "sources": [
+      "review-leadsleap-owner-2025-coop-clicks.webp",
+      "credits.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-two-loops": {
+    "sources": [
+      "/archive-loop-145.webp",
+      "incoming-detail.webp"
+    ],
+    "treatment": "Historic native material-sale dialog and separate receiving entry.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-passive": {
+    "sources": [
+      "/assets/start-here/passive-income-map.png"
+    ],
+    "treatment": "Original AllPassive explanatory map, reproduced in full without truncating labels.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-free-traffic": {
+    "sources": [
+      "/archive-loop-145.webp",
+      "credits.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-domain": {
+    "sources": [
+      "/assets/growth-prints/hostinger-dns-editor.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-video": {
+    "sources": [
+      "publishing-frame.webp"
+    ],
+    "treatment": "Original owner publishing cards, reproduced in full without truncating titles.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-freon": {
+    "sources": [
+      "furnace-frame.webp",
+      "/archive-freon-64.jpg"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-league": {
+    "sources": [
+      "league-frame.webp"
+    ],
+    "treatment": "Historic creator comparison of miner base and account screen, both labeled in the original frame.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-setup": {
+    "sources": [
+      "/archive-setup-225.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-experiments": {
+    "sources": [
+      "experiment-frame.webp",
+      "publishing-frame.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-pvp": {
+    "sources": [
+      "/archive-pvp-84.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  "story-burning": {
+    "sources": [
+      "burn-market-frame.webp"
+    ],
+    "treatment": "Full bleed native visual; optional second crop provides specific gameplay context, not a replacement interface.",
+    "dimensions": [
+      960,
+      720
+    ]
+  }
+}

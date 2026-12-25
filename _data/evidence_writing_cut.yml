@@ -1,74 +1,88 @@
 hero:
-  title: "Keep the part people would pause."
-  label: "Growth / From footage to a guide"
+  title: Keep the part people would pause.
+  label: Growth / From footage to a guide
   image: /assets/evidence/screening-still.webp
-  alt: "AllPassive walkthrough paused on the FaucetPay catalog with the headline Browse the faucet catalog."
-  note: "A frame from One Game, Two Loops. The catalog is only one piece of the video."
+  alt: AllPassive walkthrough paused on the FaucetPay catalog with the headline Browse the faucet catalog.
+  note: A frame from One Game, Two Loops. The catalog is only one piece of the video.
   video_url: https://youtu.be/dvf2df40z-Q?t=71
-intro: >-
-  I don’t need to turn a whole video into a written script. I need to find the
-  question that’s easier to answer if somebody can stop and look at the screen.
+intro: I don’t need to turn a whole video into a written script. I need to find the question that’s easier
+  to answer if somebody can stop and look at the screen.
 sections:
-  - id: turn-frame-into-guide
-    label: "From the footage / FaucetPay"
-    title: "The video shows where I went. The guide tells you what to compare."
-    image: /assets/two-loops/faucetpay-catalog.webp
-    alt: "FaucetPay catalog from the recorded walkthrough, with a list of faucet offers."
-    caption: "The real catalog screen. The article explains which screen to use when you’re checking a payment instead."
-    body: >-
-      This is where I can look through faucets. But if the reader’s question
-      is “did my MiningBlocks payout arrive?”, I’d send them to the receiving
-      history, not ask them to follow the rest of the tour. The written guide
-      has time to explain which coin, amount and reference to check on both
-      sides.
-    callouts:
-      - label: "Keep in the video"
-        text: "The switch between the game and FaucetPay."
-      - label: "Keep in the guide"
-        text: "The checklist and what to do if a receipt does not match."
-    source_url: /earning/faucetpay-dutchycorp-payout-route.html
-    source_label: "See that detail in the finished guide"
-  - id: share-the-question
-    label: "After publishing / Pinterest"
-    title: "Share the question the guide actually answers."
-    image: /assets/growth-prints/guide.svg
-    alt: "Illustration comparing one section of the AllPassive video with the single payout question expanded in a guide."
-    caption: "An editorial diagram, not a screenshot of traffic or a claim about who clicked."
-    body: >-
-      I can share the entire experiment or just the part someone is trying to
-      figure out. If I’m talking about checking a payout, I link to that guide.
-      If I’m sharing the two routes together, the full video makes more sense.
-      The title and the link should tell people what they’re about to get, not
-      ask them to guess from a poster.
-    source_url: https://www.pinterest.com/pin/1139762618236306512/
-    source_label: "See the full-video pin I shared"
-  - id: field-check-1
-    label: Research checked · 23 Dec 2026
-    nav: Show the evidence
-    title: Keep the marketplace picture and explain the unit.
-    body: |-
-      In the original write-up, the marketplace screen does a job the narration can’t: a reader can pause over the listed items. The paragraph beside it explains why the price matters. That pairing is more useful than pasting a transcript or reassuring the reader that a listing sold when I don’t have a sale receipt.
+- id: turn-frame-into-guide
+  label: From the footage / FaucetPay
+  title: The video shows where I went. The guide tells you what to compare.
+  image: /assets/two-loops/faucetpay-catalog.webp
+  alt: FaucetPay catalog from the recorded walkthrough, with a list of faucet offers.
+  caption: The real catalog screen. The article explains which screen to use when you’re checking a payment
+    instead.
+  body: This is where I can look through faucets. But if the reader’s question is “did my MiningBlocks
+    payout arrive?”, I’d send them to the receiving history, not ask them to follow the rest of the tour.
+    The written guide has time to explain which coin, amount and reference to check on both sides.
+  callouts:
+  - label: Keep in the video
+    text: The switch between the game and FaucetPay.
+  - label: Keep in the guide
+    text: The checklist and what to do if a receipt does not match.
+  source_url: /earning/faucetpay-dutchycorp-payout-route.html
+  source_label: See that detail in the finished guide
+- id: share-the-question
+  label: After publishing / Pinterest
+  title: Share the question the guide actually answers.
+  image: /assets/growth-prints/guide.svg
+  alt: Illustration comparing one section of the AllPassive video with the single payout question expanded
+    in a guide.
+  caption: An editorial diagram, not a screenshot of traffic or a claim about who clicked.
+  body: I can share the entire experiment or just the part someone is trying to figure out. If I’m talking
+    about checking a payout, I link to that guide. If I’m sharing the two routes together, the full video
+    makes more sense. The title and the link should tell people what they’re about to get, not ask them
+    to guess from a poster.
+  source_url: https://www.pinterest.com/pin/1139762618236306512/
+  source_label: See the full-video pin I shared
+  callouts:
+  - label: Video
+    text: One recorded walkthrough can address several questions.
+  - label: Written guide
+    text: Link a reader to the section answering the question rather than another unrelated post.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Show the evidence
+  title: Keep the marketplace picture and explain the unit.
+  body: 'In the original write-up, the marketplace screen does a job the narration can’t: a reader can
+    pause over the listed items. The paragraph beside it explains why the price matters. That pairing
+    is more useful than pasting a transcript or reassuring the reader that a listing sold when I don’t
+    have a sale receipt.
 
-      [Author rules](https://www.publish0x.com/page/rules).
-    source_label: Browse the author’s public archive
-    source_url: https://www.publish0x.com/why-opportunities-are-leaving-pakistan
-    image: "/assets/evidence/edition-dec2026-publish0x-miningblocks-evidence.webp"
-    alt: Passage from the author’s Publish0x article beside a MiningBlocks marketplace
-      screenshot.
-    caption: Archived article footage, November 2026. The screen shows listings and
-      asking prices rather than completed trades.
-  - id: field-check-2
-    label: Research checked · 23 Dec 2026
-    nav: Give links a job
-    title: Which link would help someone who just read this?
-    body: |-
-      This footer gives readers a way to find another post or open a platform. It can’t tell me which link they followed. I’d place one descriptive link beside the question it answers. When measuring impact, check actual referral or traffic data. A reader tip on Publish0x is another outcome again, not a fixed payout per view.
 
-      [Author rules](https://www.publish0x.com/page/rules).
-    source_label: Tipping explained
-    source_url: https://www.publish0x.com/page/how-it-works
-    image: "/assets/evidence/edition-dec2026-publish0x-links.webp"
-    alt: Article footer from the archive with links to RollerCoin posts, a homepage
-      and MiningBlocks.
-    caption: The original link footer. A visible link is not an attributed visit, referral
-      signup or payout.
+    [Author rules](https://www.publish0x.com/page/rules).'
+  source_label: Browse the author’s public archive
+  source_url: https://www.publish0x.com/why-opportunities-are-leaving-pakistan
+  image: /assets/evidence/edition-dec2026-publish0x-miningblocks-evidence.webp
+  alt: Passage from the author’s Publish0x article beside a MiningBlocks marketplace screenshot.
+  caption: Archived article footage, November 2026. The screen shows listings and asking prices rather
+    than completed trades.
+  callouts:
+  - label: Marketplace evidence
+    text: The pictured listing explains an item decision.
+  - label: Caption
+    text: Tell the reader the currency and action rather than claiming a completed sale.
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: Give links a job
+  title: Which link would help someone who just read this?
+  body: 'This footer gives readers a way to find another post or open a platform. It can’t tell me which
+    link they followed. I’d place one descriptive link beside the question it answers. When measuring
+    impact, check actual referral or traffic data. A reader tip on Publish0x is another outcome again,
+    not a fixed payout per view.
+
+
+    [Author rules](https://www.publish0x.com/page/rules).'
+  source_label: Tipping explained
+  source_url: https://www.publish0x.com/page/how-it-works
+  image: /assets/evidence/edition-dec2026-publish0x-links.webp
+  alt: Article footer from the archive with links to RollerCoin posts, a homepage and MiningBlocks.
+  caption: The original link footer. A visible link is not an attributed visit, referral signup or payout.
+  callouts:
+  - label: Useful links
+    text: Link to the corresponding original guide or platform.
+  - label: Attribution
+    text: A visible link does not show whether someone followed it.

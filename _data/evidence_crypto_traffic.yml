@@ -1,64 +1,69 @@
 hero:
-  title: "One material. Three different records."
-  label: "MiningBlocks / FaucetPay / LeadsLeap"
+  title: One material. Three different records.
+  label: MiningBlocks / FaucetPay / LeadsLeap
   image: /archive-loop-145.webp
-  alt: "MiningBlocks Sell Material dialog open on top of the materials list."
-  note: "The sell dialog is an action I can take, not a completed trade."
+  alt: MiningBlocks Sell Material dialog open on top of the materials list.
+  note: The sell dialog is an action I can take, not a completed trade.
   video_url: https://youtu.be/hpemT8IXvII
-intro: >-
-  The game is where I can list something. The wallet is where I can check
-  if a withdrawal arrived. The ad report is where I can check if an ad ran.
-  Putting them in one video doesn't turn them into the same result.
+intro: The game is where I can list something. The wallet is where I can check if a withdrawal arrived.
+  The ad report is where I can check if an ad ran. Putting them in one video doesn't turn them into the
+  same result.
 sections:
-  - id: inspect-sell-material
-    label: "MiningBlocks / At 2:25"
-    title: "The sell dialog shows a choice, not a result."
-    image: /archive-loop-145.webp
-    alt: "The MiningBlocks Sell Material dialog from the recorded walkthrough."
-    caption: "Opening a listing screen shows the option to sell. It isn’t proof of a buyer or a withdrawal."
-    body: >-
-      This is where I start if a material isn't needed for a task. I check
-      what it is, what I could do with it and what people are asking for
-      similar items. I record a completed sale separately. For crypto, I
-      still check the [receiving account](faucetpay-dutchycorp-payout-route.html)
-      before treating it as money I got out.
-    source_url: https://youtu.be/hpemT8IXvII?t=145
-    source_label: "Watch the listing screen at 2:25"
-    callouts:
-      - label: "In the game"
-        text: "Compare the item and currency before you think about the price."
-      - label: "In the wallet"
-        text: "Look for a receipt that matches your withdrawal, not an offer on a faucet page."
-  - id: inspect-credit-ad
-    label: "LeadsLeap / At 8:20"
-    title: "A credit can get an ad shown."
-    image: /archive-loop-500.webp
-    alt: "LeadsLeap My Credit Ads screen from the recording."
-    caption: "The video’s ad screen lets me follow a campaign. It isn’t evidence someone joined."
-    body: >-
-      My first check is in the ad account. My next is at the link I sent
-      people to. If I put an article in the ad, I look for visits to that
-      article; if I ask for a signup, I check the list itself. If I can’t
-      connect a result to the campaign, I leave that part unknown.
-    source_url: https://youtu.be/hpemT8IXvII?t=500
-    source_label: "See the Credit Ads screen at 8:20"
-  - id: field-check-1
-    label: Research checked · 23 Dec 2026
-    nav: Choose a destination
-    title: A cheap view can be the wrong visitor.
-    body: |-
-      For an allowed promotion, I’d tag the link by source and decide in advance what a useful result looks like. A person who reads the landing page is different from a request that just hits the URL. Keep paid-to-click or incentivized traffic away from AdSense pages: Google specifically warns against these traffic sources.
+- id: inspect-sell-material
+  label: MiningBlocks / At 2:25
+  title: The sell dialog shows a choice, not a result.
+  image: /archive-loop-145.webp
+  alt: The MiningBlocks Sell Material dialog from the recorded walkthrough.
+  caption: Opening a listing screen shows the option to sell. It isn’t proof of a buyer or a withdrawal.
+  body: This is where I start if a material isn't needed for a task. I check what it is, what I could
+    do with it and what people are asking for similar items. I record a completed sale separately. For
+    crypto, I still check the [receiving account](faucetpay-dutchycorp-payout-route.html) before treating
+    it as money I got out.
+  source_url: https://youtu.be/hpemT8IXvII?t=145
+  source_label: Watch the listing screen at 2:25
+  callouts:
+  - label: In the game
+    text: Compare the item and currency before you think about the price.
+  - label: In the wallet
+    text: Look for a receipt that matches your withdrawal, not an offer on a faucet page.
+- id: inspect-credit-ad
+  label: LeadsLeap / At 8:20
+  title: A credit can get an ad shown.
+  image: /archive-loop-500.webp
+  alt: LeadsLeap My Credit Ads screen from the recording.
+  caption: The video’s ad screen lets me follow a campaign. It isn’t evidence someone joined.
+  body: My first check is in the ad account. My next is at the link I sent people to. If I put an article
+    in the ad, I look for visits to that article; if I ask for a signup, I check the list itself. If I
+    can’t connect a result to the campaign, I leave that part unknown.
+  source_url: https://youtu.be/hpemT8IXvII?t=500
+  source_label: See the Credit Ads screen at 8:20
+  callouts:
+  - label: Credit allocation
+    text: Read the campaign allocation and date range.
+  - label: Destination counter
+    text: A page-view or signup must appear in the destination’s own record before I attribute it.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Choose a destination
+  title: A cheap view can be the wrong visitor.
+  body: 'For an allowed promotion, I’d tag the link by source and decide in advance what a useful result
+    looks like. A person who reads the landing page is different from a request that just hits the URL.
+    Keep paid-to-click or incentivized traffic away from AdSense pages: Google specifically warns against
+    these traffic sources.
 
-      [The Real Tracker](https://leadsleap.com/therealtracker/).
-    source_label: Google traffic policy
-    source_url: https://support.google.com/adsense/answer/1348729
-  - id: field-check-2
-    label: Research checked · 23 Dec 2026
-    nav: Separate the payout
-    title: A second transfer doesn’t double what I earned.
-    body: |-
-      Suppose rewards arrive in FaucetPay and I send some out to fund a permitted campaign. The first credit is my incoming amount. The second movement is a cost or transfer. If the fee makes a tiny transfer uneconomical, waiting may leave more of that balance for the experiment.
 
-      [Withdrawal help](https://faq.faucetpay.io/knowledge-base/how-can-i-withdraw-my-earnings/).
-    source_label: Current withdrawal fee table
-    source_url: https://faucetpay.io/fees
+    [The Real Tracker](https://leadsleap.com/therealtracker/).'
+  source_label: Google traffic policy
+  source_url: https://support.google.com/adsense/answer/1348729
+- id: field-check-2
+  label: Research checked · 23 Dec 2026
+  nav: Separate the payout
+  title: A second transfer doesn’t double what I earned.
+  body: 'Suppose rewards arrive in FaucetPay and I send some out to fund a permitted campaign. The first
+    credit is my incoming amount. The second movement is a cost or transfer. If the fee makes a tiny transfer
+    uneconomical, waiting may leave more of that balance for the experiment.
+
+
+    [Withdrawal help](https://faq.faucetpay.io/knowledge-base/how-can-i-withdraw-my-earnings/).'
+  source_label: Current withdrawal fee table
+  source_url: https://faucetpay.io/fees

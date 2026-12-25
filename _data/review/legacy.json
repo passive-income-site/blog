@@ -1,0 +1,167 @@
+{
+  "miningblocks": {
+    "refs": {
+      "https://miningblocks.club/?Referral=112280": "MiningBlocks"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title",
+      "earlier-reading",
+      "next-reading"
+    ]
+  },
+  "rollercoin": {
+    "refs": {
+      "https://rollercoin.com/?r=lr91xa72": "RollerCoin"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title",
+      "earlier-reading",
+      "next-reading"
+    ]
+  },
+  "subterra": {
+    "refs": {
+      "https://subterra.run/i/1F5E5D2F": "Open Subterra"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "guide",
+      "pool",
+      "s2",
+      "withdraw",
+      "s4",
+      "sources"
+    ]
+  },
+  "beefarm": {
+    "refs": {
+      "https://beemining.online/?ref=SKJWH3W8": "Open BeeFarm"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "guide",
+      "hive",
+      "bank",
+      "limit",
+      "s4",
+      "sources"
+    ]
+  },
+  "dutchycorp": {
+    "refs": {
+      "https://autofaucet.dutchycorp.space/?r=anasbashir69&s=Your_Source": "Open Final Autoclaim"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title"
+    ]
+  },
+  "mein-ppc": {
+    "refs": {
+      "https://mein-ppc.com/register?ref=acorpsek": "Mein.PPC"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title"
+    ]
+  },
+  "satoflow": {
+    "refs": {
+      "https://www.clicks-hits.com/faucet/visit.php?r=cCk3hU73": "SatoFlow Surf destination (sponsored PTP link)"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title",
+      "how-it-works",
+      "rules",
+      "advertising",
+      "my-test",
+      "links"
+    ]
+  },
+  "zerads": {
+    "refs": {
+      "https://zerads.com/?view=join&ref=anasbashir69": "Open ZerAds"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title",
+      "how-it-works",
+      "archive",
+      "checklist",
+      "payouts",
+      "links"
+    ]
+  },
+  "leadsleap": {
+    "refs": {
+      "https://leadsleap.com/?r=karoshi11": "Open LeadsLeap",
+      "https://lltrco.com/?r=karoshi31": "My Traffic Co-op"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title"
+    ]
+  },
+  "ptp-history": {
+    "refs": {},
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title"
+    ]
+  },
+  "faucetpay": {
+    "refs": {
+      "https://faucetpay.io/r/7521825": "FaucetPay"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title",
+      "earlier-reading",
+      "next-reading"
+    ]
+  },
+  "binance": {
+    "refs": {
+      "https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_LHGZS&utm_source=referral_entrance": "Open Binance"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "main",
+      "hero-title",
+      "payout",
+      "move",
+      "learn",
+      "ecosystem",
+      "referral"
+    ]
+  },
+  "publish0x": {
+    "refs": {
+      "https://www.publish0x.com/why-opportunities-are-leaving-pakistan/passive-income-in-2026-platforms-i-actually-use-and-what-the-xywdgog?a=openOWr4a7": "Passive income platforms I use",
+      "https://www.publish0x.com/why-opportunities-are-leaving-pakistan/strategic-breakdown-for-the-upcoming-rollercoin-freon-season-xmgekng?a=openOWr4a7": "RollerCoin Freon season breakdown"
+    },
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title",
+      "earlier-reading",
+      "next-reading"
+    ]
+  },
+  "hive": {
+    "refs": {},
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title"
+    ]
+  },
+  "steem": {
+    "refs": {},
+    "ids": [
+      "allpassive-structured-data",
+      "ap-article-title"
+    ]
+  }
+}

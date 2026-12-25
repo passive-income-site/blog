@@ -1,59 +1,63 @@
 hero:
-  title: "Same league. Different starting power."
-  label: "RollerCoin / Freon season"
+  title: Same league. Different starting power.
+  label: RollerCoin / Freon season
   image: /archive-freon-126.jpg
-  alt: "Frame from the Freon video showing the tank and comparing accounts with different amounts of miner power."
-  note: "From the 60 day season video. The league cap is the one discussed in that recording."
+  alt: Frame from the Freon video showing the tank and comparing accounts with different amounts of miner
+    power.
+  note: From the 60 day season video. The league cap is the one discussed in that recording.
   video_url: https://youtu.be/bBjd82e9O7k
-intro: >-
-  Two people can be close to the same league cap without having the same rig.
-  That’s why I look at power from miners by itself before changing my strategy
-  for a Freon season.
+intro: Two people can be close to the same league cap without having the same rig. That’s why I look at
+  power from miners by itself before changing my strategy for a Freon season.
 sections:
-  - id: choose-what-to-burn
-    label: "Inventory / At 1:04"
-    title: "Start with what you’re not using."
-    image: /archive-freon-64.jpg
-    alt: "A video frame about looking through unused RollerCoin miners before burning."
-    caption: "The inventory has things I could give up. It does not show what the next crate will return."
-    body: >-
-      I start with miners I can’t place or that have been sitting idle. I still
-      ask whether they’d be worth keeping or listing first. A crate is another
-      possible use of those miners, not earnings I already have.
-    source_url: https://youtu.be/bBjd82e9O7k?t=64
-    source_label: "Watch the inventory check at 1:04"
-    callouts:
-      - label: "What leaves the rig?"
-        text: "Compare the setup you can actually run after the burn, not just the crate."
-  - id: compare-miner-power
-    label: "Power / At 2:06"
-    title: "Read the miner line before the total."
-    image: /archive-freon-126.jpg
-    alt: "A frame comparing miner power and showing the Freon bar."
-    caption: "The comparison in the video is about composition of power, not two measured payouts."
-    body: >-
-      In the example, one setup gets a lot more of its power from bonuses than
-      the other. The 370 EH cap discussed in the recording isn’t a current
-      limit to use blindly. Check the league you’re actually in, then compare
-      your own setup with and without the boost.
-    source_url: https://youtu.be/bBjd82e9O7k?t=126
-    source_label: "See the miner power comparison at 2:06"
-    metric:
-      - label: "Example A / miner power"
-        value: "60 EH"
-        bar: 30
-        note: "Illustrative setup from the recording."
-      - label: "Example B / miner power"
-        value: "200+ EH"
-        bar: 100
-        note: "Bar stops at the stated 200 EH reference, not a payout scale."
-  - id: field-check-1
-    label: Research checked · 23 Dec 2026
-    nav: Read the winter update
-    title: The return of Freon doesn’t restore every old rate.
-    body: |-
-      RollerCoin’s winter season announcement schedules December 8, 2026 through February 9, 2027 and confirms Freon’s return. The tank in this article is still an archived account screen. Before deciding whether to fill it, I’d read its current capacity, current fill and the resulting temporary bonus separately. Temporary boosts do not count toward automatic league promotion.
+- id: choose-what-to-burn
+  label: Inventory / At 1:04
+  title: Start with what you’re not using.
+  image: /archive-freon-64.jpg
+  alt: A video frame about looking through unused RollerCoin miners before burning.
+  caption: The inventory has things I could give up. It does not show what the next crate will return.
+  body: I start with miners I can’t place or that have been sitting idle. I still ask whether they’d be
+    worth keeping or listing first. A crate is another possible use of those miners, not earnings I already
+    have.
+  source_url: https://youtu.be/bBjd82e9O7k?t=64
+  source_label: Watch the inventory check at 1:04
+  callouts:
+  - label: What leaves the rig?
+    text: Compare the setup you can actually run after the burn, not just the crate.
+- id: compare-miner-power
+  label: Power / At 2:06
+  title: Read the miner line before the total.
+  image: /archive-freon-126.jpg
+  alt: A frame comparing miner power and showing the Freon bar.
+  caption: The comparison in the video is about composition of power, not two measured payouts.
+  body: In the example, one setup gets a lot more of its power from bonuses than the other. The 370 EH
+    cap discussed in the recording isn’t a current limit to use blindly. Check the league you’re actually
+    in, then compare your own setup with and without the boost.
+  source_url: https://youtu.be/bBjd82e9O7k?t=126
+  source_label: See the miner power comparison at 2:06
+  metric:
+  - label: Example A / miner power
+    value: 60 EH
+    bar: 30
+    note: Illustrative setup from the recording.
+  - label: Example B / miner power
+    value: 200+ EH
+    bar: 100
+    note: Bar stops at the stated 200 EH reference, not a payout scale.
+  callouts:
+  - label: Installed miners
+    text: Compare the base miner power before considering temporary event benefits.
+  - label: Freon window
+    text: Account for how long the boost applies and which league band it affects.
+- id: field-check-1
+  label: Research checked · 23 Dec 2026
+  nav: Read the winter update
+  title: The return of Freon doesn’t restore every old rate.
+  body: 'RollerCoin’s winter season announcement schedules December 8, 2026 through February 9, 2027 and
+    confirms Freon’s return. The tank in this article is still an archived account screen. Before deciding
+    whether to fill it, I’d read its current capacity, current fill and the resulting temporary bonus
+    separately. Temporary boosts do not count toward automatic league promotion.
 
-      [League FAQ](https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues).
-    source_label: Winter season
-    source_url: https://rollercoin.com/blog/new-season-slope-to-the-top
+
+    [League FAQ](https://faq.rollercoin.com/rollercoin/f.a.q./homepage/22.-what-are-the-leagues).'
+  source_label: Winter season
+  source_url: https://rollercoin.com/blog/new-season-slope-to-the-top
