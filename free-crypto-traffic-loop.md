@@ -1,12 +1,15 @@
 ---
 layout: default
 evidence: crypto_traffic
-title: "The Exact Free Crypto & Traffic Loop I Actually Use Every Day"
-description: "How I used the MiningBlocks marketplace, checked withdrawals in FaucetPay and promoted links with LeadsLeap ad credits."
+title: "Can a game fund a small traffic experiment?"
+description: "Follow how I work with game items, check a receiving wallet and compare a permitted ad campaign, without confusing its traffic counts with conversions."
 date: 2026-11-25
 youtube_id: "hpemT8IXvII"
 platforms: [miningblocks, faucetpay, leadsleap]
 permalink: /earning/free-crypto-traffic-loop.html
+search_title: "MiningBlocks, FaucetPay and LeadsLeap: a free traffic experiment"
+poster_image: "/assets/card-art/story-free-traffic.webp"
+social_image: "/assets/card-art/story-free-traffic.webp"
 ---
 
 <figure class="article-video-embed">
