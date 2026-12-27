@@ -1,11 +1,14 @@
 ---
 layout: default
 evidence: roller_pvp
-title: "What’s Next for RollerCoin?! New PvP & 24-Hr Stream!"
-description: "What the Black Friday stream showed about Roller PvP, player support and the team’s plans at the time."
+title: "What did RollerCoin actually show about PvP?"
+description: "See what RollerCoin showed during its 24-hour stream, what the character abilities mean and which PvP features were announced at the time."
 date: 2026-11-28
 youtube_id: "i3IF09wijcM"
 platforms: [rollercoin]
+search_title: "RollerCoin PvP: characters, gameplay preview and roadmap"
+poster_image: "/assets/card-art/story-pvp.webp"
+social_image: "/assets/card-art/story-pvp.webp"
 ---
 
 <figure class="article-video-embed">

@@ -1,6 +1,9 @@
 ---
 layout: default
-title: RollerCoin posts
+title: "RollerCoin articles"
+search_title: "RollerCoin experiments archive: leagues, Freon and gameplay"
+description: "Browse dated RollerCoin guides, actual setup experiments, league changes, marketplace decisions, burning events and game previews."
+social_image: "/assets/card-art/story-miner-decision.webp"
 ---
 
 

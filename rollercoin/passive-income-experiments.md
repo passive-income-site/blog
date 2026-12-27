@@ -1,8 +1,8 @@
 ---
 evidence: passive_journal
 layout: default
-title: "RollerCoin, Writing & Video Making: My Passive Income Experiments"
-description: A look at my RollerCoin Freon setup, MiningBlocks experiments, writing, and the video-making process behind it all.
+title: "Can a game, a blog and a video support each other?"
+description: "See how I combined virtual miners, marketplace choices, original articles and videos in a series of small online experiments."
 image: /rollercoin/images/featured-thumbnail.png
 labels:
   - Passive Income
@@ -10,6 +10,9 @@ labels:
 date: 2026-12-14
 youtube_id: "Ual_SejwxjI"
 platforms: [rollercoin, miningblocks, publish0x]
+search_title: "RollerCoin, MiningBlocks and blogging: my earning experiments"
+poster_image: "/assets/card-art/story-experiments.webp"
+social_image: "/assets/card-art/story-experiments.webp"
 ---
 
 <figure class="article-video-embed">

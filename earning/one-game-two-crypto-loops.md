@@ -1,8 +1,8 @@
 ---
 layout: default
 evidence: two_loops
-title: "One Game, Two Loops: How I Use Small Crypto Payouts and Ads"
-description: "I use MiningBlocks for tasks, the marketplace and ads, FaucetPay to receive small withdrawals, and platforms like DutchyCorp and LeadsLeap to test what I do next."
+title: "One game, two routes. What can I actually do with the reward?"
+description: "Follow the two distinct routes through a game, player market, payout wallet and ad-credit test, with screenshots showing how each works."
 date: "2026-12-18 09:27:00 +0500"
 youtube_id: "dvf2df40z-Q"
 editorial_title: true
@@ -14,6 +14,9 @@ loop_notes:
   platform-loop: "See how I decide whether to keep a miner, list a reward, or use Blocks to test an ad."
 cover_image: "/assets/two-loops/youtube-cover.webp"
 permalink: /earning/one-game-two-crypto-loops.html
+search_title: "MiningBlocks earning routes: crypto withdrawal vs ad credits"
+poster_image: "/assets/card-art/story-two-loops.webp"
+social_image: "/assets/card-art/story-two-loops.webp"
 ---
 
 I can spend Blocks on an ad without withdrawing anything. I can also withdraw crypto without buying an ad. That sounds obvious now, but putting both on one diagram made it much easier to explain why I use the same game for two different things.

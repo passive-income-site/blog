@@ -1,8 +1,8 @@
 ---
 layout: default
 evidence: traffic_test
-title: "LeadsLeap Credit Ads: how I check where visits come from"
-description: "How I use LeadsLeap Credit Ads, Mein PPC and keep ad views separate from visits and signups."
+title: "I ran an ad. What happened next?"
+description: "See how I examined the delivery counters, page visits and a tagged destination when testing a LeadsLeap credit ad."
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops
@@ -13,6 +13,9 @@ loops: [payment-loop]
 loop_notes:
   payment-loop: "Keep a campaign’s reported views, destination visits, and actual signups in separate columns."
 permalink: /earning/leadsleap-ppc-traffic.html
+search_title: "LeadsLeap Credit Ads: measuring visits after an ad runs"
+poster_image: "/assets/card-art/story-leadsleap.webp"
+social_image: "/assets/card-art/story-leadsleap.webp"
 ---
 
 If I spend Blocks showing an ad for one of my articles, the number I care about is on my site: did anybody open that article? If the ad leads to a paid link instead, I have a different question: did the site count any of that traffic for payment? Choosing the page first makes the rest a lot easier.

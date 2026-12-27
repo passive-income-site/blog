@@ -1,0 +1,260 @@
+[
+  {
+    "route": "/",
+    "presentation_title": "Find a way to earn. Know what it takes.",
+    "search_title": "Ways to earn online: games, paid tasks, blogging & wallets",
+    "meta_description": "Explore earning activities with real game screens, task requirements, reward mechanisms, payment routes and connected systems."
+  },
+  {
+    "route": "/field-notes.html",
+    "presentation_title": "Experiments: what I tried and what changed my mind",
+    "search_title": "Online earning experiments: games, payouts & traffic",
+    "meta_description": "Follow real earning experiments, account views, decisions and updates. Choose mining games, payment routes, traffic tests or creator tools."
+  },
+  {
+    "route": "/platform-rollercoin.html",
+    "presentation_title": "Can playing a game build something that keeps mining?",
+    "search_title": "RollerCoin guide: start free, build power, choose a pool",
+    "meta_description": "Learn RollerCoin's arcade games, miners, reward pools, league power and Freon, with my real setup and withdrawal rules."
+  },
+  {
+    "route": "/rollercoin/pvp-and-24-hour-stream.html",
+    "presentation_title": "What did RollerCoin actually show about PvP?",
+    "search_title": "RollerCoin PvP: characters, gameplay preview and roadmap",
+    "meta_description": "See what RollerCoin showed during its 24-hour stream, what the character abilities mean and which PvP features were announced at the time."
+  },
+  {
+    "route": "/rollercoin/rollercoin-burning-event-freon.html",
+    "presentation_title": "Why would I sell or burn a miner I already own?",
+    "search_title": "RollerCoin burning event: using 50 RLT and waiting for Freon",
+    "meta_description": "Follow my 50 RLT race, the marketplace prices and the choice between burning unused miners and waiting for Freon."
+  },
+  {
+    "route": "/rollercoin/one-miner-too-many.html",
+    "presentation_title": "Why more mining power may not mean more income",
+    "search_title": "RollerCoin league rewards: why more power can pay less",
+    "meta_description": "My 200 EH/s decision, 41.247 EH/s of room in Diamond II, two BNB calculator readings and my later Freon update."
+  },
+  {
+    "route": "/platform-miningblocks.html",
+    "presentation_title": "Can daily tasks build a mining rig?",
+    "search_title": "MiningBlocks guide: free miners, boxes, market and ads",
+    "meta_description": "Set up a MiningBlocks rig, choose a coin pool, earn items and decide whether to mine, sell for crypto or spend Blocks on ads."
+  },
+  {
+    "route": "/platform-subterra.html",
+    "presentation_title": "What can you mine without buying your first miner?",
+    "search_title": "Subterra mining game guide: free miner, pools & withdrawals",
+    "meta_description": "Get a free Copper Miner, dig ore and craft upgrades in Subterra. Learn how SUBT, the five crypto pools and FaucetPay withdrawals differ."
+  },
+  {
+    "route": "/platform-beefarm.html",
+    "presentation_title": "How much honey does it take to get a dollar?",
+    "search_title": "BeeFarm guide: honey production, USDT conversion & payout",
+    "meta_description": "Set up a hive with bee slots and shelf bonuses, collect honey, convert it to USDT and understand BeeFarm's two bank minimums."
+  },
+  {
+    "route": "/platform-dutchycorp.html",
+    "presentation_title": "Which small online tasks actually reward you?",
+    "search_title": "DutchyCorp guide: faucets, paid clicks, offers and crypto",
+    "meta_description": "Understand Final Autoclaim's faucet claims, PTC views, shortlinks, games and provider offers, plus the separate advertising and payout routes."
+  },
+  {
+    "route": "/platform-mein-ppc.html",
+    "presentation_title": "Who earns when an online ad is shown?",
+    "search_title": "Mein.PPC guide: publishers, PTP, advertisers & payments",
+    "meta_description": "Understand how Mein.PPC publishers use website, PTP and shortlink advertising, how advertiser campaigns differ and what the payout conditions require."
+  },
+  {
+    "route": "/platform-faucetpay.html",
+    "presentation_title": "Where do all those tiny crypto payments actually go?",
+    "search_title": "FaucetPay guide: find faucets, receive crypto & fees",
+    "meta_description": "Use FaucetPay's directory, receiving history, Earn tools and fee table to follow a small crypto reward from sender to wallet."
+  },
+  {
+    "route": "/platform-publish0x.html",
+    "presentation_title": "Can reading an article reward both you and the writer?",
+    "search_title": "Publish0x guide: crypto tips, author rules & withdrawals",
+    "meta_description": "See how the reader-author tip split works, how original articles are discovered and what author and withdrawal requirements say."
+  },
+  {
+    "route": "/platform-hive.html",
+    "presentation_title": "What happens to your blog rewards after a vote?",
+    "search_title": "Hive and Ecency guide: posts, votes & reward cash-out",
+    "meta_description": "Choose a Hive community, create a post and understand votes, pending rewards, liquid HIVE/HBD, Hive Power and Ecency Points."
+  },
+  {
+    "route": "/platform-steem.html",
+    "presentation_title": "How can writing turn into a token reward?",
+    "search_title": "Steemit guide: communities, votes, STEEM and payouts",
+    "meta_description": "Find a Steemit topic or writing challenge, understand votes and reward estimates, and identify which credited token balance can be transferred."
+  },
+  {
+    "route": "/platform-leadsleap.html",
+    "presentation_title": "Can you get paid for viewing ads?",
+    "search_title": "LeadsLeap guide: ad viewing, credits, cash & traffic co-op",
+    "meta_description": "Understand LeadsLeap paid personal ad-view credits, Credit Encashment, Daily Active Bonus, Traffic Co-op, PPC and the separate advertising tools."
+  },
+  {
+    "route": "/platform-satoflow.html",
+    "presentation_title": "When does opening a link become a reward?",
+    "search_title": "SatoFlow PTP guide: valid visits, satoshi rates & payout",
+    "meta_description": "Understand eligible unique visits, the eight-second rule, permitted traffic and the posted satoshi rate and withdrawal minimum."
+  },
+  {
+    "route": "/platform-zerads.html",
+    "presentation_title": "When does an ad budget become a publisher’s reward?",
+    "search_title": "ZerAds guide: advertiser bids, publisher ZER & withdrawals",
+    "meta_description": "Compare ZerAds advertising formats, campaign delivery, publisher balance collection and the ZER withdrawal route."
+  },
+  {
+    "route": "/platform-ptp-history.html",
+    "presentation_title": "Can an ad view or a link visit earn anything?",
+    "search_title": "Paid-to-click and paid-to-promote: how viewing rewards work",
+    "meta_description": "Learn how eligible PTC ad views and PTP link visits earn credit, how advertisers buy delivery, and how publisher rewards differ."
+  },
+  {
+    "route": "/platform-binance.html",
+    "presentation_title": "Can you use a crypto wallet without trading?",
+    "search_title": "Binance without trading: crypto deposits, learning & vouchers",
+    "meta_description": "See how to receive compatible crypto, check deposit networks, and distinguish Learn and Earn, reward vouchers and referral tasks."
+  },
+  {
+    "route": "/platforms.html",
+    "presentation_title": "Which earning route fits the time you have?",
+    "search_title": "Earning platforms directory: compare games, tasks, writing & wallets",
+    "meta_description": "Compare 15 guides by activity, starter requirements, reward types and payment route before deciding which platform to try."
+  },
+  {
+    "route": "/passive-loops.html",
+    "presentation_title": "Can one earning experiment fund another?",
+    "search_title": "Passive income systems: game items, wallets and ad routes",
+    "meta_description": "See how game gear, Blocks, actual crypto receipts, permitted ads and written guides can connect in distinct practical flows."
+  },
+  {
+    "route": "/earning-guides.html",
+    "presentation_title": "Three things to check before you spend or withdraw",
+    "search_title": "Earning guides: mining purchases, traffic tests & withdrawals",
+    "meta_description": "Practical checklists for miner purchases, traceable traffic, and verifying whether a crypto withdrawal reached a wallet."
+  },
+  {
+    "route": "/growth-blog.html",
+    "presentation_title": "How can one video become a useful guide?",
+    "search_title": "How I turn a YouTube video into guides and readers",
+    "meta_description": "Follow my MiningBlocks video through the source screenshots, an article, a shareable poster and the visits I can measure."
+  },
+  {
+    "route": "/rollercoin/",
+    "presentation_title": "What I’ve learned from RollerCoin so far",
+    "search_title": "RollerCoin experiments archive: leagues, Freon and gameplay",
+    "meta_description": "Browse dated RollerCoin guides, actual setup experiments, league changes, marketplace decisions, burning events and game previews."
+  },
+  {
+    "route": "/posts/",
+    "presentation_title": "Find a guide or experiment by topic",
+    "search_title": "AllPassive article library: online earning guides and experiments",
+    "meta_description": "Find platform walkthroughs, wallet receipts, traffic tests, mining game experiments and creator tools in the full article library."
+  },
+  {
+    "route": "/guide-rollercoin-rlt.html",
+    "presentation_title": "Before you buy a miner, which numbers matter?",
+    "search_title": "RollerCoin RLT guide: miner power, price and value",
+    "meta_description": "Compare permanent miner power, bonuses, asking prices and what you can keep or sell before spending RLT."
+  },
+  {
+    "route": "/guide-measure-traffic-test.html",
+    "presentation_title": "Did the ad buy a real visit or just a number?",
+    "search_title": "How to measure a traffic test: ad views, visits and signups",
+    "meta_description": "Set a destination and a measurable success target, compare an ad report with visits and signups, and separate delivery from actual results."
+  },
+  {
+    "route": "/guide-check-a-withdrawal.html",
+    "presentation_title": "How do you know a withdrawal actually arrived?",
+    "search_title": "Verify a crypto withdrawal: sender, wallet receipt and fee",
+    "meta_description": "Match a sending record, coin, receiving-wallet amount and fee before calling any crypto transfer an earning."
+  },
+  {
+    "route": "/growth-video-into-a-blog.html",
+    "presentation_title": "How do you turn footage into a post worth reading?",
+    "search_title": "Turn a YouTube video into an article with real screenshots",
+    "meta_description": "Learn how I pick a question from a video, show relevant frames, write an answer and share it with people who need that specific guide."
+  },
+  {
+    "route": "/growth-voice-before-music.html",
+    "presentation_title": "Why I listen to my voice before adding music",
+    "search_title": "Editing voiceover: why I cut pauses before adding music",
+    "meta_description": "My approach to listening through an unfinished voiceover, keeping useful pauses and deciding where music helps the explanation."
+  },
+  {
+    "route": "/growth-learn-one-tool.html",
+    "presentation_title": "What can you learn if you practice one thing at a time?",
+    "search_title": "Learning creative software with small repeatable exercises",
+    "meta_description": "A short approach to practicing one useful creative skill at a time, using a real node-based visual exercise as an example."
+  },
+  {
+    "route": "/growth-github-pages-custom-domain.html",
+    "presentation_title": "How I gave a small website its own address",
+    "search_title": "GitHub Pages custom domain: my AllPassive setup",
+    "meta_description": "Follow how I published a site, connected its domain and checked the DNS destination and HTTPS without moving to a different host."
+  },
+  {
+    "route": "/earning/faucetpay-dutchycorp-payout-route.html",
+    "presentation_title": "Who actually sent my tiny crypto payment?",
+    "search_title": "FaucetPay payment example: tracking 0.2844 USDT from Mein.PPC",
+    "meta_description": "Follow my receiving record to the company that sent it and see how I compare a separate MiningBlocks and DutchyCorp ad route."
+  },
+  {
+    "route": "/earning/free-crypto-traffic-loop.html",
+    "presentation_title": "Can a game fund a small traffic experiment?",
+    "search_title": "MiningBlocks, FaucetPay and LeadsLeap: a free traffic experiment",
+    "meta_description": "Follow how I work with game items, check a receiving wallet and compare a permitted ad campaign, without confusing its traffic counts with conversions."
+  },
+  {
+    "route": "/earning/leadsleap-ppc-traffic.html",
+    "presentation_title": "I ran an ad. What happened next?",
+    "search_title": "LeadsLeap Credit Ads: measuring visits after an ad runs",
+    "meta_description": "See how I examined the delivery counters, page visits and a tagged destination when testing a LeadsLeap credit ad."
+  },
+  {
+    "route": "/earning/miningblocks-tasks-boxes-marketplace.html",
+    "presentation_title": "Can a task box help me build my mining setup?",
+    "search_title": "MiningBlocks daily tasks, box rewards & marketplace experiment",
+    "meta_description": "See my daily task list, inspect possible box rewards and compare keeping a miner with listing items on the MiningBlocks market."
+  },
+  {
+    "route": "/earning/one-game-two-crypto-loops.html",
+    "presentation_title": "One game, two routes. What can I actually do with the reward?",
+    "search_title": "MiningBlocks earning routes: crypto withdrawal vs ad credits",
+    "meta_description": "Follow the two distinct routes through a game, player market, payout wallet and ad-credit test, with screenshots showing how each works."
+  },
+  {
+    "route": "/earning/what-is-passive-income.html",
+    "presentation_title": "What keeps earning when I close my laptop?",
+    "search_title": "What is passive income? Active work vs ongoing earning systems",
+    "meta_description": "My examples of virtual mining, articles and audience-building explain which tasks require me to be present and which can continue afterward."
+  },
+  {
+    "route": "/rollercoin/freon-season-and-burning-events.html",
+    "presentation_title": "What do I do with miners I’m not using?",
+    "search_title": "RollerCoin Freon vs burning events: managing miners & league power",
+    "meta_description": "Compare unused miners, permanent power and the Freon season's effect on league decisions in the recorded event."
+  },
+  {
+    "route": "/rollercoin/league-reset-freon-plan.html",
+    "presentation_title": "What happens when your league target suddenly moves?",
+    "search_title": "RollerCoin league reset: Freon, miner power & the new cap",
+    "meta_description": "See the old and new league readings, my base miner power and calculator scenario, and why I reassessed a plan to buy Freon."
+  },
+  {
+    "route": "/rollercoin/my-free-to-play-setup.html",
+    "presentation_title": "How far can you get in a mining game without depositing?",
+    "search_title": "RollerCoin free-to-play setup: mining power, pools and withdrawals",
+    "meta_description": "See my recorded free-to-play RollerCoin setup, why I chose XRP over a higher estimate and the decisions behind miners and events."
+  },
+  {
+    "route": "/rollercoin/passive-income-experiments.html",
+    "presentation_title": "Can a game, a blog and a video support each other?",
+    "search_title": "RollerCoin, MiningBlocks and blogging: my earning experiments",
+    "meta_description": "See how I combined virtual miners, marketplace choices, original articles and videos in a series of small online experiments."
+  }
+]

@@ -1,12 +1,15 @@
 ---
 evidence: league_reset
 layout: default
-title: "Is RollerCoin Freon worth it? What changed after my league reset"
-description: "Is RollerCoin Freon worth it after a league reset? I compare the boost with my base miner power and explain why I’m not buying it automatically."
+title: "What happens when your league target suddenly moves?"
+description: "See the old and new league readings, my base miner power and calculator scenario, and why I reassessed a plan to buy Freon."
 date: 2026-12-10
 youtube_id: "P5H9ZLyt0uQ"
 editorial_title: true
 platforms: [rollercoin]
+search_title: "RollerCoin league reset: Freon, miner power & the new cap"
+poster_image: "/assets/card-art/story-league.webp"
+social_image: "/assets/card-art/story-league.webp"
 ---
 
 <figure class="article-video-embed">
