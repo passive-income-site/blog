@@ -1,14 +1,14 @@
 ---
 layout: default
 evidence: start_here
-title: "What is passive income? Start with the work."
-description: "If I close my laptop, what keeps going? Here’s how I tell passive income from a side hustle, and where I’d start with writing, mining games or a first crypto payout."
+title: "What keeps earning when I close my laptop?"
+description: "My examples of virtual mining, articles and audience-building explain which tasks require me to be present and which can continue afterward."
 date: "2026-12-20 01:30:00 +0500"
 permalink: /earning/what-is-passive-income.html
 sitemap: true
-poster_image: /beginner-passive-poster.svg
+poster_image: "/assets/card-art/story-passive.webp"
 cover_image: /beginner-passive-poster.svg
-social_image: /beginner-passive-poster.webp
+social_image: "/assets/card-art/story-passive.webp"
 platforms: [publish0x, miningblocks, faucetpay]
 glance:
   - label: What can keep earning?
@@ -17,6 +17,7 @@ glance:
   - label: What should I try first?
     note: Pick writing, a mining game or checking a first payout.
     to: "#where-id-start"
+search_title: "What is passive income? Active work vs ongoing earning systems"
 ---
 
 <link rel="stylesheet" href="{{ '/start-field.css' | relative_url }}?v=first-steps">

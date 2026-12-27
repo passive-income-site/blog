@@ -1,8 +1,8 @@
 ---
 layout: default
 evidence: miner_tasks
-title: "How I Use MiningBlocks: Daily Tasks, Boxes, and Marketplace Trades"
-description: "How I earn materials, decide what to keep or list, and use Blocks to test an ad."
+title: "Can a task box help me build my mining setup?"
+description: "See my daily task list, inspect possible box rewards and compare keeping a miner with listing items on the MiningBlocks market."
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops
@@ -13,6 +13,9 @@ loops: [platform-loop]
 loop_notes:
   platform-loop: "An asking price is not a completed sale. Compare the listing before deciding what to do with a miner."
 permalink: /earning/miningblocks-tasks-boxes-marketplace.html
+search_title: "MiningBlocks daily tasks, box rewards & marketplace experiment"
+poster_image: "/assets/card-art/story-miningboxes.webp"
+social_image: "/assets/card-art/story-miningboxes.webp"
 ---
 
 Suppose I open a box and a miner drops. My first question isn’t “How much did I earn?” It’s “Do I want this in my rig?” If not, the marketplace gives me another option. [Here's where I return to mining in the video](https://youtu.be/dvf2df40z-Q?t=366).

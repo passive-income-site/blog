@@ -1,8 +1,8 @@
 ---
 layout: default
 evidence: payout_route
-title: "Who sent my FaucetPay payment? A Mein.PPC receipt and the MiningBlocks route"
-description: "How I read my historical Mein.PPC receipt in FaucetPay, and what records I would need to confirm a MiningBlocks withdrawal."
+title: "Who actually sent my tiny crypto payment?"
+description: "Follow my receiving record to the company that sent it and see how I compare a separate MiningBlocks and DutchyCorp ad route."
 date: "2026-12-18 09:26:00 +0500"
 sitemap: true
 series: two-loops
@@ -13,6 +13,9 @@ loops: [payment-loop]
 loop_notes:
   payment-loop: "Check the receiving wallet before treating a game balance as funds you can put toward a campaign."
 permalink: /earning/faucetpay-dutchycorp-payout-route.html
+search_title: "FaucetPay payment example: tracking 0.2844 USDT from Mein.PPC"
+poster_image: "/assets/card-art/story-wallet.webp"
+social_image: "/assets/card-art/story-wallet.webp"
 ---
 
 I use the game and the wallet almost as a pair, but they answer different questions. <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> tells me what I asked to withdraw. <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay</a> is where I check what actually arrived. If you’re following along for the first time, those are the only two screens you need. [Watch the switch to FaucetPay in my video](https://youtu.be/dvf2df40z-Q?t=71).
