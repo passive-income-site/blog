@@ -1,12 +1,15 @@
 ---
 evidence: burn_market
 layout: default
-title: "RollerCoin Burning Event: My 50 RLT Race and Why I Waited for Freon"
-description: "RollerCoin marketplace: listing price vs. actual sale, plus what I did with about 50 RLT from a race and why I waited for Freon."
+title: "Why would I sell or burn a miner I already own?"
+description: "Follow my 50 RLT race, the marketplace prices and the choice between burning unused miners and waiting for Freon."
 image: "/blog/rollercoin/assets/rollercoin-burning-event-freon/rollercoin-event-cover.webp"
 date: 2026-12-16
 youtube_id: "0o8WiyuvrE4"
 platforms: [rollercoin, miningblocks, faucetpay, mein-ppc]
+search_title: "RollerCoin burning event: using 50 RLT and waiting for Freon"
+poster_image: "/assets/card-art/story-burning.webp"
+social_image: "/assets/card-art/story-burning.webp"
 ---
 
 <figure class="article-video-embed">

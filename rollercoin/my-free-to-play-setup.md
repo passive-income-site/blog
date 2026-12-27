@@ -1,11 +1,14 @@
 ---
 layout: default
 evidence: roller_setup
-title: "RollerCoin is My #1 Passive Income Stream: Here’s My Setup"
-description: "My free-to-play setup, why I was mining XRP, and what I checked before treating a calculator estimate as earnings."
+title: "How far can you get in a mining game without depositing?"
+description: "See my recorded free-to-play RollerCoin setup, why I chose XRP over a higher estimate and the decisions behind miners and events."
 date: 2026-11-08
 youtube_id: "EdJBgOZufFw"
 platforms: [rollercoin]
+search_title: "RollerCoin free-to-play setup: mining power, pools and withdrawals"
+poster_image: "/assets/card-art/story-setup.webp"
+social_image: "/assets/card-art/story-setup.webp"
 ---
 
 <figure class="article-video-embed">

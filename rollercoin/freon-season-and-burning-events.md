@@ -1,11 +1,14 @@
 ---
 layout: default
 evidence: freon_season
-title: "RollerCoin 60 Day Freon Season vs Burning Events: How to Stay Under the  League Cap"
-description: "How I compared miner power, unused miners and Freon ahead of a longer RollerCoin season."
+title: "What do I do with miners I’m not using?"
+description: "Compare unused miners, permanent power and the Freon season's effect on league decisions in the recorded event."
 date: 2026-11-30
 youtube_id: "bBjd82e9O7k"
 platforms: [rollercoin]
+search_title: "RollerCoin Freon vs burning events: managing miners & league power"
+poster_image: "/assets/card-art/story-freon.webp"
+social_image: "/assets/card-art/story-freon.webp"
 ---
 
 <figure class="article-video-embed">
