@@ -138,6 +138,14 @@
   ],
   "stories": [
     {
+      "id": "story-miner-decision",
+      "path": "/rollercoin/one-miner-too-many.html",
+      "type": "ROLLERCOIN",
+      "accent": "#ffd35b",
+      "title": "200 EH/s on offer. Only 41 left in my league.",
+      "summary": "The prize, my live league meter and two BNB estimates that changed my mind."
+    },
+    {
       "id": "story-miningboxes",
       "path": "/earning/miningblocks-tasks-boxes-marketplace.html",
       "type": "MININGBLOCKS",
@@ -247,7 +255,7 @@
       "type": "ROLLERCOIN",
       "accent": "#eabd8c",
       "title": "Why I waited for Freon after 50 RLT.",
-      "summary": "A marketplace listing is not a sale. Here\u2019s what I did with my race rewards."
+      "summary": "A marketplace listing is not a sale. Here’s what I did with my race rewards."
     }
   ]
 }
