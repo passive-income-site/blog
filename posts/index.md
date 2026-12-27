@@ -1,6 +1,9 @@
 ---
 layout: default
-title: All posts
+title: "All articles"
+search_title: "AllPassive article library: online earning guides and experiments"
+description: "Find platform walkthroughs, wallet receipts, traffic tests, mining game experiments and creator tools in the full article library."
+social_image: "/assets/card-art/story-passive.webp"
 ---
 
 # All posts
