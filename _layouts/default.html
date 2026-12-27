@@ -64,7 +64,10 @@
 <header class="pagehead"><p class="label">The AllPassive library</p><h1>{{ page.title | escape }}</h1>
 {% if page.path == 'rollercoin/index.md' %}<p>Race notes, miner prices, season changes, and the screenshots behind my decisions.</p>
 {% elsif page.path == 'earning/index.md' %}<p>My earning experiments, from the cost of one test to what showed up in the wallet.</p>
-{% else %}<p>The dated notes behind the roadmaps: what I tested, what changed, and what I found.</p>{% endif %}</header>
+{% else %}<p>How games pay, where crypto arrives, what an ad actually does, and how I make and publish my work.</p>{% endif %}</header>
+{% if page.path == 'posts/index.md' %}
+{{ content }}
+{% else %}
 <section class="section archive-picks" aria-labelledby="archive-title"><h2 id="archive-title">{% if page.path == 'rollercoin/index.md' %}RollerCoin articles{% else %}Updates and video notes{% endif %}</h2>
 <div class="grid recent-grid ascii-archive-grid">
  {% assign edition_number = 0 %}
@@ -92,6 +95,7 @@
 </div>
 {% capture other_articles %}{% for entry in site.pages %}{% assign folder = entry.path | split: '/' | first %}{% assign kind = entry.path | split: '/' | last %}{% if entry.archive != false and entry.title and kind != 'index.md' and kind != 'README.md' %}{% unless archive_paths contains entry.path or entry.path == two_loops_primary or entry.youtube_id %}{% if folder == 'rollercoin' or folder == 'earning' %}{% unless page.path == 'rollercoin/index.md' and folder != 'rollercoin' %}<li><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>{% if entry.description %}<small>{{ entry.description | escape }}</small>{% endif %}</li>{% endunless %}{% endif %}{% endunless %}{% endif %}{% endfor %}{% endcapture %}
 {% assign extra = other_articles | strip %}{% if extra != '' %}<h2 style="margin-top:2rem">More articles</h2><ul class="rows">{{ extra }}</ul>{% endif %}</section>
+{% endif %}
 <section class="section archive-more"><div class="section-head"><h2>Go deeper</h2></div><div class="grid"><article class="card"><h3>Platforms</h3><p>Find RollerCoin, MiningBlocks, FaucetPay, and Publish0x notes in one place.</p><a href="{{ '/platforms.html' | relative_url }}?v=beginner">Compare the platforms →</a></article><article class="card"><h3>Loops and guides</h3><p>See how I document a test, a video, or a payout.</p><a href="{{ '/passive-loops.html' | relative_url }}">See the loops →</a><br><a href="{{ '/earning-guides.html' | relative_url }}">Read the earning guides →</a></article><article class="card"><h3>Growth</h3><p>How I connect my videos, articles and links.</p><a href="{{ '/growth-blog.html' | relative_url }}?v=visual-guide">Follow the publishing route →</a></article></div></section>
 {% else %}
 {% assign article_note = site.data.ascii_article_notes[page.url] %}
