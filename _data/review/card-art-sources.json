@@ -312,5 +312,15 @@
       960,
       720
     ]
+  },
+  "story-miner-decision": {
+    "sources": [
+      "/assets/miner-field-note/cover.webp"
+    ],
+    "treatment": "Approved AllPassive video cover with the complete frame preserved.",
+    "dimensions": [
+      960,
+      720
+    ]
   }
 }
