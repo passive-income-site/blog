@@ -75,3 +75,14 @@ body.ap-edition.ascii-journal .ap-shell .ap-nav>a:hover,body.ap-edition.ascii-jo
 body.ap-edition.ap-story-dossiers .archive-card>img.card-photo{object-fit:contain!important;background:var(--rv-page)!important;aspect-ratio:4/3;min-height:0!important;border:0!important}
 body.ap-edition.ap-story-dossiers .archive-card{overflow:hidden}
 @media(max-width:700px){.ae-guide .ae-hero h1{font-size:clamp(2.5rem,11vw,3.2rem)}}
+
+/* Article archive: keep complete editorial cover compositions visible. */
+.article-archive-complete .archive-picks>h2{font-size:clamp(1.65rem,3vw,2.45rem)!important;line-height:1.14!important;letter-spacing:-.035em;margin:0 0 18px!important}
+.article-archive-complete .archive-picks{margin-top:30px!important;margin-bottom:44px!important}
+.article-archive-complete .ascii-archive-grid .recent-tile .ascii-cover-image{display:block!important;width:100%!important;height:auto!important;aspect-ratio:4/3!important;object-fit:contain!important;background:var(--rv-page)!important}
+.article-archive-complete .recent-tile{overflow:hidden!important}
+.article-archive-complete .recent-copy .small-label{color:var(--rv-accent)!important;font-size:11px!important;letter-spacing:.09em!important;line-height:1.5!important}
+.article-archive-complete .recent-copy h3{font-size:clamp(1.25rem,1.95vw,1.8rem)!important;line-height:1.16!important;letter-spacing:-.025em!important;margin:6px 0 10px!important}
+.article-archive-complete .recent-copy .recent-read{color:var(--rv-ice)!important;text-decoration:none!important;font-weight:750!important}
+body.ap-edition:has(.article-archive-complete) .pagehead{background:transparent!important}
+@media(max-width:600px){.article-archive-complete .archive-picks{margin:24px 0 32px!important}.article-archive-complete .archive-picks>h2{margin-bottom:14px!important}}
