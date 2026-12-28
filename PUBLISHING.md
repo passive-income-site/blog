@@ -80,3 +80,11 @@ Keep a primary button near the start and the full list at the end. For a new pla
 
 ## Atlas edition
 The root homepage has a Beginner interactive platform map and an Advanced systems view (deep link /#systems). Links load original evidence articles at their existing canonical URLs. The standalone detailed platform guides are platform-*.html with sitemap frontmatter; the field-notes.html index links all older visual essays. Keep the referral destinations as provided, use rel="sponsored nofollow", and disclose once before the first relevant link. A conditional route on the map is not a verified receipt. Keep public images in assets/evidence/; no private account details or unverified earnings claims.
+
+### Daily workspace and personal journal
+
+The daily archive lives at `/work/` and shows the newest **recorded** workday. Eight existing dates have permanent routes such as `/work/2026-12-28.html`; there are no routes for days without work. Add a record to the top of `_data/workdays.json` in descending ISO date order, then add one `work/YYYY-MM-DD.html` page using `layout: workday`, exact `permalink`, quoted ISO `workday`, article title, description, and `sitemap: true`. The archive automatically chooses the newest data entry.
+
+Group original outputs with actual published editions in each activity. Use readable platform names, real direct URLs, existing approved marks and relevant images. A review of a prior publication is not another upload; give it the Review label and link back to its original date. Keep unfinished projects as work in progress, and do not list draft-only posts or personal account dashboards as public publications. Put the workday's outcome and what's next at the bottom.
+
+Full personal journals remain distinct permanent articles, using the `work-journal` layout and `activity_url`. Give the journal its actual cover, public contextual links and captioned evidence instead of embedding a miniature full-page workspace screenshot. Add the article to the appropriate archive and link it from the day's activity. The existing historical routes are intentionally preserved.

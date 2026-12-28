@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }} | AllPassive</title>
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="theme-color" content="#19171c">
+<link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+<meta property="og:type" content="{% if page.kind == 'journal' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="AllPassive">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+{% if page.social_image %}<meta property="og:image" content="{{ page.social_image | absolute_url | escape }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ page.social_image | absolute_url | escape }}">{% endif %}
+<link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/k-content.css?v=20261228-workspace">
+<link rel="stylesheet" href="/work-activity.css?v=20261228">
+</head>
+<body class="ap-edition work-site"><a class="work-skip" href="#main">Skip to content</a>
+{% include atlas-shell.html part='head' %}
+<main class="work-main" id="main">{{ content }}</main>
+{% include atlas-shell.html part='foot' %}
+</body></html>

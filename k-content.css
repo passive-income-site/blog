@@ -164,3 +164,13 @@ body.ap-edition .article-archive-complete .archive-picks>h2{font-size:27px!impor
 body.ap-edition .k-extra-links{margin-top:8px;font-size:12px;color:var(--rv-muted)}
 body.ap-edition .k-extra-links summary{cursor:pointer;font-weight:650;color:var(--rv-muted);padding:4px 0}
 body.ap-edition .k-extra-links a{display:inline-block;margin:3px 13px 3px 0;padding:0;color:var(--rv-accent)!important;background:none!important;border:0!important;font-size:12px;min-height:auto}
+
+/* Direct link to the daily workspace. */
+
+.workspace-nav{font-weight:800!important;color:inherit!important;white-space:nowrap;text-decoration:none!important;border:1px solid currentColor!important;border-radius:5px;padding:5px 9px!important}
+.workspace-nav-short{display:none}
+.workspace-nav:hover,.workspace-nav[aria-current=page]{color:#f0d29a!important;border-color:#f0d29a!important}
+@media(max-width:850px){.workspace-nav-full{display:none}.workspace-nav-short{display:inline}.workspace-nav{padding:4px 7px!important}}
+
+body.ap-edition .k-mast .k-aux a.workspace-nav{border:1px solid #776384!important;background:#29252d!important;color:#e6d2f0!important}
+body.ap-edition .k-mast .k-aux a.workspace-nav:hover{border-color:#e9c175!important;color:#ffe0a4!important}

@@ -1,0 +1,78 @@
+{
+  "YouTube": {
+    "file": "youtube.svg",
+    "provider": "Simple Icons brand library",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/youtube.svg",
+    "brand": "YouTube"
+  },
+  "Rumble": {
+    "file": "rumble.svg",
+    "provider": "Simple Icons brand library",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/rumble.svg",
+    "brand": "Rumble"
+  },
+  "Publish0x": {
+    "file": "publish0x.png",
+    "provider": "existing approved AllPassive website asset"
+  },
+  "Substack": {
+    "file": "substack.svg",
+    "provider": "Simple Icons brand library",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/substack.svg",
+    "brand": "Substack"
+  },
+  "Medium": {
+    "file": "medium.svg",
+    "provider": "Simple Icons brand library",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/medium.svg",
+    "brand": "Medium"
+  },
+  "INLEO": {
+    "file": "inleo.png",
+    "source": "https://inleo.io/threads/v2",
+    "url": "https://inleo.io/icons/apple-touch-icon.png",
+    "provider": "declared website icon",
+    "size": [
+      180,
+      180
+    ]
+  },
+  "Dailymotion": {
+    "file": "dailymotion.png",
+    "source": "https://www.dailymotion.com/",
+    "url": "https://static.neon-ssr.dailymotion.com/neon-user-ssr/static/favicons/apple-icon-precomposed.12ce02f3a914dc2f3d6d.png",
+    "provider": "declared website icon",
+    "size": [
+      192,
+      192
+    ]
+  },
+  "3Speak": {
+    "file": "3speak.png",
+    "source": "https://3speak.tv/",
+    "url": "https://3speak.tv/3speak.jpeg",
+    "provider": "declared website icon",
+    "size": [
+      192,
+      192
+    ]
+  },
+  "TikTok": {
+    "file": "tiktok.svg",
+    "provider": "Simple Icons brand library",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/tiktok.svg",
+    "brand": "TikTok"
+  },
+  "Instagram": {
+    "file": "instagram.svg",
+    "provider": "Simple Icons brand library",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/instagram.svg",
+    "brand": "Instagram"
+  },
+  "Patreon": {
+    "file": "patreon.svg",
+    "provider": "Simple Icons brand library",
+    "source": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/patreon.svg",
+    "brand": "Patreon"
+  }
+}

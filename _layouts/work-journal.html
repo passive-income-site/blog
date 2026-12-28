@@ -1,0 +1,13 @@
+---
+layout: work-base
+---
+<article class="work-journal">
+  <header class="journal-header"><div class="work-journal-nav"><a href="/work/">What I’m building</a><span aria-hidden="true">/</span><a href="{{ page.activity_url }}">28 December workspace</a></div>
+    <p class="work-eyebrow">Personal journal · <time datetime="2026-12-28">28 December 2026</time></p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="journal-deck">{{ page.description | escape }}</p>
+    {% if page.social_image %}<figure class="journal-cover"><img src="{{ page.social_image | escape }}" alt="An illustrated cover for a day of learning and making" decoding="async" fetchpriority="high"></figure>{% endif %}
+  </header>
+  <div class="journal-body">{{ content }}</div>
+  <footer class="journal-end"><a class="work-button" href="{{ page.activity_url }}">Return to the day's activity trail</a><a href="/work/">Browse all recorded workdays</a></footer>
+</article>

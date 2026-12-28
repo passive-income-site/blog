@@ -1,0 +1,93 @@
+---
+layout: work-base
+---
+{% assign days = site.data.workdays %}
+{% assign latest = days | first %}
+{% if page.archive_home %}
+  {% assign day = latest %}
+{% else %}
+  {% assign day = days | where: "date", page.workday | first %}
+{% endif %}
+{% for item in days %}
+  {% if item.date == day.date %}
+    {% unless forloop.last %}{% assign older_index = forloop.index0 | plus: 1 %}{% assign older = days[older_index] %}{% endunless %}
+    {% unless forloop.first %}{% assign newer_index = forloop.index0 | minus: 1 %}{% assign newer = days[newer_index] %}{% endunless %}
+  {% endif %}
+{% endfor %}
+<header class="work-top">
+{% if page.archive_home %}
+<p class="work-eyebrow">The daily workspace</p>
+<h1>What I’m building.</h1>
+<p class="work-intro">Follow the things I learn, make and publish, one working day at a time.</p>
+{% else %}
+<a href="/work/" class="work-breadcrumb">What I’m building</a>
+{% endif %}
+</header>
+<nav class="work-date-nav" aria-label="Recorded workdays">
+  <div class="work-date-head"><h2>Choose a workday</h2><span>{{ days.size }} recorded days</span></div>
+  <ul class="work-dates">
+    {% for d in days %}
+      <li><a href="{{ d.path }}" {% if d.date == day.date %}aria-current="date"{% endif %}><time datetime="{{ d.date }}">{{ d.date | date: "%-d %b" }}</time>{% if forloop.first %}<span>Latest</span>{% endif %}<span class="work-sr-only"> — {{ d.title | escape }}</span></a></li>
+    {% endfor %}
+  </ul>
+</nav>
+<div class="work-day-header">
+  <time class="work-issue" datetime="{{ day.date }}">
+    <span>{{ day.date | date: "%A" }}</span>
+    <strong>{{ day.date | date: "%-d" }}</strong>
+    <span>{{ day.date | date: "%B %Y" }}</span>
+  </time>
+  <header>
+    <p class="work-eyebrow">{% if day.date == latest.date %}Latest from the desk{% else %}From the desk{% endif %}</p>
+    {% if page.archive_home %}<h2 class="work-headline">{{ day.title | escape }}</h2>{% else %}<h1 class="work-headline">{{ day.title | escape }}</h1>{% endif %}
+    <p class="work-day-description">{{ day.summary | escape }}</p>
+  </header>
+</div>
+<section aria-label="The activity trail" class="work-trail">
+  <div class="work-trail-header"><h2>The activity trail</h2><p>Follow the original work and its publications</p></div>
+  <ol class="work-activities">
+    {% for activity in day.activities %}
+    <li>
+      <article class="work-activity">
+        <div class="work-activity-body">
+          <p class="work-eyebrow">{{ activity.type | escape }}</p>
+          <h3>{{ activity.title | escape }}</h3>
+          <p>{{ activity.description | escape }}</p>
+          {% for output in activity.outputs %}
+            {% assign p = output.primary %}
+            <div class="work-output">
+              <a class="work-primary{% if p.image != '' %} has-image{% endif %}" href="{{ p.url | escape }}">
+                {% if p.image != '' %}<figure><img src="{{ p.image | escape }}" alt="{{ p.caption | escape }}" decoding="async" loading="lazy"><figcaption>{{ p.caption | escape }}</figcaption></figure>{% endif %}
+                <div class="work-primary-content">
+                  <span class="work-platform"><img src="{{ p.mark | escape }}" alt="" width="28" height="28"><span>{{ p.platform | escape }}{% if p.name != '' %} · {{ p.name | escape }}{% endif %}</span></span>
+                  <strong>{{ p.title | escape }}</strong>
+                  <span class="work-button">{{ p.kind | escape }} <span aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+              {% if output.note != '' %}<p class="work-note">{{ output.note | escape }}</p>{% endif %}
+              {% for group in output.distribution %}
+                <div class="work-distribution">
+                  <h4>{{ group.label | escape }}</h4>
+                  <div class="work-related">
+                    {% for link in group.links %}
+                    <a href="{{ link.url | escape }}"><img src="{{ link.mark | escape }}" alt="" width="28" height="28"><span><strong>{{ link.platform | escape }}</strong><small>{{ link.title | escape }}</small></span><span aria-hidden="true">↗</span></a>
+                    {% endfor %}
+                  </div>
+                </div>
+              {% endfor %}
+            </div>
+          {% endfor %}
+          {% if activity.reference %}<p class="work-ref"><a href="{{ activity.reference.url | escape }}">{{ activity.reference.title | escape }} <span aria-hidden="true">↗</span></a></p>{% endif %}
+          {% if activity.note != '' %}<p class="work-note">{{ activity.note | escape }}</p>{% endif %}
+        </div>
+      </article>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+<section class="work-wrapup"><h2>What came out of the day</h2><div><ul>{% for outcome in day.wrapup %}<li>{{ outcome | escape }}</li>{% endfor %}</ul><p class="work-next"><strong>What I’m trying next</strong>{{ day.next | escape }}</p></div></section>
+<nav class="work-bottom-nav" aria-label="Previous and next workdays">
+{% if older %}<a href="{{ older.path }}"><small>Older · {{ older.date | date: "%-d %B" }}</small><strong>{{ older.title | escape }}</strong></a>{% endif %}
+{% if newer %}<a href="{{ newer.path }}"><small>Newer · {{ newer.date | date: "%-d %B" }}</small><strong>{{ newer.title | escape }}</strong></a>{% endif %}
+</nav>
+<aside class="work-support"><div><h2>Between the Tabs</h2><p>My personal journal about learning, making videos, working with the laptop I have, and what happens between the projects.</p><a href="https://betweenthetabsjournal.substack.com/">Read the journal</a></div><div><h2>Support the visual work</h2><p>TouchDesigner tutorials, files and creative projects.</p><a href="https://www.patreon.com/c/corpsekaizen">Visit Patreon</a></div></aside>
