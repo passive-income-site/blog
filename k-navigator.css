@@ -366,3 +366,13 @@ body.refined.practical .top-links{gap:15px}
 .fallback-links li,.fallback-links p{font-size:13px;line-height:1.5;margin:8px 0}
 .fallback-links a{color:var(--cyan);text-decoration:underline}
 @media(max-width:700px){.fallback-links{grid-template-columns:1fr}.refined .top-links a[href="/platforms.html"]{display:inline-block}.refined .top-links a[href="/posts/"]{display:none}}
+
+/* Direct link to the daily workspace. */
+
+.workspace-nav{font-weight:800!important;color:inherit!important;white-space:nowrap;text-decoration:none!important;border:1px solid currentColor!important;border-radius:5px;padding:5px 9px!important}
+.workspace-nav-short{display:none}
+.workspace-nav:hover,.workspace-nav[aria-current=page]{color:#f0d29a!important;border-color:#f0d29a!important}
+@media(max-width:850px){.workspace-nav-full{display:none}.workspace-nav-short{display:inline}.workspace-nav{padding:4px 7px!important}}
+
+body.refined.practical .top-links a.workspace-nav{border:1px solid #776384!important;background:#29252d!important;color:#e6d2f0!important}
+body.refined.practical .top-links a.workspace-nav:hover{border-color:#e9c175!important;color:#ffe0a4!important}

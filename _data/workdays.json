@@ -1,0 +1,1164 @@
+[
+  {
+    "date": "2026-12-28",
+    "path": "/work/2026-12-28.html",
+    "title": "Making sound worth sharing",
+    "summary": "Chords in TouchDesigner, a new free lesson, and what I learned from yesterday’s video and journal.",
+    "wrapup": [
+      "Published the TouchDesigner Sound Lab lesson on Patreon.",
+      "Collected the day’s learning in a longer journal and kept the original videos and articles linked.",
+      "Kept Patch Studio and Creator Studio as ongoing projects, not finished releases.",
+      "Reviewed yesterday’s work without confusing a new video upload with a performance check."
+    ],
+    "next": "Keep building the chord and melody setups, then see what people find useful across the personal journal and earnings experiments.",
+    "activities": [
+      {
+        "type": "Creative tutorial · Published",
+        "title": "Making chords and melody inside TouchDesigner",
+        "description": "I started with several oscillators, then worked through how a chord can become a reusable component and how those components can be sequenced. The Sound Lab lesson puts the working setup and the concepts together.",
+        "note": "",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "Patreon",
+              "title": "TouchDesigner Sound Lab: Chords and Melody",
+              "url": "https://www.patreon.com/corpsekaizen/posts/touchdesigner-179611686",
+              "mark": "/assets/workspace/marks/patreon.svg",
+              "kind": "Read the post",
+              "name": "Free tutorial",
+              "image": "/assets/daily-work/dec28/journal-02-crossfade.png",
+              "caption": "The actual Cross CHOP chord transition from today’s lesson"
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      },
+      {
+        "type": "Personal journal",
+        "title": "How I Turn a Day of Learning Into Something Worth Sharing",
+        "description": "A longer look at learning to make music visually, the lightweight creative tools and dated workspace I’m still building, and how I want to make the work useful to another person.",
+        "note": "",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "AllPassive",
+              "title": "How I Turn a Day of Learning Into Something Worth Sharing",
+              "url": "/work/learning-into-something-worth-sharing.html",
+              "mark": "/allpassive-mark.svg",
+              "kind": "Read the post",
+              "name": "Full journal on AllPassive",
+              "image": "/assets/daily-work/dec28/journal-learning-cover.jpg",
+              "caption": "The full personal journal for 28 December"
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      },
+      {
+        "type": "Review",
+        "title": "What people opened: the RollerCoin walkthrough",
+        "description": "The earlier RollerCoin video gave me a useful question to revisit: what does a player gain by refusing a prize, rather than taking it? I checked how the video was doing while the comparison between title and cover pairs was still running.",
+        "note": "",
+        "reference": {
+          "title": "Read the workspace from the day it was published",
+          "url": "/work/2026-12-27.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "The 200 EH/s decision",
+              "url": "https://youtu.be/ZK4ypfYBSHc",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Walkthrough revisited",
+              "image": "/assets/miner-field-note/league-meter.webp",
+              "caption": "From the original walkthrough"
+            },
+            "note": "Original walkthrough from 27 December, revisited today.",
+            "distribution": []
+          }
+        ]
+      },
+      {
+        "type": "Review",
+        "title": "A personal essay started a different conversation",
+        "description": "The post is about trying to make more with the laptop I already have. The response was a reason to keep the journal personal rather than simply copying the game article.",
+        "note": "",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "Medium",
+              "title": "Trying to make more with the laptop I already have",
+              "url": "https://medium.com/p/a4371ec3f2fb",
+              "mark": "/assets/workspace/marks/medium.svg",
+              "kind": "Read the post",
+              "name": "Essay revisited",
+              "image": "",
+              "caption": ""
+            },
+            "note": "Read the original published article.",
+            "distribution": []
+          }
+        ]
+      },
+      {
+        "type": "Review",
+        "title": "The lesson from a week-old creative post",
+        "description": "I checked the earlier Strudel and TouchDesigner work again. The visible result and the explanation of what made it move work as a pair.",
+        "note": "",
+        "reference": {
+          "title": "See the original creative workspace",
+          "url": "/work/2026-12-19.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "Patreon",
+              "title": "How I used the Strudel code twice",
+              "url": "https://www.patreon.com/corpsekaizen/posts/178690040",
+              "mark": "/assets/workspace/marks/patreon.svg",
+              "kind": "Read the post",
+              "name": "Creative note revisited",
+              "image": "",
+              "caption": ""
+            },
+            "note": "The original Patreon post predates this day.",
+            "distribution": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "path": "/work/2026-12-27.html",
+    "title": "A miner I could win but didn’t want",
+    "summary": "The prize was 200 EH/s. My league meter had room for only about 41. That gap made a better story than a list of miners. There was a separate personal story about making more with the same laptop.",
+    "wrapup": [
+      "A game walkthrough and a personal article branch were both published. Open the one you came for.",
+      "The Dailymotion poem and two-game 3Speak video are separate projects from the YouTube miner walkthrough."
+    ],
+    "next": "Look at whether the walkthrough held viewers’ attention and whether the personal writing invited readers back.",
+    "activities": [
+      {
+        "type": "Earning experiment",
+        "title": "The miner I chose not to take",
+        "description": "The puzzle prize looked good until I opened the league meter. Instead of treating every power upgrade as progress, I compared the number on the prize with the room left in the league. The video and illustrated article follow that decision.",
+        "note": "The Rumble version is the same walkthrough; Publish0x approaches the question from a different angle.",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "Why I’m skipping the 200 EH/s miner",
+              "url": "https://youtu.be/ZK4ypfYBSHc",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Main walkthrough",
+              "image": "/assets/miner-field-note/blacklist.webp",
+              "caption": "Actual puzzle prize from my walkthrough"
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same video",
+                "links": [
+                  {
+                    "platform": "Rumble",
+                    "title": "Inside my RollerCoin mining rooms",
+                    "url": "https://rumble.com/v7kkidg-inside-my-rollercoin-mining-rooms-rewards-and-earnings-estimate.html",
+                    "mark": "/assets/workspace/marks/rumble.svg",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              },
+              {
+                "label": "Full written explanation",
+                "links": [
+                  {
+                    "platform": "AllPassive",
+                    "title": "The game decision, evidence and full walkthrough",
+                    "url": "/rollercoin/one-miner-too-many.html",
+                    "mark": "/allpassive-mark.svg",
+                    "kind": "Read the post",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              },
+              {
+                "label": "Another written angle",
+                "links": [
+                  {
+                    "platform": "Publish0x",
+                    "title": "When does playing to earn become a waste of time?",
+                    "url": "https://www.publish0x.com/why-opportunities-are-leaving-pakistan/when-does-playing-to-earn-become-a-waste-of-time-xmgeopz",
+                    "mark": "/assets/workspace/marks/publish0x.png",
+                    "kind": "Read the post",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Personal journal",
+        "title": "Trying to make more with the laptop I already have",
+        "description": "That was not the whole day. Instead of making another earning article for every website, I wrote about the laptop, the creative work, Patreon and the things I am trying to build.",
+        "note": "",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "Substack",
+              "title": "Fewer people on Patreon, more wires on my screen",
+              "url": "https://betweenthetabsjournal.substack.com/p/fewer-people-on-patreon-more-wires",
+              "mark": "/assets/workspace/marks/substack.svg",
+              "kind": "Read the post",
+              "name": "Main personal essay",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Adapted for their communities",
+                "links": [
+                  {
+                    "platform": "Medium",
+                    "title": "Trying to make more with the laptop I already have",
+                    "url": "https://medium.com/p/a4371ec3f2fb",
+                    "mark": "/assets/workspace/marks/medium.svg",
+                    "kind": "Read the post",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "INLEO",
+                    "title": "Fewer people on Patreon, more wires on my screen",
+                    "url": "https://inleo.io/@naman23/fewer-people-on-patreon-more-wires-on-my-screen-4ky",
+                    "mark": "/assets/workspace/marks/inleo.png",
+                    "kind": "Read the post",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "Publish0x",
+                    "title": "Making more with the laptop I already have",
+                    "url": "https://www.publish0x.com/yoink-yoink/trying-to-make-more-with-the-laptop-i-already-have-xqvlzok",
+                    "mark": "/assets/workspace/marks/publish0x.png",
+                    "kind": "Read the post",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Game video",
+        "title": "Two other games and how they make money",
+        "description": "This is a separate 3Speak feature about RollerCoin and MiningBlocks. It is not a second upload of the league decision.",
+        "note": "",
+        "reference": {
+          "title": "MiningBlocks guide",
+          "url": "/platform-miningblocks.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "3Speak",
+              "title": "I tested two crypto games",
+              "url": "https://3speak.tv/@naman23/i-tested-two-crypto-games-h-867",
+              "mark": "/assets/workspace/marks/3speak.png",
+              "kind": "Watch video",
+              "name": "Separate game video",
+              "image": "/assets/evidence/boxes.webp",
+              "caption": "Related MiningBlocks game screen"
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      },
+      {
+        "type": "Creative video",
+        "title": "What even has happened to me?",
+        "description": "An animated poem for the creative side of the workspace. A different audience, a different experiment, and a separate publication.",
+        "note": "",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "Dailymotion",
+              "title": "What even has happened to me?",
+              "url": "https://www.dailymotion.com/video/xc8qura",
+              "mark": "/assets/workspace/marks/dailymotion.png",
+              "kind": "Watch video",
+              "name": "Separate creative video",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "path": "/work/2026-12-26.html",
+    "title": "Two dollars for a task. Then what?",
+    "summary": "One task can pay for one stretch of your time. The question that makes it land for me is what happens next hour. I turned that into a short rather than a long earnings lesson.",
+    "wrapup": [
+      "The short and its matching editions are grouped under the same question."
+    ],
+    "next": "Keep the next test simple enough that I can tell which creative change helped.",
+    "activities": [
+      {
+        "type": "Short video",
+        "title": "The second hour is the real question",
+        "description": "A small task reward can sound like a good deal until you imagine doing the same task every hour. I took that thought into a short, with the joke first and the wider question afterwards.",
+        "note": "The Instagram version matches this project; its exact posting date was not visible.",
+        "reference": {
+          "title": "Read about active and passive income",
+          "url": "/earning/what-is-passive-income.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "You made $2 online. Now do it every hour.",
+              "url": "https://youtube.com/shorts/71x-jb2jDIk",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Original short",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same idea on other feeds",
+                "links": [
+                  {
+                    "platform": "TikTok",
+                    "title": "The hourly-task short",
+                    "url": "https://www.tiktok.com/@all.passive/video/7723504663571582216",
+                    "mark": "/assets/workspace/marks/tiktok.svg",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "Dailymotion",
+                    "title": "You made $2 online. Now do it every hour.",
+                    "url": "https://www.dailymotion.com/video/xc8dv2e",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "Instagram",
+                    "title": "Two dollars from a single online task",
+                    "url": "https://www.instagram.com/all.passive/reel/DhZ9v32gOc5/",
+                    "mark": "/assets/workspace/marks/instagram.svg",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "path": "/work/2026-12-24.html",
+    "title": "What happens after “make me a millionaire”?",
+    "summary": "The joke is the prompt. The rest of the short is the time it still takes to turn a suggestion into something useful.",
+    "wrapup": [
+      "The same idea appeared on several feeds; the Rumble link is included without assigning it a date I could not establish."
+    ],
+    "next": "Find another short question I can turn into a concrete example.",
+    "activities": [
+      {
+        "type": "Short video",
+        "title": "ChatGPT, make me a millionaire",
+        "description": "An AI suggestion is not a finished product. The short looks at the difference between asking for an idea and putting in the work to make the idea useful.",
+        "note": "The Rumble version matches the short; the exact posting date was not independently established.",
+        "reference": {
+          "title": "From a video to a useful article",
+          "url": "/growth-video-into-a-blog.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "ChatGPT, make me a millionaire",
+              "url": "https://youtube.com/shorts/w8NgM4cpe-c",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Original short",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Other editions of the short",
+                "links": [
+                  {
+                    "platform": "TikTok",
+                    "title": "The AI productivity trap",
+                    "url": "https://www.tiktok.com/@all.passive/video/7722768823362931986",
+                    "mark": "/assets/workspace/marks/tiktok.svg",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "Dailymotion",
+                    "title": "The AI productivity trap",
+                    "url": "https://www.dailymotion.com/video/xc7wwwm",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "Rumble",
+                    "title": "ChatGPT, make me a millionaire",
+                    "url": "https://rumble.com/shorts/v7kg7h8",
+                    "mark": "/assets/workspace/marks/rumble.svg",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "path": "/work/2026-12-23.html",
+    "title": "Which part of the season pass is actually free?",
+    "summary": "Five YouTube follow-ups separated a reward you can earn from power that expires and ad views that are not visitors.",
+    "wrapup": [
+      "The Frosty question and the pool-power checks are different tests."
+    ],
+    "next": "Keep reward eligibility separate from the mechanics of mining power.",
+    "activities": [
+      {
+        "type": "Game lesson",
+        "title": "Which part of the season pass is actually free?",
+        "description": "Frosty is a specific game reward. Start by checking the tasks and reward conditions rather than treating everything on the season page as one balance.",
+        "note": "",
+        "reference": {
+          "title": "RollerCoin guide",
+          "url": "/platform-rollercoin.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "RollerCoin Free Pass: How Do You Earn Frosty?",
+              "url": "https://youtube.com/shorts/oHokr3Yp8qc",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Free pass and Frosty",
+              "image": "/assets/evidence/furnace-frame.webp",
+              "caption": "Related RollerCoin season frame"
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      },
+      {
+        "type": "Game lesson",
+        "title": "Why the same power can produce a different reward",
+        "description": "Installed miners and temporary power are different readings. The pool share matters even when your own power has not changed.",
+        "note": "",
+        "reference": {
+          "title": "RollerCoin league story",
+          "url": "/rollercoin/league-reset-freon-plan.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "Which RollerCoin Mining Power Actually Stays?",
+              "url": "https://youtube.com/shorts/vVdOnUUiwME",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Which mining power stays?",
+              "image": "/assets/miner-field-note/league-meter.webp",
+              "caption": "Related league meter frame"
+            },
+            "note": "",
+            "distribution": []
+          },
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "Why RollerCoin Rewards Can Fall Even With the Same Power",
+              "url": "https://youtube.com/shorts/OSIT9oUGRwQ",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Why rewards can fall",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": []
+          },
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "RollerCoin Freon: A Bigger Tank Is Not a Fuller Tank",
+              "url": "https://youtube.com/shorts/CaV35H8fab0",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Tank capacity and Freon",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      },
+      {
+        "type": "Advertising experiment",
+        "title": "Do ad views turn into visitors?",
+        "description": "The ad-view count is one event. The visit to a page is another. I needed to find the second counter before calling an ad successful.",
+        "note": "",
+        "reference": {
+          "title": "Read the traffic experiment",
+          "url": "/earning/leadsleap-ppc-traffic.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "MiningBlocks: 6,692 Ad Views. But How Many Visitors?",
+              "url": "https://youtube.com/shorts/4k_YHLGz8RU",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Ad views versus visitors",
+              "image": "/assets/evidence/credits.webp",
+              "caption": "Related campaign dashboard"
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "path": "/work/2026-12-22.html",
+    "title": "A small batch of questions with screens for answers",
+    "summary": "I separated the things that were getting mixed together: a listing and a sale, game currency and crypto, the balance in the tank and the size of the tank.",
+    "wrapup": [
+      "The short videos cover distinct questions. The matching Dailymotion uploads stay next to their original subject rather than being counted as new ideas."
+    ],
+    "next": "Follow up where people need the longer explanation, rather than repeating the same short.",
+    "activities": [
+      {
+        "type": "Creator tools",
+        "title": "A domain and a laptop",
+        "description": "The site address, the software on a modest computer and the work that might continue while the laptop is off are different questions.",
+        "note": "",
+        "reference": {
+          "title": "Read the domain guide",
+          "url": "/growth-github-pages-custom-domain.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "I Paid $1 for My Domain. Not for Hosting.",
+              "url": "https://youtube.com/shorts/lDaxVIx14Mg",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Domain cost",
+              "image": "/assets/growth-prints/hostinger-dns-editor.webp",
+              "caption": "Related domain setup image"
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "I Paid $1 for My Domain. Not for Hosting.",
+                    "url": "https://www.dailymotion.com/video/xc7gaai",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "The Laptop Test: What Actually Keeps Earning?",
+              "url": "https://youtube.com/shorts/0Uaombny8uI",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "The laptop test",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "The Laptop Test: What Actually Keeps Earning?",
+                    "url": "https://www.dailymotion.com/video/xc7g9y6",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Payment lesson",
+        "title": "Which screen tells me what actually paid?",
+        "description": "The sender, currency and received balance tell me different things from an in-game dashboard. I wanted one clear place to check what I could actually move.",
+        "note": "",
+        "reference": {
+          "title": "Read the payment story",
+          "url": "/earning/faucetpay-dutchycorp-payout-route.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "FaucetPay Withdrawal Proof: Which Screen Actually Paid?",
+              "url": "https://youtube.com/shorts/7i_5o1a01z4",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Which screen actually paid?",
+              "image": "/assets/evidence/incoming-detail.webp",
+              "caption": "Related incoming-payment screen"
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "FaucetPay Withdrawal Proof: Which Screen Actually Paid?",
+                    "url": "https://www.dailymotion.com/video/xc7g9oi",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "RollerCoin RLT vs RST vs Crypto: What Can You Withdraw?",
+              "url": "https://youtube.com/shorts/9o72pbeDSuo",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "RLT, RST and crypto",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "RollerCoin RLT vs RST vs Crypto: What Can You Withdraw?",
+                    "url": "https://www.dailymotion.com/video/xc7gat6",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Mining lesson",
+        "title": "Power, listings and game currency",
+        "description": "A miner can be listed without selling. A game can display more total power without adding the corresponding league power. I made each test its own short.",
+        "note": "",
+        "reference": {
+          "title": "Read the market experiment",
+          "url": "/earning/miningblocks-tasks-boxes-marketplace.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "Does RollerCoin Actually Mine Crypto on Your Computer?",
+              "url": "https://youtube.com/shorts/6gyzIGWjeQ4",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Virtual mining on a laptop",
+              "image": "/assets/evidence/market.webp",
+              "caption": "Related marketplace screen"
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "Does RollerCoin Actually Mine Crypto on Your Computer?",
+                    "url": "https://www.dailymotion.com/video/xc7gaki",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "RollerCoin Marketplace: 6.2 RLT Listed, Zero Sold",
+              "url": "https://youtube.com/shorts/m6Ba89TY4Co",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Asking price and sale",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "RollerCoin Marketplace: 6.2 RLT Listed, Zero Sold",
+                    "url": "https://www.dailymotion.com/video/xc7g8xi",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "RollerCoin Power Explained: Current Power vs Miners vs League",
+              "url": "https://youtube.com/shorts/_6sAwtUp_jE",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Three readings of power",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "RollerCoin Power Explained: Current Power vs Miners vs League",
+                    "url": "https://www.dailymotion.com/video/xc7g7f2",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "primary": {
+              "platform": "Dailymotion",
+              "title": "Which RollerCoin Mining Power Actually Stays?",
+              "url": "https://www.dailymotion.com/video/xc7g842",
+              "mark": "/assets/workspace/marks/dailymotion.png",
+              "kind": "Watch video",
+              "name": "Which mining power stays?",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": []
+          },
+          {
+            "primary": {
+              "platform": "Dailymotion",
+              "title": "Why RollerCoin Rewards Can Fall Even With the Same Power",
+              "url": "https://www.dailymotion.com/video/xc7g6oi",
+              "mark": "/assets/workspace/marks/dailymotion.png",
+              "kind": "Watch video",
+              "name": "Why rewards fall",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": []
+          },
+          {
+            "primary": {
+              "platform": "Dailymotion",
+              "title": "MiningBlocks: 6,692 Ad Views. But How Many Visitors?",
+              "url": "https://www.dailymotion.com/video/xc7g98q",
+              "mark": "/assets/workspace/marks/dailymotion.png",
+              "kind": "Watch video",
+              "name": "Ad views and visitors",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": []
+          },
+          {
+            "primary": {
+              "platform": "Dailymotion",
+              "title": "RollerCoin Freon: A Bigger Tank Is Not a Fuller Tank",
+              "url": "https://www.dailymotion.com/video/xc7gb72",
+              "mark": "/assets/workspace/marks/dailymotion.png",
+              "kind": "Watch video",
+              "name": "Freon and tank size",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      },
+      {
+        "type": "Event lesson",
+        "title": "Take the event apart before you chase it",
+        "description": "One deadline belongs to a vote, another to a forge event. The five miners and the fast track each need their own explanation.",
+        "note": "",
+        "reference": {
+          "title": "Read the season story",
+          "url": "/rollercoin/freon-season-and-burning-events.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "Do 5 Silent Night Miners Make Krampus Free? | RollerCoin",
+              "url": "https://youtube.com/shorts/rnXwt-B-OC4",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Five Silent Night miners",
+              "image": "/assets/evidence/furnace-frame.webp",
+              "caption": "Related event screen"
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "Do 5 Silent Night Miners Make Krampus Free?",
+                    "url": "https://www.dailymotion.com/video/xc7g66y",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "Krampus Fast Track: 30 Hours to 3 in RollerCoin",
+              "url": "https://youtube.com/shorts/NVdl-dnr73A",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Krampus fast track",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "Krampus Fast Track: 30 Hours to 3 in RollerCoin",
+                    "url": "https://www.dailymotion.com/video/xc7g5ji",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "RollerCoin Christmas Vote vs Forge: Two Different Deadlines",
+              "url": "https://youtube.com/shorts/M5Xa4Cp_iN4",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Vote versus forge deadline",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Same short",
+                "links": [
+                  {
+                    "platform": "Dailymotion",
+                    "title": "RollerCoin Christmas Vote vs Forge: Two Different Deadlines",
+                    "url": "https://www.dailymotion.com/video/xc7g4oq",
+                    "mark": "/assets/workspace/marks/dailymotion.png",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "path": "/work/2026-12-20.html",
+    "title": "One game, two different jobs",
+    "summary": "MiningBlocks lets me do something inside the game and use a balance for an advert. Calling both “earning” hid the useful bit. One side makes the credit; the other spends it.",
+    "wrapup": [
+      "The article follows in-game credits, ads and wallet payments separately. The site overview is a different video."
+    ],
+    "next": "Make the next video and written guide easier to navigate together.",
+    "activities": [
+      {
+        "type": "Article",
+        "title": "One game can leave me with two different jobs",
+        "description": "MiningBlocks has a game economy and an ad side. The written versions show why it matters to separate earning an item, spending a credit and following a wallet payment.",
+        "note": "",
+        "reference": {
+          "title": "Read the full AllPassive article",
+          "url": "/earning/one-game-two-crypto-loops.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "Medium",
+              "title": "One game, two loops",
+              "url": "https://medium.com/p/f6ecb2141c37",
+              "mark": "/assets/workspace/marks/medium.svg",
+              "kind": "Read the post",
+              "name": "Practical article",
+              "image": "/assets/evidence/tasks.webp",
+              "caption": "Actual MiningBlocks task screen from the longer story"
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Adapted for Publish0x",
+                "links": [
+                  {
+                    "platform": "Publish0x",
+                    "title": "Small crypto payouts and ads",
+                    "url": "https://www.publish0x.com/why-opportunities-are-leaving-pakistan/one-game-two-loops-how-i-use-small-crypto-payouts-and-ads-xeoxzqv",
+                    "mark": "/assets/workspace/marks/publish0x.png",
+                    "kind": "Read the post",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Website video",
+        "title": "Where I put the games, wallets and tests",
+        "description": "A separate walkthrough of the site and the place I built for the material.",
+        "note": "",
+        "reference": {
+          "title": "See how I turn a video into a guide",
+          "url": "/growth-video-into-a-blog.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "YouTube",
+              "title": "Where I put the games, wallets and tests",
+              "url": "https://youtu.be/5WWVRQBAs5E",
+              "mark": "/assets/workspace/marks/youtube.svg",
+              "kind": "Watch video",
+              "name": "Separate site overview video",
+              "image": "/assets/evidence/screening-still.webp",
+              "caption": "Related footage from the video-to-blog workflow"
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "path": "/work/2026-12-19.html",
+    "title": "One piece of code, two different jobs",
+    "summary": "I used the Strudel editor as part of the picture as well as the source of the music. Seeing the same thing do both jobs finally gave me a way to explain the setup.",
+    "wrapup": [
+      "A longer technical article, companion creative video and separate short note."
+    ],
+    "next": "Show the creative result as well as the code behind it.",
+    "activities": [
+      {
+        "type": "Creative workflow",
+        "title": "How I made music move an image",
+        "description": "The Strudel editor generated part of the visible work as well as the sound. The video is a useful companion to the fuller written explanation.",
+        "note": "",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "Patreon",
+              "title": "How I made music move an image in TouchDesigner",
+              "url": "https://www.patreon.com/corpsekaizen/posts/how-i-made-music-178689461",
+              "mark": "/assets/workspace/marks/patreon.svg",
+              "kind": "Read the post",
+              "name": "Full creative article",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Companion visual walkthrough",
+                "links": [
+                  {
+                    "platform": "YouTube",
+                    "title": "Two Strudel builds on the creative channel",
+                    "url": "https://youtu.be/0hwObRM1BNw",
+                    "mark": "/assets/workspace/marks/youtube.svg",
+                    "kind": "Watch video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Companion note",
+        "title": "The short version: I used the code twice",
+        "description": "I kept a smaller note alongside the more detailed creative workflow. They have separate jobs; they are not one post counted twice.",
+        "note": "",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "Patreon",
+              "title": "The short version: I used the code twice",
+              "url": "https://www.patreon.com/corpsekaizen/posts/178690040",
+              "mark": "/assets/workspace/marks/patreon.svg",
+              "kind": "Read the post",
+              "name": "Separate short note",
+              "image": "",
+              "caption": ""
+            },
+            "note": "",
+            "distribution": []
+          }
+        ]
+      }
+    ]
+  }
+]
