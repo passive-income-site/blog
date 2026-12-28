@@ -26,7 +26,7 @@ I use <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">Lead
 
 ![My LeadsLeap dashboard with the advertising and email tools in the same account.]({{ '/assets/two-loops/leadsleap-dashboard.webp' | relative_url }})
 
-For traffic, I've used ads on <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> and paid to click walls like <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet</a>. I've also tried <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>. With a paid link, eligible visits can count toward earnings without a visitor signing up. A qualifying referral is a different outcome. I check what the destination permits before spending credits on either.
+For traffic, I've used ads on <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a> and paid to click walls like <a href="/platform-dutchycorp.html">DutchyCorp Autofaucet (archived guide)</a>. I've also tried <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>. With a paid link, eligible visits can count toward earnings without a visitor signing up. A qualifying referral is a different outcome. I check what the destination permits before spending credits on either.
 
 ### Pick the destination before the ad
 
@@ -63,4 +63,4 @@ The dashboard and the examples are from [my AllPassive video](https://youtu.be/d
 - <a href="https://leadsleap.com/?r=karoshi11" rel="sponsored nofollow">LeadsLeap</a>
 - <a href="https://mein-ppc.com/register?ref=acorpsek" rel="sponsored nofollow">Mein PPC</a>
 - <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a>
-- <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet</a>
+- <a href="/platform-dutchycorp.html">DutchyCorp Autofaucet (archived guide)</a>

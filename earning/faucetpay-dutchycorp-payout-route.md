@@ -44,7 +44,7 @@ For the payment itself, I check the wallet history and compare the coin and amou
 
 ## My campaign routine
 
-Sometimes I put part of a payout toward a paid to click campaign on <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet</a>. Before moving it I check the coin, network and any minimum the receiving site shows. Funding that campaign is an expense. It's still the same money that came out of the game.
+Sometimes I put part of a payout toward a paid to click campaign on <a href="/platform-dutchycorp.html">DutchyCorp Autofaucet (archived guide)</a>. Before moving it I check the coin, network and any minimum the receiving site shows. Funding that campaign is an expense. It's still the same money that came out of the game.
 
 What interests me is whether that ad sends someone to a page I promote. A referral that qualifies under the faucet’s rules may earn points I can use for another ad. That part takes a campaign, a visitor and qualifying activity. None of it happens just because the wallet received crypto. If my only goal was to check the withdrawal, I stop there.
 
@@ -63,5 +63,5 @@ The catalog above comes from my [AllPassive walkthrough](https://youtu.be/dvf2df
 ## My referral links
 
 - <a href="https://faucetpay.io/r/7521825" rel="sponsored nofollow">FaucetPay</a>
-- <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet</a>
+- <a href="/platform-dutchycorp.html">DutchyCorp Autofaucet (archived guide)</a>
 - <a href="https://miningblocks.club/?Referral=112280" rel="sponsored nofollow">MiningBlocks</a>

@@ -24,14 +24,14 @@ const compatIds=['map','systems','explore','route','start','platform-search','fi
 function maintainAnchors(){const el=document.querySelector('.legacy-anchors');if(!el)return;el.replaceChildren();for(const id of compatIds){if(!document.getElementById(id)){const span=document.createElement('span');span.id=id;el.append(span)}}}
 function page(v,scroll=true,navigate=true){
  view=v;all('[data-view]').forEach(b=>{if(b.dataset.view===v)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
- const hash={start:'start',route:'route/'+active.preset+'/'+active.platform,explore:'explore',path:'my-path',articles:'fieldnotes'}[v];if(navigate && (location.hash!=='#'+hash || location.search))history.pushState(null,'','/#'+hash);
+ const hash={start:'start',route:'route/'+active.preset+'/'+active.platform,explore:'explore',path:'my-path',articles:'fieldnotes'}[v];if(navigate && (location.hash!=='#'+hash || location.search))history.pushState(null,'','/navigator/#'+hash);
  document.querySelector('.legacy-anchors')?.replaceChildren();
  ({start:renderStart,route:renderRoute,explore:renderExplore,path:renderPath,articles:renderArticles}[v]||renderStart)();maintainAnchors();
  if(scroll)window.scrollTo({top:0,behavior:'instant'})
 }
 function setRoute(preset,id,scroll=true){let pre=presetList[preset],p=byId[id||pre.ids[0]];if(!p)return;let r={preset,platform:p.id,stage:1,checks:[false,false,false]},old=paths.find(x=>key(x)===key(r));if(old)r={...old,checks:[...(old.checks||[false,false,false])]};active=r;page('route',scroll)}
 function activatePlatform(id){let p=byId[id];if(p)setRoute(presetList[active.preset].ids.includes(id)?active.preset:presetFor(p),id)}
-const featureArticle=()=>{const s=stories[0];return '<a class="feature" href="'+s.url+'"><div class="feature-label"><span>Latest experiment · RollerCoin</span><span>Dec 26</span></div><img src="assets/miner-field-note/blacklist.webp" alt="Recorded RollerCoin Blacklist miner prize"><div class="feature-content"><span class="micro feature-caption">The 200 EH/s Blacklist prize, from my recording</span><h2>'+esc(s.title)+'</h2><p>'+esc(s.description)+'</p><span class="feature-link">Read the experiment ↗</span></div></a>'}
+const featureArticle=()=>{const s=stories[0];return '<a class="feature" href="'+s.url+'"><div class="feature-label"><span>Latest experiment · RollerCoin</span><span>Dec 26</span></div><img src="/assets/miner-field-note/blacklist.webp" alt="Recorded RollerCoin Blacklist miner prize"><div class="feature-content"><span class="micro feature-caption">The 200 EH/s Blacklist prize, from my recording</span><h2>'+esc(s.title)+'</h2><p>'+esc(s.description)+'</p><span class="feature-link">Read the experiment ↗</span></div></a>'}
 function breadcrumb(parts){return '<div class="breadcrumb"><button type="button" data-jump="start">Start</button>'+parts.map((s,i)=>'<span>›</span>'+(i===parts.length-1?'<strong>'+esc(s)+'</strong>':'<span>'+esc(s)+'</span>')).join('')+'</div>'}
 function presetButton(id){let p=presetList[id];return '<button type="button" class="preset" data-preset="'+id+'"><i class="preset-icon" aria-hidden="true">'+p.icon+'</i><div><span class="meta">'+esc(p.eyebrow)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.short)+'</p></div><span class="go">View route →</span></button>'}
 function renderStart(){

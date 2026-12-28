@@ -174,3 +174,5 @@ body.ap-edition .k-extra-links a{display:inline-block;margin:3px 13px 3px 0;padd
 
 body.ap-edition .k-mast .k-aux a.workspace-nav{border:1px solid #776384!important;background:#29252d!important;color:#e6d2f0!important}
 body.ap-edition .k-mast .k-aux a.workspace-nav:hover{border-color:#e9c175!important;color:#ffe0a4!important}
+/* Consistent route navigation, even on compact touch screens. */
+@media(max-width:740px){.k-tabs{flex-wrap:wrap}.k-tabs a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;font-size:12px;padding-inline:6px}.k-aux a{display:inline-flex;align-items:center;min-height:40px}}
