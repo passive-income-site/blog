@@ -6,8 +6,9 @@
     "summary": "Chords in TouchDesigner, a new free lesson, and what I learned from yesterday’s video and journal.",
     "wrapup": [
       "Published the TouchDesigner Sound Lab lesson on Patreon.",
-      "Collected the day’s learning in a longer journal and kept the original videos and articles linked.",
-      "Kept Patch Studio and Creator Studio as ongoing projects, not finished releases.",
+      "Published the full journal on AllPassive and Substack, with related personal writing on Medium and in Town Square on Hive.",
+      "Published a separate BeeFarm article about the free route on INLEO / Hive.",
+      "Kept the lightweight TouchDesigner alternative and Creator Studio as ongoing projects, not finished releases.",
       "Reviewed yesterday’s work without confusing a new video upload with a performance check."
     ],
     "next": "Keep building the chord and melody setups, then see what people find useful across the personal journal and earnings experiments.",
@@ -52,6 +53,78 @@
               "name": "Full journal on AllPassive",
               "image": "/assets/daily-work/dec28/journal-learning-cover.jpg",
               "caption": "The full personal journal for 28 December"
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "Also published on Substack",
+                "links": [
+                  {
+                    "platform": "Substack",
+                    "title": "How I Turn a Day of Learning Into Something Worth Sharing",
+                    "url": "https://betweenthetabsjournal.substack.com/p/how-i-turn-a-day-of-learning-into",
+                    "mark": "/assets/workspace/marks/substack.svg",
+                    "kind": "Read the post",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              },
+              {
+                "label": "Related personal essay on Medium",
+                "links": [
+                  {
+                    "platform": "Medium",
+                    "title": "Finish One Small Thing Before You Start Another",
+                    "url": "https://medium.com/@anasbashir69/finish-one-small-thing-before-you-start-another-18b3deda615c",
+                    "mark": "/assets/workspace/marks/medium.svg",
+                    "kind": "Read the post",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              },
+              {
+                "label": "Town Square on Hive",
+                "links": [
+                  {
+                    "platform": "INLEO / Hive",
+                    "title": "Learning, Building and Trying to Make the Work Pay Off",
+                    "url": "https://inleo.io/@naman23/learning-building-and-trying-to-make-the-work-pay-off-93b",
+                    "mark": "/assets/workspace/marks/inleo.png",
+                    "kind": "Read the post",
+                    "name": "Town Square",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "Earning experiment · Published",
+        "title": "Can you build a crypto farming setup without spending money?",
+        "description": "The BeeFarm test is a separate earnings article. I looked at building the farm without putting money in, and why measuring what the free route produces matters before considering a paid pass.",
+        "note": "Published on Hive through INLEO with the #leofinance tag.",
+        "reference": {
+          "title": "Read the BeeFarm platform guide",
+          "url": "/platform-beefarm.html"
+        },
+        "outputs": [
+          {
+            "primary": {
+              "platform": "INLEO / Hive",
+              "title": "Can You Build a Crypto Farming Setup Without Spending Money?",
+              "url": "https://inleo.io/@naman23/can-you-build-a-crypto-farming-setup-without-spending-money-3q4",
+              "mark": "/assets/workspace/marks/inleo.png",
+              "kind": "Read the post",
+              "name": "BeeFarm article",
+              "image": "",
+              "caption": ""
             },
             "note": "",
             "distribution": []
