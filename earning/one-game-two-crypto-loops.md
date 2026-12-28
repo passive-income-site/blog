@@ -48,7 +48,7 @@ When I withdraw crypto, I open <a href="https://faucetpay.io/r/7521825" rel="spo
 
 ## Where DutchyCorp and the ads fit
 
-I don’t have to sit and claim from every faucet I promote. One way I use <a href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source" rel="sponsored nofollow">DutchyCorp Autofaucet</a> is as a place to run a paid to click ad. If I decide to fund it, that’s me spending some of the payout I already received. I haven't earned it twice. And if I just wanted to withdraw from MiningBlocks, I can stop at the wallet.
+I don’t have to sit and claim from every faucet I promote. One way I use <a href="/platform-dutchycorp.html">DutchyCorp Autofaucet (archived guide)</a> is as a place to run a paid to click ad. If I decide to fund it, that’s me spending some of the payout I already received. I haven't earned it twice. And if I just wanted to withdraw from MiningBlocks, I can stop at the wallet.
 
 ## LeadsLeap: after someone sees the ad
 
@@ -80,7 +80,7 @@ These are the routes I show in [my AllPassive walkthrough](https://youtu.be/dvf2
 <ul class="rows">
 <li><a rel="sponsored nofollow" href="https://miningblocks.club/?Referral=112280">MiningBlocks</a></li>
 <li><a rel="sponsored nofollow" href="https://faucetpay.io/r/7521825">FaucetPay</a></li>
-<li><a rel="sponsored nofollow" href="https://autofaucet.dutchycorp.space/?r=anasbashir69&amp;s=Your_Source">DutchyCorp Autofaucet</a></li>
+<li><a href="/platform-dutchycorp.html">DutchyCorp Autofaucet (archived guide)</a></li>
 <li><a rel="sponsored nofollow" href="https://leadsleap.com/?r=karoshi11">LeadsLeap</a></li>
 <li><a rel="sponsored nofollow" href="https://mein-ppc.com/register?ref=acorpsek">Mein PPC</a></li>
 </ul>

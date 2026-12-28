@@ -1,0 +1,32 @@
+{% assign day = site.data.workdays | first %}
+{% assign journal = nil %}
+{% assign first_output = nil %}
+{% for activity in day.activities %}
+  {% for output in activity.outputs %}
+    {% unless first_output %}{% assign first_output = output.primary %}{% endunless %}
+    {% if output.primary.platform == 'AllPassive' %}
+      {% if output.primary.kind == 'Read the post' and output.primary.url contains '/work/' %}
+        {% assign journal = output.primary %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+{% if day %}
+<section class="work-now" id="on-the-desk">
+  <div class="wn-top"><div><p class="eyebrow">What I’m building · <time datetime="{{ day.date | escape }}">{{ day.date | date: "%-d %B" }}</time></p><h2>From my latest workday.</h2></div><a class="button secondary" href="/work/">Open the Activity Trail</a></div>
+  <div class="work-spread">
+    {% if journal and journal.image != '' %}
+    <a class="work-image" href="{{ journal.url | escape }}"><img loading="lazy" decoding="async" src="{{ journal.image | escape }}" alt="{{ journal.caption | escape }}"><span><img src="/allpassive-mark.svg" class="journal-mark" alt="" width="32" height="32"><b>Read the latest journal</b></span></a>
+    {% elsif first_output and first_output.image != '' %}
+    <a class="work-image" href="{{ day.path | escape }}"><img loading="lazy" decoding="async" src="{{ first_output.image | escape }}" alt="{{ first_output.caption | escape }}"><span><b>Follow this workday</b></span></a>
+    {% endif %}
+    <div class="work-col"><p class="eyebrow">The desk, in context</p><h3>{% if journal %}{{ journal.title | escape }}{% else %}{{ day.title | escape }}{% endif %}</h3><p>{{ day.summary | escape }}</p>
+      <div class="work-links">
+        <a href="{{ day.path | escape }}"><img class="journal-mark" src="/allpassive-mark.svg" alt="" width="32" height="32"><span><b>{{ day.date | date: "%-d %B" }} workday</b><small>All the work and connected links</small></span></a>
+        {% if journal %}<a href="{{ journal.url | escape }}"><img class="journal-mark" src="/allpassive-mark.svg" alt="" width="32" height="32"><span><b>Read the full journal</b><small>The lessons, platforms and things I’m trying</small></span></a>{% endif %}
+        {% if first_output and first_output.platform == 'Patreon' %}<a href="{{ first_output.url | escape }}"><img class="journal-mark" src="/assets/workspace/marks/patreon.svg" alt="" width="32" height="32"><span><b>{{ first_output.title | escape }}</b><small>{{ first_output.name | default: 'Read the post' | escape }}</small></span></a>{% endif %}
+        <a href="https://betweenthetabsjournal.substack.com/"><img class="journal-mark" src="/assets/workspace/marks/substack.svg" alt="" width="32" height="32"><span><b>Between the Tabs</b><small>The personal side of the work</small></span></a>
+      </div>
+    </div>
+  </div>
+</section>{% endif %}

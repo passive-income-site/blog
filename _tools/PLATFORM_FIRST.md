@@ -1,0 +1,13 @@
+# Platform-first homepage, release 28 December 2026
+The approved private platform-first preview is adapted to the existing public Jekyll site. The front page exposes the three starting goals, actual platform marks, separate practical guides and vetted referral/visit actions. Existing guide and article URLs, canonical identities, IDs, original workday data and Navigator storage are retained.
+
+## Publish a new workday/journal
+Update authoritative _data/workdays.json and the corresponding actual journal page, using genuine date, published output, source image and link. Do not insert a blank placeholder day. _includes/chooser-latest.html automatically reads the latest actual record and finds its AllPassive journal and first publication; no homepage content duplication. New platform actions belong in _data/platform_actions.yml, and paid referral URLs use the same registry on the home and route sheets. Keep retired services out of active recommendations.
+
+## Older routes and SEO
+The classic Navigator is /navigator/ and keeps its existing path-storage key (allpassive-navigator-paths-v1) and routes. Known previous root hash bookmarks are redirected there, with static old IDs present and a direct no-JS fallback. All old article/guide/workday routes have their previous canonicals. New routes are indexable static HTML with explicit canonical and metadata. Private prototypes and fixture artifacts are not in public assets.
+
+The visual structure uses the ideas of Nate Herk's Scroll Craft (MIT, 75d81f74e83692add18cd7a8a8e078b8a887a579), source/design reference https://github.com/nateherkai/scroll-craft . The site ships its own small native chooser/filter scripts and genuine screenshots, not an upstream runtime or third-party generated media. The design skill is available separately in the private website-building workspace.
+
+## Verification
+Jekyll built against the exact 041686e live base. 53 previous sitemap paths plus 17 additions, 4,024 path/asset references, 655 fragments; all 828 prior IDs preserved and 58 actual workday outputs. Cloud Chromium rendered 70 public sitemap paths at 320, 390 and 1280 CSS px (210 layouts), zero overflow or unexpected redirects. Used the new homepage chooser, writing filter and Medium creator guide, opened native worklog, and verified a prior /#my-path bookmark opened the same classic saved path; saved a test route, revisited it through the old hash and saw the saved Subterra route. Only local preview storage changed. Private preview previously verified no-JS/compact normal fallback of the chooser, and selector animation respects reduced motion, no large media or automatic account operations.
