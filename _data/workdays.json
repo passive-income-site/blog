@@ -7,7 +7,8 @@
     "wrapup": [
       "Recorded the RollerCoin strategy film in my own voice.",
       "Turned the real recordings and order histories into a complete illustrated guide to four game economies.",
-      "Explored BeeFarm watering and fishing and Subterra mining rooms and tunnels."
+      "Explored BeeFarm watering and fishing and Subterra mining rooms and tunnels.",
+      "Published the film on YouTube and 3Speak, with a personal journal on Substack, a practical Medium article and a related Substack Note."
     ],
     "next": "Keep some RLT available for the next opportunity, and see which game mechanics readers want me to test next.",
     "activities": [
@@ -40,6 +41,51 @@
                     "url": "https://youtu.be/TtV9VMHAcMo",
                     "mark": "/assets/workspace/marks/youtube.svg",
                     "kind": "Watch the video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "3Speak",
+                    "title": "Understanding Virtual Mining Games: Strategies That Go Beyond Grinding",
+                    "url": "https://3speak.tv/@naman23/understanding-virtual-minin-163",
+                    "mark": "/assets/workspace/marks/3speak.png",
+                    "kind": "Watch the video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              },
+              {
+                "label": "Related articles and discussion",
+                "links": [
+                  {
+                    "platform": "Substack",
+                    "title": "Understanding Virtual Mining Games: Why Strategy Matters",
+                    "url": "https://betweenthetabsjournal.substack.com/p/the-hamster-i-almost-bought",
+                    "mark": "/assets/workspace/marks/substack.svg",
+                    "kind": "Read the journal",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "Medium",
+                    "title": "How to Progress in Crypto Mining Games Without Chasing Every Upgrade",
+                    "url": "https://medium.com/@anasbashir69/how-to-progress-in-crypto-mining-games-without-chasing-every-upgrade-d356c7b40aca",
+                    "mark": "/assets/workspace/marks/medium.svg",
+                    "kind": "Read the practical guide",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  },
+                  {
+                    "platform": "Substack Notes",
+                    "title": "Why strategy matters in earning games",
+                    "url": "https://substack.com/profile/185536840-between-the-tabs/note/c-425259215",
+                    "mark": "/assets/workspace/marks/substack.svg",
+                    "kind": "Read the Note",
                     "name": "",
                     "image": "",
                     "caption": ""
