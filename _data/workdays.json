@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-29",
+    "path": "/work/2026-12-29.html",
+    "title": "Understanding virtual mining games",
+    "summary": "I recorded a strategy video in my own voice and made a complete illustrated comparison of RollerCoin, MiningBlocks, BeeFarm and Subterra, using real marketplace and gameplay evidence.",
+    "wrapup": [
+      "Recorded the RollerCoin strategy film in my own voice.",
+      "Turned the real recordings and order histories into a complete illustrated guide to four game economies.",
+      "Explored BeeFarm watering and fishing and Subterra mining rooms and tunnels."
+    ],
+    "next": "Keep some RLT available for the next opportunity, and see which game mechanics readers want me to test next.",
+    "activities": [
+      {
+        "type": "Earning experiment · Guide and film",
+        "title": "Understanding Virtual Mining Games: Strategies That Go Beyond Grinding",
+        "description": "I look at the trade-off between marketplace trades, live mining power and league progression, and consider the hamster I decided not to buy. The guide also connects my real BeeFarm, MiningBlocks and Subterra gameplay.",
+        "note": "",
+        "reference": null,
+        "outputs": [
+          {
+            "primary": {
+              "platform": "AllPassive",
+              "title": "Understanding Virtual Mining Games: Strategies That Go Beyond Grinding",
+              "url": "/rollercoin/rollercoin-economy-trading-rlt.html",
+              "mark": "/allpassive-mark.svg",
+              "kind": "Read the guide",
+              "name": "Illustrated strategy",
+              "image": "/assets/rollercoin-economy/00-cover.webp",
+              "caption": "The guide cover shows four real gameplay captures: RollerCoin, MiningBlocks, BeeFarm and Subterra."
+            },
+            "note": "",
+            "distribution": [
+              {
+                "label": "The video walkthrough",
+                "links": [
+                  {
+                    "platform": "YouTube",
+                    "title": "Understanding RollerCoin Strategy: Trading, RLT & Mining Power",
+                    "url": "https://youtu.be/TtV9VMHAcMo",
+                    "mark": "/assets/workspace/marks/youtube.svg",
+                    "kind": "Watch the video",
+                    "name": "",
+                    "image": "",
+                    "caption": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "path": "/work/2026-12-28.html",
     "title": "Making sound worth sharing",
